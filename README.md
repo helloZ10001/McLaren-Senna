@@ -42,7 +42,7 @@
 
 ## V8 分组与剖面
 
-[53 组精细版 GLB · 46 MB](https://github.com/helloZ10001/McLaren-Senna/releases/download/v1.0.0-components/Senna_V8_Groups_HD.zip) · [53 组轻量版 · 20 MB](https://github.com/helloZ10001/McLaren-Senna/releases/download/v1.0.0-components/Senna_V8_Groups_Lite.zip) · [全部部件与姿态](Download/Studies/README.md)
+[53 组精细版 GLB · 46 MB](https://github.com/helloZ10001/McLaren-Senna/releases/download/v1.0.0-components/Senna_V8_Groups_HD.zip) · [53 组轻量版 · 20 MB](https://github.com/helloZ10001/McLaren-Senna/releases/download/v1.0.0-components/Senna_V8_Groups_Lite.zip) · [全部部件与姿态](Download/Studies/README.md) · [在线查看正时链](https://helloz10001.github.io/McLaren-Senna/studio/#unit/chain.L)
 
 每套都包含一个完整总成和 53 个独立文件。分件沿用装配坐标，可以直接导入同一场景。另有车身纵剖、轮毂分解、发动机内部等 30 份静态姿态文件和重新导出脚本。
 

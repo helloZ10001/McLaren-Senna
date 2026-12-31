@@ -123,6 +123,17 @@ def build():
         if p in skip or not p.is_file() or p==base/'index.html':continue
         assert p.stat().st_size<100*1024*1024,p.name
         copy(p,target/file(p))
+    webgl_bundle=src/'WebGL/bundle'
+    if car and (webgl_bundle/'studio/index.html').exists():
+        model=one('senna-mesh.*.bin')
+        script,=(webgl_bundle/'files').glob('studio.*.js')
+        if file(model) not in text(script):
+            raise ValueError('Rebuild Pages/WebGL for the current mesh')
+        for f in sorted(webgl_bundle.rglob('*')):
+            if f.is_file():
+                path=target/f.relative_to(webgl_bundle)
+                path.parent.mkdir(parents=True,exist_ok=True)
+                shutil.copyfile(f,path)
     for key in ['hls-route.js','hls.light.min.js','HLS-LICENSE.txt']:copy(src/key,target/'files'/key)
     page=page.replace('<head>','<head>\n  <link rel="canonical" href="'+homepage+'">\n  <meta property="og:url" content="'+homepage+'">',1)
     page=page.replace('property="og:image" content="files/', 'property="og:image" content="'+homepage+'files/')
