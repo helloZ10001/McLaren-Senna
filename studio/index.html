@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>McLaren Senna · P15 | 3D 展厅</title>
+<link rel="icon" href="../files/senna.7aece319339c0be8.svg"><link rel="stylesheet" href="../files/studio.30a7d191a6ed067a.css">
+</head>
+<body>
+<main id="stage" aria-label="迈凯伦塞纳三维模型">
+<div id="room" aria-label="拖动以旋转模型，滚轮缩放，右键平移"></div>
+<div id="wait" role="status"><div class="wordmark">SENNA</div><div class="loader"></div><span id="progressText">正在载入三维模型</span><button id="retry" hidden>重新加载</button><a class="return3d" href="../#studio">返回影片</a></div>
+</main>
+<svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
+ <symbol id="s" viewBox="0 0 56 76">
+   <path fill="currentColor" d="M8 27 C-2 14 5 4 20 3 Q32 1 52 6 L50 13 C24 7 1 9 8 27Z M51 23 C39 20 21 17 24 25 C25 29 40 37 45 42 C56 53 43 66 1 55 L3 48 C29 54 50 54 33 42 C20 33 11 27 17 19 C21 12 38 13 53 17Z M12 62 C34 67 47 64 50 57 C51 71 35 75 10 69Z"/>
+ </symbol>
+ <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.4 2.4M18 18l2 2M4 20l2-2M18 6l2-2"/></symbol>
+ <symbol id="shot" viewBox="0 0 24 24"><path d="M8 6 10 3.8h4L16 6h4a2 2 0 012 2v10a2 2 0 01-2 2H4a2 2 0 01-2-2V8a2 2 0 012-2Z"/><circle cx="12" cy="12.7" r="4.2"/></symbol>
+ <symbol id="back" viewBox="0 0 24 24"><path d="M4 4v6h6M4.5 9A8.5 8.5 0 1120 16M4 15a8 8 0 008 6"/></symbol>
+ <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.2 9a2.86 2.86 0 115 2c-1.2 1.4-2.2 1-2.2 3M12 17h.01"/></symbol>
+ <symbol id="maximize" viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5"/></symbol>
+ <symbol id="layers" viewBox="0 0 24 24"><path d="M1.9 7 12 2l10.1 5L12 12ZM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+ <symbol id="revolve" viewBox="0 0 24 24"><path d="M13 6.5C7.1 6.1 2 8 2 11s4.6 5.4 10.5 5.4S22 14 22 11c0-1.6-1-2.4-2.8-3.3M9 13l4 3.5-4 3.5"/></symbol>
+ <symbol id="doors" viewBox="0 0 24 24"><path d="m3.5 11-2-2.4L2.8 3 6 7.5M20.5 11l2-2.4L21.2 3 18 7.5M3 18v-4l2-3 2.7-3.5h8.6L19 11l2 3v4h-3l-.5-1h-11L6 18zM5 11h14m-13.5 3H8m8 0h2.5"/></symbol>
+ <symbol id="wing" viewBox="0 0 24 24"><path d="m2 10 1-3 5 1h8l5-1 1 3-5 1H7zm6 1-1 5h10l-1-5M4 16h16M3 19h18"/></symbol>
+ <symbol id="controls" viewBox="0 0 24 24"><path d="M3 7h4m5 0h9m-18 10h9m5 0h4"/><circle cx="9.5" cy="7" r="2.5"/><circle cx="14.5" cy="17" r="2.5"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+</svg>
+<header id="mast">
+ <div class="identity"><a class="return3d" aria-label="返回影片与结构演示" title="返回影片与结构演示" href="../#studio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
+  <svg aria-hidden="true" class="emblem"><use href="#s"/></svg>
+  <div><div class="brand">McLaren</div><h1 class="wordmark">SENNA</h1></div></a>
+ </div>
+ <div class="tools">
+   <button id="pick" aria-pressed="false" title="识别分件 (I)" aria-label="识别分件"><svg viewBox="0 0 24 24"><path d="M3 8V5q0-2 2-2h3m8 0h3q2 0 2 2v3M3 16v3q0 2 2 2h3m8 0h3q2 0 2-2v-3"/><circle cx="12" cy="12" r="4.6"/><path d="M12 11v2m-1-1h2"/></svg></button>
+   <button id="light" title="切换明暗背景" aria-label="切换明暗背景"><svg><use href="#sun"/></svg></button>
+   <button id="save" title="保存无界面截图" aria-label="保存无界面截图"><svg><use href="#shot"/></svg></button>
+   <button id="full" title="全屏" aria-label="切换全屏"><svg><use href="#maximize"/></svg></button>
+   <button id="reset" title="还原模型和视角 (R)" aria-label="还原模型和视角"><svg><use href="#back"/></svg></button>
+   <button id="info" title="操作提示和模型信息" aria-label="操作提示和模型信息"><svg><use href="#help"/></svg></button>
+ </div>
+</header>
+<aside id="inspector" hidden aria-label="当前分件">
+ <div class="pickTop"><small id="pickedGroup">分件识别</small><button id="partExport" aria-label="单独导出所选分件为 GLB" title="单独导出这个分件 · GLB" hidden><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>GLB</button><button id="pickFind" title="查找分件" aria-label="查找分件" aria-expanded="false"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.7"/><path d="m15 15 6 6"/></svg></button><button id="pickOff" aria-label="退出识别" title="退出识别"><svg><use href="#close"/></svg></button></div>
+ <div id="pickLookup" hidden><input id="pickTerm" type="search" autocomplete="off" aria-label="输入分件名称" placeholder="搜索名称，如“缸套”或 piston"><div id="pickCount"></div><div id="pickResults"></div></div>
+ <div id="pickedName" aria-live="polite">点选车上的任意部件</div>
+ <div id="pickedActions" hidden><button id="pickThrough" title="沿点选方向，依次查看背后的零件">下一层</button><button id="pickSolo" aria-pressed="false">单独看</button><button id="pickCopy" title="复制 Blender 对象名">复制名称</button><span id="pickedNumber"></span></div>
+ <div id="pickSize" hidden></div>
+</aside>
+<nav class="quick" aria-label="快速操作">
+ <button id="spin" aria-pressed="false" title="自动旋转 (空格键)"><svg><use href="#revolve"/></svg><span>旋转</span></button>
+ <button id="open" aria-pressed="false" title="开合双门 (D)"><svg><use href="#doors"/></svg><span>双门</span></button>
+ <button id="brake" aria-pressed="false" title="联动尾翼和前翼片 (A)"><svg><use href="#wing"/></svg><span>翼片</span></button>
+ <button id="breakdown" aria-pressed="false" title="总成分解 (E)"><svg><use href="#layers"/></svg><span>分解</span></button>
+</nav>
+<div class="scrub" id="assembly" hidden><button id="toggleSpread" aria-pressed="false">合拢</button><label for="spread">分解</label><input aria-label="总成分解程度" type="range" min="0" max="100" step="1" id="spread" value="0"><output id="spreadOut">0%</output><button class="byUnit" id="unitAll" title="返回 V8 分解总图">总图</button><button class="byUnit" id="unitPrev" aria-label="上一组">‹</button><output class="byUnit" id="unitOut" aria-live="polite"></output><button class="byUnit" id="unitNext" aria-label="下一组">›</button><button id="engineRun" hidden aria-pressed="false" title="转动曲轴">运转</button></div>
+<div class="scrub" id="cycle" hidden><button id="runCycle" aria-pressed="true">暂停</button><label for="phase">曲轴</label><input aria-label="曲轴转角" type="range" min="0" max="720" step="1" id="phase" value="0"><output id="phaseOut">0°</output></div>
+<div class="scrub" id="sectionPanel" hidden>
+ <button id="sliceAxis" title="切换纵向、横向或水平切面">纵剖</button>
+ <label for="slicePlane">切深</label><input id="slicePlane" aria-label="剖切深度" type="range" min="0" max="98" step="0.1" value="44">
+ <output id="sliceReadout">44%</output>
+ <button id="cutRun" aria-pressed="true" title="播放或暂停发动机">暂停</button>
+</div>
+<footer id="foot">
+ <div id="finish"><span id="tone">橙色</span><div class="palette" aria-label="更换涂装"></div></div>
+ <nav class="tabs" aria-label="切换视角" id="views"></nav>
+ <button id="panelBtn" aria-controls="panel" aria-expanded="false"><svg><use href="#controls"/></svg>部件控制</button>
+</footer>
+<aside id="panel" aria-label="部件控制" hidden>
+ <div class="phead"><h2>部件控制</h2><button id="shut" title="关闭控制台" aria-label="关闭控制台"><svg><use href="#close"/></svg></button></div>
+ <section><h3>双面角车门</h3><div class="pair" id="doorPair"></div></section>
+ <section><h3>车轮、空气动力与车高</h3><div id="sliders"></div></section>
+ <section><h3>驾驶舱与照明</h3><div class="pair" id="displayPair"></div></section>
+ <section><h3>检修与加注</h3><div class="pair" id="maint"></div></section>
+ <section><h3>独立总成</h3><div class="pair" id="structures"></div>
+  <label for="unitSelect" class="unitLabel">V8 分组查看</label>
+  <select id="unitSelect" title="按组单独查看或导出发动机部件"></select></section>
+ <section><h3>细节视角</h3><div class="pair" id="zooms"></div></section>
+ <button id="exportPose" title="按当前姿态导出整车或当前总成"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span id="exportCaption">导出当前模型</span><small>GLB</small></button>
+ <button id="restore">恢复静止姿态</button>
+</aside>
+<dialog id="manual">
+ <div class="phead"><h2>McLaren Senna</h2><button id="dismiss" title="关闭" aria-label="关闭"><svg><use href="#close"/></svg></button></div>
+ <p class="intro">2018 · P15 公路版 · 左舵</p>
+ <dl>
+  <dt>旋转 / 平移</dt><dd>左键拖动 / 右键拖动</dd>
+  <dt>缩放</dt><dd>滚轮或双指捏合</dd>
+  <dt>识别分件</dt><dd>按 I 或点右上角的取景图标，再点车上的零件。“下一层”可透过前方物体依次查看隐藏分件。“单独看”可旋转放大该零件，点放大镜可用对象名或常用中文关键词搜索。Esc 逐级返回。</dd>
+  <dt>对准细节</dt><dd>双击要观察的部位</dd>
+  <dt>动作</dt><dd>D 开门，A 升翼，E 分解，空格旋转</dd>
+  <dt>视角</dt><dd>数字键 1–8，R 复位</dd>
+  <dt>独立总成</dt><dd>在部件控制面板中选择。拖动滑杆可分离车轮或展开 V8。点击运转可在分解状态观察曲轴、气门和正时链条。“V8 分组查看”可单独观察一组零件。</dd>
+  <dt>发动机</dt><dd>选择“曲轴”“缸体与活塞”或“左列缸盖”，可单独观察相应机构。暂停后拖动曲轴滑杆，查看两圈内的运动。</dd>
+  <dt>活动剖面</dt><dd>独立总成中选择整车剖视或引擎剖视。点“纵剖”可更换切面方向，滑杆改变切深。剖面沿原有网格展开，不填充截面。</dd>
+  <dt>车轮滚动</dt><dd>车身保持原位。滚动距离决定前、后轮转角，制动盘随轮圈转动。双击滑杆归零。</dd>
+  
+  <dt>驾驶舱</dt><dd>拖动环视，滚轮调节视野</dd>
+ </dl>
+ <p class="intro">整车长 4,743 毫米，轴距 2,670 毫米。外观、内饰和机械结构依据公开资料重建。配气、正时传动和其他隐藏结构用于示意，未经原厂图纸校核。</p>
+ <p class="credit">三维展厅 · Three.js r180 · MIT</p>
+</dialog>
+<div id="toast" role="status"></div>
+
+<script src="../files/studio.0325bc623587470d.js"></script>
+</body></html>
