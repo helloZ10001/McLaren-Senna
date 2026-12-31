@@ -58,4 +58,16 @@ python download.py --group edit --dest Senna
 
 [镜头表](Senna_Film/Senna_Shots.csv) · [逐帧编码检验](Senna_Film/Quality/Compression/Report.md) · [展厅源代码](Senna_Film/Site) · [静态页面构建](Pages/README.md)
 
+## 原始渲染序列
+
+[按镜头取用](Download/Frames.md) · [无损素材发行页](https://github.com/helloZ10001/McLaren-Senna/releases/tag/v1.0.0-frames) · [恢复工具](https://github.com/helloZ10001/McLaren-Senna/releases/download/v1.0.0-frames/restore_frames.py) · [逐卷恢复](https://github.com/helloZ10001/McLaren-Senna/raw/main/Download/Frames/restore_compact.py)
+
+原始序列共 3,240 张 4K PNG，按 29 个镜头分成 81 个独立 ZIP。相机记录和剖切交线与对应的图像放在一起。总下载量约 26.31 GB，观看、剪辑和打开三维场景均无需下载这一组文件。先选一个镜头即可试用。保留全部 ZIP 时约需 53 GB。使用逐卷恢复脚本时，建议预留 28 GB。
+
+~~~sh
+python restore_frames.py --shot Link --dest Senna_Work
+~~~
+
 独立三维研究与动画作品。内部结构和运动按模型表达，细节依据与估算范围见整车说明。品牌与车型名称用于识别研究对象。
+
+网页组件保留各自的许可说明。Three.js 的声明位于独立查看器中，HLS 播放器的许可见 [hls.js](Pages/HLS-LICENSE.txt)。
