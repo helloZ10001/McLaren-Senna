@@ -1,0 +1,2120 @@
+{
+  "repository": "McLaren-Senna",
+  "tag": "v1.0.0-components",
+  "archives": {
+    "Senna_V8_Groups_HD.zip": [
+      {
+        "path": "Index.json",
+        "size": 13441,
+        "sha256": "f20019e74e32f512ff9db3bc769b415a21e5782b99328da1ca68e4647fd25e9e",
+        "groups": 53
+      },
+      {
+        "path": "00-V8.glb",
+        "size": 58201604,
+        "sha256": "bcd325d349268d80668687cebf354ed487ab53d5a66497ceb8488e0131df32d2",
+        "meshes": 3499,
+        "triangles": 2186797,
+        "pose": {
+          "version": 1,
+          "view": "strip",
+          "finish": 0,
+          "lamps": true,
+          "controls": {
+            "Door.L": 0,
+            "Door.R": 0,
+            "Steer": 0,
+            "Aero": 0,
+            "Airbrake": 0,
+            "Race": 0,
+            "Roll": 0,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 0,
+            "Explode": 0
+          },
+          "V8Spread": 0
+        }
+      },
+      {
+        "path": "01-case.glb",
+        "size": 5880384,
+        "sha256": "7efd6ad027c5d507d29beec149cbc205b848841687bff168bccf9e02514698dd",
+        "id": "case",
+        "label": "缸体",
+        "number": 1,
+        "meshes": 367,
+        "triangles": 202070
+      },
+      {
+        "path": "02-box.glb",
+        "size": 3835676,
+        "sha256": "ffc41b2bd7515a6815ca217b752da940c75ec5061b1187cf93068bdc668a7df6",
+        "id": "box",
+        "label": "七速变速箱",
+        "number": 2,
+        "meshes": 282,
+        "triangles": 143404
+      },
+      {
+        "path": "03-tail.glb",
+        "size": 421324,
+        "sha256": "ad97920071fccd52359c98730c95528e164cbf3262343a6002b78e640aadeb5a",
+        "id": "tail",
+        "label": "消声器与排气尾管",
+        "number": 3,
+        "meshes": 25,
+        "triangles": 18302
+      },
+      {
+        "path": "04-plenum.glb",
+        "size": 1149524,
+        "sha256": "6dd5b2aa49a1cc76efa1da73e96b9aff22a03c1812bc1f33898c66a8391609a3",
+        "id": "plenum",
+        "label": "碳纤维进气箱",
+        "number": 4,
+        "meshes": 21,
+        "triangles": 34740
+      },
+      {
+        "path": "05-intake.glb",
+        "size": 893088,
+        "sha256": "e378cbe475d73ff67277dda51300c545dc3d4b2d059d7d08a6d01911ced89c7b",
+        "id": "intake",
+        "label": "进气歧管与水管",
+        "number": 5,
+        "meshes": 42,
+        "triangles": 29264
+      },
+      {
+        "path": "06-firewall.glb",
+        "size": 377824,
+        "sha256": "cdeb711add414709fe7800e051324e7ccd948b56bcd74d50a13d0a84e0c74b7f",
+        "id": "firewall",
+        "label": "后舱隔热板",
+        "number": 6,
+        "meshes": 8,
+        "triangles": 10366
+      },
+      {
+        "path": "07-alternator.glb",
+        "size": 592516,
+        "sha256": "327477f26396ce58cd507d0532bf80ccd1474e9c331aa23977a76640db06fb4e",
+        "id": "alternator",
+        "label": "发电机",
+        "number": 7,
+        "meshes": 61,
+        "triangles": 21876
+      },
+      {
+        "path": "08-belt.glb",
+        "size": 521820,
+        "sha256": "2be7e325bc3dc3ed1166fd3fd29f1b85fdefe2dff060e52e2ac25fffb7c788f7",
+        "id": "belt",
+        "label": "附件皮带与轮系",
+        "number": 8,
+        "meshes": 37,
+        "triangles": 19416
+      },
+      {
+        "path": "09-sump.glb",
+        "size": 183584,
+        "sha256": "99134efae164e40fdd5d61f0de2ec5af69a0477537fa948086c5f0ecf6268293",
+        "id": "sump",
+        "label": "干式油底壳",
+        "number": 9,
+        "meshes": 3,
+        "triangles": 7452
+      },
+      {
+        "path": "10-pump.glb",
+        "size": 250940,
+        "sha256": "cef1e212d047507da6a7518ef7005f503e977cc6519453ffd388e0ffdf2790bf",
+        "id": "pump",
+        "label": "机油回收管与滤网",
+        "number": 10,
+        "meshes": 15,
+        "triangles": 7598
+      },
+      {
+        "path": "11-ladder.glb",
+        "size": 663808,
+        "sha256": "3cf2126721d6c3f5521ca6d37becb239bb4b7ed42bbb4eebe8c0c9feffebb2bd",
+        "id": "ladder",
+        "label": "下座架",
+        "number": 11,
+        "meshes": 52,
+        "triangles": 23524
+      },
+      {
+        "path": "12-bearing.glb",
+        "size": 1212580,
+        "sha256": "99b41b7f083e7088526882644eb2661ce04d7b18230151654b3c68ea13e160ff",
+        "id": "bearing",
+        "label": "主轴承盖",
+        "number": 12,
+        "meshes": 80,
+        "triangles": 42220
+      },
+      {
+        "path": "13-rotor.glb",
+        "size": 8218012,
+        "sha256": "d1d9ee67f9f4e5f92d3614dd0c12591e9c2694598b2d9408f9d1229575b99d3f",
+        "id": "rotor",
+        "label": "曲轴连杆与活塞",
+        "number": 13,
+        "meshes": 414,
+        "triangles": 335560
+      },
+      {
+        "path": "14-guards.L.glb",
+        "size": 488276,
+        "sha256": "037dc3c1556fbe64d9ac7c2f7ef095203735206b181376a0d0f5eff59b9daa99",
+        "id": "guards.L",
+        "label": "左隔热罩",
+        "number": 14,
+        "meshes": 40,
+        "triangles": 18764
+      },
+      {
+        "path": "15-turbo.L.glb",
+        "size": 841352,
+        "sha256": "d8443dce545d60f7bc7b2bd75b9e09ce3577302f49c35d50635dc8c3444db71a",
+        "id": "turbo.L",
+        "label": "左涡轮增压器",
+        "number": 15,
+        "meshes": 46,
+        "triangles": 33962
+      },
+      {
+        "path": "16-headers.L.glb",
+        "size": 344952,
+        "sha256": "fbfe05d7f2cdbc0f61464f00de52bc5f146fb16e071ef07f2c444d4d37b0eec2",
+        "id": "headers.L",
+        "label": "左排气歧管",
+        "number": 16,
+        "meshes": 20,
+        "triangles": 14264
+      },
+      {
+        "path": "17-charge.L.glb",
+        "size": 506556,
+        "sha256": "4bf1b61c1d82159f1c5abb76dc95b7a016ed52ced0d42144e756ff88bb7d8b82",
+        "id": "charge.L",
+        "label": "左增压管线",
+        "number": 17,
+        "meshes": 34,
+        "triangles": 19484
+      },
+      {
+        "path": "18-air.L.glb",
+        "size": 575872,
+        "sha256": "653bb160255ce5986b64cf8bbf3894095ab1e7c6bd2907fce6d24dcee7889d67",
+        "id": "air.L",
+        "label": "左进气管与节气门",
+        "number": 18,
+        "meshes": 44,
+        "triangles": 22930
+      },
+      {
+        "path": "19-pipes.L.glb",
+        "size": 967100,
+        "sha256": "3b724c8910ddab7cd3c6d81c16424c68acb06d0f47f995e04ddc24d1410c7662",
+        "id": "pipes.L",
+        "label": "左排气管与传感器",
+        "number": 19,
+        "meshes": 63,
+        "triangles": 38148
+      },
+      {
+        "path": "20-mount.L.glb",
+        "size": 52556,
+        "sha256": "de2e7e116538ab02fe2c7bcf95efc4453d4744ea638c41a7b2e04fe363909840",
+        "id": "mount.L",
+        "label": "左支承臂",
+        "number": 20,
+        "meshes": 8,
+        "triangles": 1520
+      },
+      {
+        "path": "21-fuel.L.glb",
+        "size": 194148,
+        "sha256": "6a4d55d0c8cf400abd36929d1bc3987a661bd82fa268ccec0a172f590f788e05",
+        "id": "fuel.L",
+        "label": "左燃油分配管",
+        "number": 21,
+        "meshes": 19,
+        "triangles": 7324
+      },
+      {
+        "path": "22-chain.L.glb",
+        "size": 2803560,
+        "sha256": "09a50a81f2bd92cad80cd9418584aa023a14eec3c591331c1fb8145eab2c4639",
+        "id": "chain.L",
+        "label": "左正时链条与链轮",
+        "number": 22,
+        "meshes": 278,
+        "triangles": 95112
+      },
+      {
+        "path": "23-coils.L.glb",
+        "size": 593760,
+        "sha256": "aedc9d2ebf0f4a7814a9ea0e69028f6c5acb69af791c7f1bea85b0d4e485b435",
+        "id": "coils.L",
+        "label": "左点火线圈与线束",
+        "number": 23,
+        "meshes": 52,
+        "triangles": 23448
+      },
+      {
+        "path": "24-cover.L.glb",
+        "size": 449260,
+        "sha256": "dfe9645643f77c8f91abdda656f2d8e99813063e88996034f7a89e3da51a9728",
+        "id": "cover.L",
+        "label": "左气门室盖",
+        "number": 24,
+        "meshes": 30,
+        "triangles": 14778
+      },
+      {
+        "path": "25-caps.L.glb",
+        "size": 1064396,
+        "sha256": "7c70e0c78e2b549a5ac16f52622035dad6fc4cd10e9ab36778758e530167ae27",
+        "id": "caps.L",
+        "label": "左凸轮轴盖",
+        "number": 25,
+        "meshes": 60,
+        "triangles": 38240
+      },
+      {
+        "path": "26-cams.L.glb",
+        "size": 776008,
+        "sha256": "f196434706d5ec4002b99c3fe96258e2be30c78dbaf6d3cc9b406a97084303cf",
+        "id": "cams.L",
+        "label": "左进排气凸轮轴",
+        "number": 26,
+        "meshes": 46,
+        "triangles": 32048
+      },
+      {
+        "path": "27-valves.L.glb",
+        "size": 2553092,
+        "sha256": "8ea701352305913a8f7fb6c8b95af971ba8504488f225d5f69f02b867d870210",
+        "id": "valves.L",
+        "label": "左气门组",
+        "number": 27,
+        "meshes": 144,
+        "triangles": 107712
+      },
+      {
+        "path": "28-plugs.L.glb",
+        "size": 557552,
+        "sha256": "acd096c8ab6b140d51bd1f36c037dfb21f94881fe032366cca07f35afc5fc8f4",
+        "id": "plugs.L",
+        "label": "左火花塞",
+        "number": 28,
+        "meshes": 52,
+        "triangles": 21472
+      },
+      {
+        "path": "29-heads.L.glb",
+        "size": 1877056,
+        "sha256": "c37f61da6d470b540c64538ca6f6499ac4ea6c97d4b12b585ad8f1ab0ec54b4d",
+        "id": "heads.L",
+        "label": "左气缸盖",
+        "number": 29,
+        "meshes": 39,
+        "triangles": 64326
+      },
+      {
+        "path": "30-nuts.L.glb",
+        "size": 228308,
+        "sha256": "ff326ded8dce5c7926e90209f34852f6e34b1fd22bc020fd47bf1a7042badb88",
+        "id": "nuts.L",
+        "label": "左缸盖锁紧螺母",
+        "number": 30,
+        "meshes": 20,
+        "triangles": 7640
+      },
+      {
+        "path": "31-seal.L.glb",
+        "size": 300080,
+        "sha256": "e95118af7baf0d426a5953e502c2ff0f1965a6f149a2a94fe5fe6e8afc4b80e3",
+        "id": "seal.L",
+        "label": "左气缸垫",
+        "number": 31,
+        "meshes": 1,
+        "triangles": 9325
+      },
+      {
+        "path": "32-stud.L.glb",
+        "size": 573352,
+        "sha256": "959a37d53879d261401eeb79ef305c7061a3bed501703cd278d0cda3e616e626",
+        "id": "stud.L",
+        "label": "左缸盖螺柱",
+        "number": 32,
+        "meshes": 30,
+        "triangles": 25620
+      },
+      {
+        "path": "33-liners.L.glb",
+        "size": 1386268,
+        "sha256": "cdd54d6f8bf37df68aa029b741720392e2fe4091b67ada31a6d582707072d8c6",
+        "id": "liners.L",
+        "label": "左缸套",
+        "number": 33,
+        "meshes": 20,
+        "triangles": 49392
+      },
+      {
+        "path": "34-guards.R.glb",
+        "size": 488352,
+        "sha256": "8f3f20415d5fe70a35791b37a75eab9d4c7bbed0d737763046030fa9f057208a",
+        "id": "guards.R",
+        "label": "右隔热罩",
+        "number": 34,
+        "meshes": 40,
+        "triangles": 18764
+      },
+      {
+        "path": "35-turbo.R.glb",
+        "size": 841396,
+        "sha256": "faaef8dd97ffe914f5f2cca788714b863b291f2f5150a711394b7d81cc65b4c0",
+        "id": "turbo.R",
+        "label": "右涡轮增压器",
+        "number": 35,
+        "meshes": 46,
+        "triangles": 33962
+      },
+      {
+        "path": "36-headers.R.glb",
+        "size": 344984,
+        "sha256": "ce331cf3315ba3b182133eef5c7777da09fd5792b1fda14162c225e1e96b2cf9",
+        "id": "headers.R",
+        "label": "右排气歧管",
+        "number": 36,
+        "meshes": 20,
+        "triangles": 14264
+      },
+      {
+        "path": "37-charge.R.glb",
+        "size": 506588,
+        "sha256": "a66514dab0df733b02b2161d8e8857398cdb6be37ba85244b2b2377f104dfce4",
+        "id": "charge.R",
+        "label": "右增压管线",
+        "number": 37,
+        "meshes": 34,
+        "triangles": 19484
+      },
+      {
+        "path": "38-air.R.glb",
+        "size": 575916,
+        "sha256": "c1f92533304414ba72d1a53cf3026567a8dac39283589e634e8b4bc5edf11edb",
+        "id": "air.R",
+        "label": "右进气管与节气门",
+        "number": 38,
+        "meshes": 44,
+        "triangles": 22930
+      },
+      {
+        "path": "39-pipes.R.glb",
+        "size": 967164,
+        "sha256": "c242b85185d9da1e4a064e9e1be63444e25b16a6003006b70d99b7ef8da74680",
+        "id": "pipes.R",
+        "label": "右排气管与传感器",
+        "number": 39,
+        "meshes": 63,
+        "triangles": 38148
+      },
+      {
+        "path": "40-mount.R.glb",
+        "size": 52564,
+        "sha256": "e1d758c56704bdfbb78ee72af92ed7915a27304e5d6ed08cc0fbae4f7060901a",
+        "id": "mount.R",
+        "label": "右支承臂",
+        "number": 40,
+        "meshes": 8,
+        "triangles": 1520
+      },
+      {
+        "path": "41-fuel.R.glb",
+        "size": 194172,
+        "sha256": "36adffe7ee17ff72484c20954f1c185c239234d7bb9bf9138a23d1f315730338",
+        "id": "fuel.R",
+        "label": "右燃油分配管",
+        "number": 41,
+        "meshes": 19,
+        "triangles": 7324
+      },
+      {
+        "path": "42-chain.R.glb",
+        "size": 2803980,
+        "sha256": "8115ae3f094f0a8caea8238e8e585d897a39dbbb85b7ba6dc0331374eba6c9d6",
+        "id": "chain.R",
+        "label": "右正时链条与链轮",
+        "number": 42,
+        "meshes": 278,
+        "triangles": 95112
+      },
+      {
+        "path": "43-coils.R.glb",
+        "size": 593808,
+        "sha256": "1295b6c27b65871b30891614bccdd277d72992ed29f0454d432a6925335dc29e",
+        "id": "coils.R",
+        "label": "右点火线圈与线束",
+        "number": 43,
+        "meshes": 52,
+        "triangles": 23448
+      },
+      {
+        "path": "44-cover.R.glb",
+        "size": 447780,
+        "sha256": "f6c4d57247cc17141ab20b5e5b03afd1ad36b51db43eb54deacc1f15575b679e",
+        "id": "cover.R",
+        "label": "右气门室盖",
+        "number": 44,
+        "meshes": 30,
+        "triangles": 14730
+      },
+      {
+        "path": "45-caps.R.glb",
+        "size": 1064400,
+        "sha256": "2da988d9c2067fc032a7d63aec407734cac60bd3a3202109201c64a0800b4eed",
+        "id": "caps.R",
+        "label": "右凸轮轴盖",
+        "number": 45,
+        "meshes": 60,
+        "triangles": 38240
+      },
+      {
+        "path": "46-cams.R.glb",
+        "size": 776132,
+        "sha256": "746f783896d4f712529f074bb106c7a4700c03c0ab22887a55b625217fb559e9",
+        "id": "cams.R",
+        "label": "右进排气凸轮轴",
+        "number": 46,
+        "meshes": 46,
+        "triangles": 32048
+      },
+      {
+        "path": "47-valves.R.glb",
+        "size": 2553324,
+        "sha256": "8b816898c3136354fb6b6d9f9b25288bd64018d9210a64b19e1299d3ae51cc27",
+        "id": "valves.R",
+        "label": "右气门组",
+        "number": 47,
+        "meshes": 144,
+        "triangles": 107712
+      },
+      {
+        "path": "48-plugs.R.glb",
+        "size": 557600,
+        "sha256": "ce49147e687609d010fc61abee90493beb4302e5af376fe96a7a8b62492a7107",
+        "id": "plugs.R",
+        "label": "右火花塞",
+        "number": 48,
+        "meshes": 52,
+        "triangles": 21472
+      },
+      {
+        "path": "49-heads.R.glb",
+        "size": 1878128,
+        "sha256": "b1995d7dbffb4b521e4b36139715709e11dcc795f067d921b803cb58dc29c874",
+        "id": "heads.R",
+        "label": "右气缸盖",
+        "number": 49,
+        "meshes": 39,
+        "triangles": 64340
+      },
+      {
+        "path": "50-nuts.R.glb",
+        "size": 228324,
+        "sha256": "b2036be79ae5474f91139164bf59bbc4a332c642040ae8461dede34cd1313f97",
+        "id": "nuts.R",
+        "label": "右缸盖锁紧螺母",
+        "number": 50,
+        "meshes": 20,
+        "triangles": 7640
+      },
+      {
+        "path": "51-seal.R.glb",
+        "size": 301208,
+        "sha256": "fc501089e344a6b7eea9befa864dba6c0aa048d27b7dbb1313600e4f147f4bee",
+        "id": "seal.R",
+        "label": "右气缸垫",
+        "number": 51,
+        "meshes": 1,
+        "triangles": 9346
+      },
+      {
+        "path": "52-stud.R.glb",
+        "size": 573372,
+        "sha256": "4e50c46110805bba36e713716183a2758da80d0251f3280d8c4cfa64fd7ea3c7",
+        "id": "stud.R",
+        "label": "右缸盖螺柱",
+        "number": 52,
+        "meshes": 30,
+        "triangles": 25620
+      },
+      {
+        "path": "53-liners.R.glb",
+        "size": 1386284,
+        "sha256": "0df735a6615dc06b4e92d12881ca88877f34e6fb88287a5f4d4da4b6ea6dba12",
+        "id": "liners.R",
+        "label": "右缸套",
+        "number": 53,
+        "meshes": 20,
+        "triangles": 49392
+      }
+    ],
+    "Senna_Poses_HD.zip": [
+      {
+        "path": "01-Car.glb",
+        "size": 190121248,
+        "sha256": "33354ea9341de5e03aa994ac9c9fd436d609f2084882003af906d5ce39a8c36d",
+        "label": "整车联动姿态",
+        "meshes": 7957,
+        "triangles": 6743679,
+        "pose": {
+          "version": 1,
+          "view": "hero",
+          "finish": 1,
+          "lamps": false,
+          "controls": {
+            "Door.L": 1,
+            "Door.R": 0,
+            "Steer": 0.66,
+            "Aero": 1,
+            "Airbrake": 1,
+            "Race": 0.78,
+            "Roll": 3060,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 0,
+            "Explode": 0
+          }
+        }
+      },
+      {
+        "path": "02-Section.glb",
+        "size": 88678200,
+        "sha256": "5f3332f48ddce59cb7f36c58c75789a9febd94dc05aadb858d7c1aa135751710",
+        "label": "车身截面",
+        "meshes": 3682,
+        "triangles": 3135477,
+        "pose": {
+          "version": 1,
+          "view": "longsection",
+          "finish": 1,
+          "lamps": false,
+          "controls": {
+            "Door.L": 1,
+            "Door.R": 0,
+            "Steer": 0.66,
+            "Aero": 1,
+            "Airbrake": 1,
+            "Race": 0.78,
+            "Roll": 3060,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 167,
+            "Explode": 0
+          },
+          "section": [
+            0,
+            0,
+            -1,
+            -0.039060000000000095
+          ]
+        }
+      },
+      {
+        "path": "03-Hub.glb",
+        "size": 11115116,
+        "sha256": "d49ca4d8cf6e67b7a0e2b5d715cafd81e98a2473bdb9a97ad4efefb39bcf0747",
+        "label": "轮毂分解",
+        "meshes": 176,
+        "triangles": 378355,
+        "pose": {
+          "version": 1,
+          "view": "spinHub",
+          "finish": 1,
+          "lamps": false,
+          "controls": {
+            "Door.L": 1,
+            "Door.R": 0,
+            "Steer": 0.66,
+            "Aero": 1,
+            "Airbrake": 1,
+            "Race": 0.78,
+            "Roll": 3060,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 0,
+            "Explode": 0.64
+          }
+        }
+      },
+      {
+        "path": "04-Block.glb",
+        "size": 20323936,
+        "sha256": "61f66f97ba00ea8d049043151b77a60ba1490ea04627d9e1bd2ce7e27fba2afc",
+        "label": "缸体与曲轴",
+        "meshes": 1031,
+        "triangles": 768448,
+        "pose": {
+          "version": 1,
+          "view": "shortBlock",
+          "finish": 1,
+          "lamps": false,
+          "controls": {
+            "Door.L": 1,
+            "Door.R": 0,
+            "Steer": 0.66,
+            "Aero": 1,
+            "Airbrake": 1,
+            "Race": 0.78,
+            "Roll": 3060,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 167,
+            "Explode": 0
+          }
+        }
+      },
+      {
+        "path": "05-EngineSection.glb",
+        "size": 7131788,
+        "sha256": "3df26f081de1a234a5fc2d0af366fc11e5508a82eb24ef252d6689828258a0f6",
+        "label": "发动机截面",
+        "meshes": 531,
+        "triangles": 272934,
+        "pose": {
+          "version": 1,
+          "view": "cutmotor",
+          "finish": 1,
+          "lamps": false,
+          "controls": {
+            "Door.L": 1,
+            "Door.R": 0,
+            "Steer": 0.66,
+            "Aero": 1,
+            "Airbrake": 1,
+            "Race": 0.78,
+            "Roll": 3060,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 167,
+            "Explode": 0
+          },
+          "section": [
+            1,
+            0,
+            0,
+            -1.161685
+          ]
+        }
+      },
+      {
+        "path": "06-Piston.glb",
+        "size": 101972,
+        "sha256": "c87452bb683edf89e0403f4b73b4c9b305230e542c29f4969e6a50ab3e0b2427",
+        "label": "活塞锻件",
+        "meshes": 1,
+        "triangles": 3672,
+        "pose": {
+          "version": 1,
+          "view": "hero",
+          "finish": 0,
+          "lamps": true,
+          "controls": {
+            "Door.L": 0,
+            "Door.R": 0,
+            "Steer": 0,
+            "Aero": 0,
+            "Airbrake": 0,
+            "Race": 0,
+            "Roll": 0,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 0,
+            "Explode": 0
+          },
+          "object": "Piston  |  forging"
+        }
+      }
+    ],
+    "Senna_Engine_Poses_HD.zip": [
+      {
+        "path": "01-Assembled.glb",
+        "size": 58202648,
+        "sha256": "a39b7e9e01b41e3f7b4825117c307821422aefa6ad661a37135a9367bc510a86",
+        "label": "组装姿态",
+        "meshes": 3499,
+        "triangles": 2186797,
+        "pose": {
+          "version": 1,
+          "view": "strip",
+          "finish": 0,
+          "lamps": true,
+          "controls": {
+            "Door.L": 0,
+            "Door.R": 0,
+            "Steer": 0,
+            "Aero": 0,
+            "Airbrake": 0,
+            "Race": 0,
+            "Roll": 0,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 157,
+            "Explode": 0
+          },
+          "V8Spread": 0
+        }
+      },
+      {
+        "path": "02-Exploded.glb",
+        "size": 58202488,
+        "sha256": "11c363ead2d4765818a5b9ad787c389e28e38020841ecb96edf151f9406bcf5a",
+        "label": "分解姿态",
+        "meshes": 3499,
+        "triangles": 2186797,
+        "pose": {
+          "version": 1,
+          "view": "strip",
+          "finish": 0,
+          "lamps": true,
+          "controls": {
+            "Door.L": 0,
+            "Door.R": 0,
+            "Steer": 0,
+            "Aero": 0,
+            "Airbrake": 0,
+            "Race": 0,
+            "Roll": 0,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 157,
+            "Explode": 0
+          },
+          "V8Spread": 1
+        }
+      },
+      {
+        "path": "03-Core.glb",
+        "size": 41535088,
+        "sha256": "293a9e752d76b9a57451a85559cc6348094f955115b3d4a93be99ada2102b169",
+        "label": "内部机构",
+        "meshes": 2371,
+        "triangles": 1549741,
+        "pose": {
+          "version": 1,
+          "view": "central",
+          "finish": 0,
+          "lamps": true,
+          "controls": {
+            "Door.L": 0,
+            "Door.R": 0,
+            "Steer": 0,
+            "Aero": 0,
+            "Airbrake": 0,
+            "Race": 0,
+            "Roll": 0,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 363.66520000000065,
+            "Explode": 0
+          },
+          "V8Spread": 1
+        }
+      },
+      {
+        "path": "04-Cycle.glb",
+        "size": 58202392,
+        "sha256": "670557ff0d8c8a03ac34b3e0ef85e791b840a3c0e386385194de5aae75b30d5c",
+        "label": "双圈终点",
+        "meshes": 3499,
+        "triangles": 2186797,
+        "pose": {
+          "version": 1,
+          "view": "strip",
+          "finish": 0,
+          "lamps": true,
+          "controls": {
+            "Door.L": 0,
+            "Door.R": 0,
+            "Steer": 0,
+            "Aero": 0,
+            "Airbrake": 0,
+            "Race": 0,
+            "Roll": 0,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 720,
+            "Explode": 0
+          },
+          "V8Spread": 1
+        }
+      },
+      {
+        "path": "Examples/01-case.glb",
+        "size": 5880384,
+        "sha256": "9433cff19ffa0660493079468caf80bd1fdf905e8763ffe00a342c0d761bd2b5",
+        "label": "缸体",
+        "meshes": 367,
+        "triangles": 202070,
+        "pose": {
+          "version": 1,
+          "view": "strip",
+          "finish": 0,
+          "lamps": true,
+          "controls": {
+            "Door.L": 0,
+            "Door.R": 0,
+            "Steer": 0,
+            "Aero": 0,
+            "Airbrake": 0,
+            "Race": 0,
+            "Roll": 0,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 0,
+            "Explode": 0
+          },
+          "V8Spread": 1,
+          "V8Unit": "case"
+        }
+      },
+      {
+        "path": "Examples/13-rotor.glb",
+        "size": 8219720,
+        "sha256": "ed3d62823911ae17413a75926323987d2b60626cf86da8fa979c7d1fc3ab1dd0",
+        "label": "曲轴连杆与活塞",
+        "meshes": 414,
+        "triangles": 335560,
+        "pose": {
+          "version": 1,
+          "view": "strip",
+          "finish": 0,
+          "lamps": true,
+          "controls": {
+            "Door.L": 0,
+            "Door.R": 0,
+            "Steer": 0,
+            "Aero": 0,
+            "Airbrake": 0,
+            "Race": 0,
+            "Roll": 0,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 64.95899999999999,
+            "Explode": 0
+          },
+          "V8Spread": 1,
+          "V8Unit": "rotor"
+        }
+      },
+      {
+        "path": "Examples/22-chain.L.glb",
+        "size": 2803700,
+        "sha256": "d966277673562044aa83e36c0e6184f0ca38afdd76bd00c8c71a280a325d8bd5",
+        "label": "左正时链条与链轮",
+        "meshes": 278,
+        "triangles": 95112,
+        "pose": {
+          "version": 1,
+          "view": "strip",
+          "finish": 0,
+          "lamps": true,
+          "controls": {
+            "Door.L": 0,
+            "Door.R": 0,
+            "Steer": 0,
+            "Aero": 0,
+            "Airbrake": 0,
+            "Race": 0,
+            "Roll": 0,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 173.23580000000004,
+            "Explode": 0
+          },
+          "V8Spread": 1,
+          "V8Unit": "chain.L"
+        }
+      },
+      {
+        "path": "Examples/23-coils.L.glb",
+        "size": 593732,
+        "sha256": "92f4826c7963b1739e46865fd626788f59701c0ecf396c92fc3085508e17c4ca",
+        "label": "左点火线圈与线束",
+        "meshes": 52,
+        "triangles": 23448,
+        "pose": {
+          "version": 1,
+          "view": "strip",
+          "finish": 0,
+          "lamps": true,
+          "controls": {
+            "Door.L": 0,
+            "Door.R": 0,
+            "Steer": 0,
+            "Aero": 0,
+            "Airbrake": 0,
+            "Race": 0,
+            "Roll": 0,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 251.9654000000002,
+            "Explode": 0
+          },
+          "V8Spread": 1,
+          "V8Unit": "coils.L"
+        }
+      },
+      {
+        "path": "Examples/53-liners.R.glb",
+        "size": 1386292,
+        "sha256": "443bc35f4fb1885b1b292b55041f9120ef6907c92f8a143f07f4fc6dfcbba3a5",
+        "label": "右缸套",
+        "meshes": 20,
+        "triangles": 49392,
+        "pose": {
+          "version": 1,
+          "view": "strip",
+          "finish": 0,
+          "lamps": true,
+          "controls": {
+            "Door.L": 0,
+            "Door.R": 0,
+            "Steer": 0,
+            "Aero": 0,
+            "Airbrake": 0,
+            "Race": 0,
+            "Roll": 0,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 387.75980000000067,
+            "Explode": 0
+          },
+          "V8Spread": 1,
+          "V8Unit": "liners.R"
+        }
+      }
+    ],
+    "Senna_V8_Groups_Lite.zip": [
+      {
+        "path": "Index.json",
+        "size": 13434,
+        "sha256": "525f8b61b168d39ab56d79a75c48eeee46dc59e488433350b116141828e7fdf7",
+        "groups": 53
+      },
+      {
+        "path": "00-V8.glb",
+        "size": 31631184,
+        "sha256": "e14c4090acd7e6cd3407025163aae808019077b214fc25c9e1a06a0f46abd6f1",
+        "meshes": 3345,
+        "triangles": 986858,
+        "pose": {
+          "version": 1,
+          "view": "strip",
+          "finish": 0,
+          "lamps": true,
+          "controls": {
+            "Door.L": 0,
+            "Door.R": 0,
+            "Steer": 0,
+            "Aero": 0,
+            "Airbrake": 0,
+            "Race": 0,
+            "Roll": 0,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 0,
+            "Explode": 0
+          },
+          "V8Spread": 0
+        }
+      },
+      {
+        "path": "01-case.glb",
+        "size": 4084252,
+        "sha256": "a015846528b550d3ca37b05a3444050d8e09a634045ffcdc9de3fb1fa62120e9",
+        "id": "case",
+        "label": "缸体",
+        "number": 1,
+        "meshes": 367,
+        "triangles": 120210
+      },
+      {
+        "path": "02-box.glb",
+        "size": 2021132,
+        "sha256": "f9efdcd2958e6a45cd039daa054fce4a85eb0b73be574cb1ab0e29a87e6a8423",
+        "id": "box",
+        "label": "七速变速箱",
+        "number": 2,
+        "meshes": 274,
+        "triangles": 62544
+      },
+      {
+        "path": "03-tail.glb",
+        "size": 316972,
+        "sha256": "369e2276756a9925655ed8bca8b886ab5d170a56d3299fefa1b92206032bfccf",
+        "id": "tail",
+        "label": "消声器与排气尾管",
+        "number": 3,
+        "meshes": 25,
+        "triangles": 13526
+      },
+      {
+        "path": "04-plenum.glb",
+        "size": 553264,
+        "sha256": "ceeac6ba45cf31fc66912a86c1f918f31cb2ac3089e0fa7528bc3e55f480dee0",
+        "id": "plenum",
+        "label": "碳纤维进气箱",
+        "number": 4,
+        "meshes": 21,
+        "triangles": 16440
+      },
+      {
+        "path": "05-intake.glb",
+        "size": 515148,
+        "sha256": "0c7ac9469b66f247787e610b0043a7bf5ea9926e92efe168a3b00e7a12c7adcf",
+        "id": "intake",
+        "label": "进气歧管与水管",
+        "number": 5,
+        "meshes": 42,
+        "triangles": 16416
+      },
+      {
+        "path": "06-firewall.glb",
+        "size": 191340,
+        "sha256": "caeaad4d8431490ec1ceceed69fd8c1fc0b9ed42c79a2da0612175e204013a90",
+        "id": "firewall",
+        "label": "后舱隔热板",
+        "number": 6,
+        "meshes": 8,
+        "triangles": 5086
+      },
+      {
+        "path": "07-alternator.glb",
+        "size": 327764,
+        "sha256": "fbde3d1f35c2d6caaea04cd5826720c383188786b116c8c5b3a7bd9855b68bd7",
+        "id": "alternator",
+        "label": "发电机",
+        "number": 7,
+        "meshes": 49,
+        "triangles": 9716
+      },
+      {
+        "path": "08-belt.glb",
+        "size": 340492,
+        "sha256": "8cf7fd7dd3b46ca004c97eda7ced5f3aa159c20b8581eb80ec68fd8734bc670e",
+        "id": "belt",
+        "label": "附件皮带与轮系",
+        "number": 8,
+        "meshes": 34,
+        "triangles": 11664
+      },
+      {
+        "path": "09-sump.glb",
+        "size": 44280,
+        "sha256": "7577bff09a49a547f1a5ffd7e62325602a19df0fc70001cab3692a620f8e0da3",
+        "id": "sump",
+        "label": "干式油底壳",
+        "number": 9,
+        "meshes": 3,
+        "triangles": 828
+      },
+      {
+        "path": "10-pump.glb",
+        "size": 157576,
+        "sha256": "04588a8d1c7f19c5fc064e5bc66977d45a04125b9969c13f7c3085823e119a41",
+        "id": "pump",
+        "label": "机油回收管与滤网",
+        "number": 10,
+        "meshes": 15,
+        "triangles": 4446
+      },
+      {
+        "path": "11-ladder.glb",
+        "size": 399300,
+        "sha256": "7b4cc55323a3217c199caf7a31eafa5a0d90de5ad0efcd29afce1d0608f1b625",
+        "id": "ladder",
+        "label": "下座架",
+        "number": 11,
+        "meshes": 52,
+        "triangles": 10252
+      },
+      {
+        "path": "12-bearing.glb",
+        "size": 608404,
+        "sha256": "4eda8821388c4406883b1082aeba2a4891116d8f0ba77cfdaa59edc234af1640",
+        "id": "bearing",
+        "label": "主轴承盖",
+        "number": 12,
+        "meshes": 70,
+        "triangles": 15860
+      },
+      {
+        "path": "13-rotor.glb",
+        "size": 4172452,
+        "sha256": "41e1738d18151211e2c4db61a002bbb6542e9bedb7582cbd7c733520a356b2fa",
+        "id": "rotor",
+        "label": "曲轴连杆与活塞",
+        "number": 13,
+        "meshes": 397,
+        "triangles": 144968
+      },
+      {
+        "path": "14-guards.L.glb",
+        "size": 356880,
+        "sha256": "e87d73566f00c3405c1d5b5c0d4ad23a5fe5925a2cab67fcef051acabd390359",
+        "id": "guards.L",
+        "label": "左隔热罩",
+        "number": 14,
+        "meshes": 40,
+        "triangles": 12540
+      },
+      {
+        "path": "15-turbo.L.glb",
+        "size": 435652,
+        "sha256": "84c366745cbafd6db8cccbf1b8cfcb3df7122159b36b96b748c6c25f9c673db9",
+        "id": "turbo.L",
+        "label": "左涡轮增压器",
+        "number": 15,
+        "meshes": 44,
+        "triangles": 15970
+      },
+      {
+        "path": "16-headers.L.glb",
+        "size": 184840,
+        "sha256": "8b53363cf0510d79b9afd08757bca5597cfca0504e35e2dce10c8245fbf6cf8b",
+        "id": "headers.L",
+        "label": "左排气歧管",
+        "number": 16,
+        "meshes": 20,
+        "triangles": 6844
+      },
+      {
+        "path": "17-charge.L.glb",
+        "size": 294088,
+        "sha256": "51b07bccdd5426c2b9d0fe97ed346b693374508bc2cc934d342dc321a7e3ccef",
+        "id": "charge.L",
+        "label": "左增压管线",
+        "number": 17,
+        "meshes": 34,
+        "triangles": 10244
+      },
+      {
+        "path": "18-air.L.glb",
+        "size": 375016,
+        "sha256": "2fc76bebc13d5a1e219cfa0fff9ded105fb240d2f8a5f2ee819ce5a1ad26403a",
+        "id": "air.L",
+        "label": "左进气管与节气门",
+        "number": 18,
+        "meshes": 44,
+        "triangles": 13814
+      },
+      {
+        "path": "19-pipes.L.glb",
+        "size": 564320,
+        "sha256": "43d391a179c599045c8dbaddf11b01e22b333f987e02ed9ff21501552d973bbb",
+        "id": "pipes.L",
+        "label": "左排气管与传感器",
+        "number": 19,
+        "meshes": 63,
+        "triangles": 20290
+      },
+      {
+        "path": "20-mount.L.glb",
+        "size": 44856,
+        "sha256": "4860384fa66df320043353d4422740d3d13a7d024d9757784c3a58535b050fcd",
+        "id": "mount.L",
+        "label": "左支承臂",
+        "number": 20,
+        "meshes": 8,
+        "triangles": 1136
+      },
+      {
+        "path": "21-fuel.L.glb",
+        "size": 116340,
+        "sha256": "3af7130aecf25bf0842abb93c5095e36cfa5409b38f3015d4751c85d8c7d6ba8",
+        "id": "fuel.L",
+        "label": "左燃油分配管",
+        "number": 21,
+        "meshes": 19,
+        "triangles": 3740
+      },
+      {
+        "path": "22-chain.L.glb",
+        "size": 1702616,
+        "sha256": "b81e28310bdc63e52102b439ac67098b56efd449e792c13f768c4cde821f0146",
+        "id": "chain.L",
+        "label": "左正时链条与链轮",
+        "number": 22,
+        "meshes": 276,
+        "triangles": 40072
+      },
+      {
+        "path": "23-coils.L.glb",
+        "size": 376900,
+        "sha256": "fb3df1398383887cc99d52f1bc6992293419dfac3f0ceaae751a02e43c147fc2",
+        "id": "coils.L",
+        "label": "左点火线圈与线束",
+        "number": 23,
+        "meshes": 52,
+        "triangles": 13802
+      },
+      {
+        "path": "24-cover.L.glb",
+        "size": 283040,
+        "sha256": "7338b78672debf501d03c4f02278ce0d06060d25e3fbb2ca33efa144081e04ed",
+        "id": "cover.L",
+        "label": "左气门室盖",
+        "number": 24,
+        "meshes": 30,
+        "triangles": 7083
+      },
+      {
+        "path": "25-caps.L.glb",
+        "size": 445492,
+        "sha256": "d46eb1992921f6dd06322a04a0c976ac759b72b00ace22df4cacacf799bf5af8",
+        "id": "caps.L",
+        "label": "左凸轮轴盖",
+        "number": 25,
+        "meshes": 60,
+        "triangles": 11680
+      },
+      {
+        "path": "26-cams.L.glb",
+        "size": 378852,
+        "sha256": "e9dc49d3c4d62e738de55c801f6b1dbec60252aac2bad91ccfcbe7c6a5b9fb82",
+        "id": "cams.L",
+        "label": "左进排气凸轮轴",
+        "number": 26,
+        "meshes": 44,
+        "triangles": 13256
+      },
+      {
+        "path": "27-valves.L.glb",
+        "size": 1140208,
+        "sha256": "3ebe9a24b4fb2e3e13078fdc8b758eda322c04f46d6f396f71bf04ec17bdc952",
+        "id": "valves.L",
+        "label": "左气门组",
+        "number": 27,
+        "meshes": 128,
+        "triangles": 40064
+      },
+      {
+        "path": "28-plugs.L.glb",
+        "size": 231940,
+        "sha256": "510ad6022f6eef01a617c69e05beeb3591488934d80efe698e456276b9ed1188",
+        "id": "plugs.L",
+        "label": "左火花塞",
+        "number": 28,
+        "meshes": 32,
+        "triangles": 6224
+      },
+      {
+        "path": "29-heads.L.glb",
+        "size": 1051664,
+        "sha256": "89f8cb138268b9a37275d24e4fd4dc7af1e792f05ad365df6314b725254bb6fd",
+        "id": "heads.L",
+        "label": "左气缸盖",
+        "number": 29,
+        "meshes": 39,
+        "triangles": 31991
+      },
+      {
+        "path": "30-nuts.L.glb",
+        "size": 151404,
+        "sha256": "6f1c0a4124a570236c09252fa67dd380fc74cbe6e861f46f1cf540b4f3830572",
+        "id": "nuts.L",
+        "label": "左缸盖锁紧螺母",
+        "number": 30,
+        "meshes": 20,
+        "triangles": 3800
+      },
+      {
+        "path": "31-seal.L.glb",
+        "size": 214920,
+        "sha256": "339e04daf9bd43cf851061e4464c3e367c45f97aff5bdc1c8cc0f1b237eec178",
+        "id": "seal.L",
+        "label": "左气缸垫",
+        "number": 31,
+        "meshes": 1,
+        "triangles": 6393
+      },
+      {
+        "path": "32-stud.L.glb",
+        "size": 88384,
+        "sha256": "8504501fde041ca1fca0766072055b79ce0c90e0faf8331a498075c16d4c5f68",
+        "id": "stud.L",
+        "label": "左缸盖螺柱",
+        "number": 32,
+        "meshes": 20,
+        "triangles": 1920
+      },
+      {
+        "path": "33-liners.L.glb",
+        "size": 573212,
+        "sha256": "d710a34c8c8bce06b8d335161bd4c1658bc5625b481e55554ff66de58a0eb6bd",
+        "id": "liners.L",
+        "label": "左缸套",
+        "number": 33,
+        "meshes": 20,
+        "triangles": 16640
+      },
+      {
+        "path": "34-guards.R.glb",
+        "size": 356900,
+        "sha256": "1c0a813dc3d1db139d96b0130fe63d9ac277a4c7525ec715ad9393ec40e9ef4d",
+        "id": "guards.R",
+        "label": "右隔热罩",
+        "number": 34,
+        "meshes": 40,
+        "triangles": 12540
+      },
+      {
+        "path": "35-turbo.R.glb",
+        "size": 435696,
+        "sha256": "9ec988bf2b0c1c41dfc2451e969280aea65befbdb063bede38dc68c201e9ab87",
+        "id": "turbo.R",
+        "label": "右涡轮增压器",
+        "number": 35,
+        "meshes": 44,
+        "triangles": 15970
+      },
+      {
+        "path": "36-headers.R.glb",
+        "size": 184860,
+        "sha256": "a236b93d212b3038179926554685a7d5fe6af51f2113c65c939dd540ce77cb2c",
+        "id": "headers.R",
+        "label": "右排气歧管",
+        "number": 36,
+        "meshes": 20,
+        "triangles": 6844
+      },
+      {
+        "path": "37-charge.R.glb",
+        "size": 294124,
+        "sha256": "f61345f3332aba8a868ca5f59bb01992aa385624afa6f747f8333bd027251406",
+        "id": "charge.R",
+        "label": "右增压管线",
+        "number": 37,
+        "meshes": 34,
+        "triangles": 10244
+      },
+      {
+        "path": "38-air.R.glb",
+        "size": 375060,
+        "sha256": "b5b82bad94d632294d456a8d22374c0c5c1dea586f6326c41042bfc9bcab1346",
+        "id": "air.R",
+        "label": "右进气管与节气门",
+        "number": 38,
+        "meshes": 44,
+        "triangles": 13814
+      },
+      {
+        "path": "39-pipes.R.glb",
+        "size": 564384,
+        "sha256": "85dae492cb2c04fd1cbc755092706f9fa33d4c9c8b9fd4318a8b534fe09bec57",
+        "id": "pipes.R",
+        "label": "右排气管与传感器",
+        "number": 39,
+        "meshes": 63,
+        "triangles": 20290
+      },
+      {
+        "path": "40-mount.R.glb",
+        "size": 44864,
+        "sha256": "849b5c02f836a7fb0fcc87e1f36acc77a48fe7f7bf5ae055ca62e9e0a5872b9d",
+        "id": "mount.R",
+        "label": "右支承臂",
+        "number": 40,
+        "meshes": 8,
+        "triangles": 1136
+      },
+      {
+        "path": "41-fuel.R.glb",
+        "size": 116360,
+        "sha256": "01c0a3bbdc4c4c7b79c1b23f879cb309048d1bc9ee018942a831fd66505a1a12",
+        "id": "fuel.R",
+        "label": "右燃油分配管",
+        "number": 41,
+        "meshes": 19,
+        "triangles": 3740
+      },
+      {
+        "path": "42-chain.R.glb",
+        "size": 1703044,
+        "sha256": "2b0b7c2f09417a047af6612d6a878fd5b4eb435a5494e255d86f83b4e3108db9",
+        "id": "chain.R",
+        "label": "右正时链条与链轮",
+        "number": 42,
+        "meshes": 276,
+        "triangles": 40072
+      },
+      {
+        "path": "43-coils.R.glb",
+        "size": 376948,
+        "sha256": "a1832aff88539f2de7572c2e85d1cde2be6633ebba8e82d514888d5e76e9268c",
+        "id": "coils.R",
+        "label": "右点火线圈与线束",
+        "number": 43,
+        "meshes": 52,
+        "triangles": 13802
+      },
+      {
+        "path": "44-cover.R.glb",
+        "size": 282080,
+        "sha256": "503b49d508256058b2186e38a0c5812937f9d6bcbf16292806078ff4af043023",
+        "id": "cover.R",
+        "label": "右气门室盖",
+        "number": 44,
+        "meshes": 30,
+        "triangles": 7051
+      },
+      {
+        "path": "45-caps.R.glb",
+        "size": 445480,
+        "sha256": "952dc7efffca2f20b330013d070fd905ce07f2466290e00fed1c1e52bd77b517",
+        "id": "caps.R",
+        "label": "右凸轮轴盖",
+        "number": 45,
+        "meshes": 60,
+        "triangles": 11680
+      },
+      {
+        "path": "46-cams.R.glb",
+        "size": 378956,
+        "sha256": "616830ed94f9d1bfbad54c215954a452ec40609fd7055fb1c2b4892941d6bdeb",
+        "id": "cams.R",
+        "label": "右进排气凸轮轴",
+        "number": 46,
+        "meshes": 44,
+        "triangles": 13256
+      },
+      {
+        "path": "47-valves.R.glb",
+        "size": 1140360,
+        "sha256": "9731f7b34b02f2b98b25acff5ff2f6b93fdd4f17ee354729359774c4574166c1",
+        "id": "valves.R",
+        "label": "右气门组",
+        "number": 47,
+        "meshes": 128,
+        "triangles": 40064
+      },
+      {
+        "path": "48-plugs.R.glb",
+        "size": 231968,
+        "sha256": "c66c59a18d616371dbdac5c221397beaa83e574347bbf8e29e761bd37d6c91c7",
+        "id": "plugs.R",
+        "label": "右火花塞",
+        "number": 48,
+        "meshes": 32,
+        "triangles": 6224
+      },
+      {
+        "path": "49-heads.R.glb",
+        "size": 1050224,
+        "sha256": "43449158f2d20800694cdede7445894f84121b494fb4ba8d068552de6be0a50b",
+        "id": "heads.R",
+        "label": "右气缸盖",
+        "number": 49,
+        "meshes": 39,
+        "triangles": 31921
+      },
+      {
+        "path": "50-nuts.R.glb",
+        "size": 151456,
+        "sha256": "83d84a086c8b0583d5c3be78f6d3514f222c78e6184097f0a950603a3ce35ba2",
+        "id": "nuts.R",
+        "label": "右缸盖锁紧螺母",
+        "number": 50,
+        "meshes": 20,
+        "triangles": 3800
+      },
+      {
+        "path": "51-seal.R.glb",
+        "size": 215412,
+        "sha256": "8f7c0366e66593fe24bdc7414dff7fe658c7094be4154629c0c86209e34616e4",
+        "id": "seal.R",
+        "label": "右气缸垫",
+        "number": 51,
+        "meshes": 1,
+        "triangles": 6391
+      },
+      {
+        "path": "52-stud.R.glb",
+        "size": 88400,
+        "sha256": "1006ce30b194d17c63ed9b2d6cb699158ef909d8dc901779e861ac0a9a79ba07",
+        "id": "stud.R",
+        "label": "右缸盖螺柱",
+        "number": 52,
+        "meshes": 20,
+        "triangles": 1920
+      },
+      {
+        "path": "53-liners.R.glb",
+        "size": 573232,
+        "sha256": "869217e113630a3417f375d279a63c7e2d1106f781090630f14aa5a4f1b082e5",
+        "id": "liners.R",
+        "label": "右缸套",
+        "number": 53,
+        "meshes": 20,
+        "triangles": 16640
+      }
+    ],
+    "Senna_Poses_Lite.zip": [
+      {
+        "path": "01-Car.glb",
+        "size": 99599976,
+        "sha256": "ca1e093c0ac01d9689b66391d833425155a73cdf429a9b6c29845a99c19b0d00",
+        "label": "整车联动姿态",
+        "meshes": 7083,
+        "triangles": 3233555,
+        "pose": {
+          "version": 1,
+          "view": "hero",
+          "finish": 1,
+          "lamps": false,
+          "controls": {
+            "Door.L": 1,
+            "Door.R": 0,
+            "Steer": 0.66,
+            "Aero": 1,
+            "Airbrake": 1,
+            "Race": 0.78,
+            "Roll": 3060,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 0,
+            "Explode": 0
+          }
+        }
+      },
+      {
+        "path": "02-Section.glb",
+        "size": 46281364,
+        "sha256": "e7bdfa32ac840e98499fe5b960c8b4fe387cb1412bdfec3144c2624393249709",
+        "label": "车身截面",
+        "meshes": 3238,
+        "triangles": 1495720,
+        "pose": {
+          "version": 1,
+          "view": "longsection",
+          "finish": 1,
+          "lamps": false,
+          "controls": {
+            "Door.L": 1,
+            "Door.R": 0,
+            "Steer": 0.66,
+            "Aero": 1,
+            "Airbrake": 1,
+            "Race": 0.78,
+            "Roll": 3060,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 167,
+            "Explode": 0
+          },
+          "section": [
+            0,
+            0,
+            -1,
+            -0.039060000000000095
+          ]
+        }
+      },
+      {
+        "path": "03-Hub.glb",
+        "size": 4676040,
+        "sha256": "238b0fc488fdeb6e71040bfd1e8a2905743cdd3e823e021bbe75c50b21e833d0",
+        "label": "轮毂分解",
+        "meshes": 110,
+        "triangles": 151212,
+        "pose": {
+          "version": 1,
+          "view": "spinHub",
+          "finish": 1,
+          "lamps": false,
+          "controls": {
+            "Door.L": 1,
+            "Door.R": 0,
+            "Steer": 0.66,
+            "Aero": 1,
+            "Airbrake": 1,
+            "Race": 0.78,
+            "Roll": 3060,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 0,
+            "Explode": 0.64
+          }
+        }
+      },
+      {
+        "path": "04-Block.glb",
+        "size": 10783144,
+        "sha256": "4eb1123ffed78fa633a870dad50ebe6a0f819e26e91d6bbb9c9abff2ea5db2ec",
+        "label": "缸体与曲轴",
+        "meshes": 984,
+        "triangles": 333684,
+        "pose": {
+          "version": 1,
+          "view": "shortBlock",
+          "finish": 1,
+          "lamps": false,
+          "controls": {
+            "Door.L": 1,
+            "Door.R": 0,
+            "Steer": 0.66,
+            "Aero": 1,
+            "Airbrake": 1,
+            "Race": 0.78,
+            "Roll": 3060,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 167,
+            "Explode": 0
+          }
+        }
+      },
+      {
+        "path": "05-EngineSection.glb",
+        "size": 4114624,
+        "sha256": "c497c3bb4a942caa37d433c6cf6f0943e0635fdcbae2d582e2d7ae1df5bb8b1b",
+        "label": "发动机截面",
+        "meshes": 523,
+        "triangles": 138462,
+        "pose": {
+          "version": 1,
+          "view": "cutmotor",
+          "finish": 1,
+          "lamps": false,
+          "controls": {
+            "Door.L": 1,
+            "Door.R": 0,
+            "Steer": 0.66,
+            "Aero": 1,
+            "Airbrake": 1,
+            "Race": 0.78,
+            "Roll": 3060,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 167,
+            "Explode": 0
+          },
+          "section": [
+            1,
+            0,
+            0,
+            -1.161685
+          ]
+        }
+      },
+      {
+        "path": "06-Piston.glb",
+        "size": 48836,
+        "sha256": "30e0f5605a81ea3800ed4e9070f4b19099684af43b8b726330e418f1944c9678",
+        "label": "活塞锻件",
+        "meshes": 1,
+        "triangles": 1728,
+        "pose": {
+          "version": 1,
+          "view": "hero",
+          "finish": 0,
+          "lamps": true,
+          "controls": {
+            "Door.L": 0,
+            "Door.R": 0,
+            "Steer": 0,
+            "Aero": 0,
+            "Airbrake": 0,
+            "Race": 0,
+            "Roll": 0,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 0,
+            "Explode": 0
+          },
+          "object": "Piston  |  forging"
+        }
+      }
+    ],
+    "Senna_Engine_Poses_Lite.zip": [
+      {
+        "path": "01-Assembled.glb",
+        "size": 31631700,
+        "sha256": "5a63e47ee67e56699ef738587d3ad0742af83f438bacc0667e7b6e139253af57",
+        "label": "组装姿态",
+        "meshes": 3345,
+        "triangles": 986858,
+        "pose": {
+          "version": 1,
+          "view": "strip",
+          "finish": 0,
+          "lamps": true,
+          "controls": {
+            "Door.L": 0,
+            "Door.R": 0,
+            "Steer": 0,
+            "Aero": 0,
+            "Airbrake": 0,
+            "Race": 0,
+            "Roll": 0,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 157,
+            "Explode": 0
+          },
+          "V8Spread": 0
+        }
+      },
+      {
+        "path": "02-Exploded.glb",
+        "size": 31631796,
+        "sha256": "74a938287673556766fd6442576290a3527758b5a9321b36d25cb5e9f4740e1c",
+        "label": "分解姿态",
+        "meshes": 3345,
+        "triangles": 986858,
+        "pose": {
+          "version": 1,
+          "view": "strip",
+          "finish": 0,
+          "lamps": true,
+          "controls": {
+            "Door.L": 0,
+            "Door.R": 0,
+            "Steer": 0,
+            "Aero": 0,
+            "Airbrake": 0,
+            "Race": 0,
+            "Roll": 0,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 157,
+            "Explode": 0
+          },
+          "V8Spread": 1
+        }
+      },
+      {
+        "path": "03-Core.glb",
+        "size": 21974680,
+        "sha256": "19e27e25c79f1e36f28db01b31ec5f8746961a26de2b2551a4be52db4e87fcfa",
+        "label": "内部机构",
+        "meshes": 2244,
+        "triangles": 654706,
+        "pose": {
+          "version": 1,
+          "view": "central",
+          "finish": 0,
+          "lamps": true,
+          "controls": {
+            "Door.L": 0,
+            "Door.R": 0,
+            "Steer": 0,
+            "Aero": 0,
+            "Airbrake": 0,
+            "Race": 0,
+            "Roll": 0,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 363.6652000000009,
+            "Explode": 0
+          },
+          "V8Spread": 1
+        }
+      },
+      {
+        "path": "04-Cycle.glb",
+        "size": 31631964,
+        "sha256": "7212dd0dbf58dcca7db3c639053c26fcdfc979107a48ba2672005e407bed90f4",
+        "label": "双圈终点",
+        "meshes": 3345,
+        "triangles": 986858,
+        "pose": {
+          "version": 1,
+          "view": "strip",
+          "finish": 0,
+          "lamps": true,
+          "controls": {
+            "Door.L": 0,
+            "Door.R": 0,
+            "Steer": 0,
+            "Aero": 0,
+            "Airbrake": 0,
+            "Race": 0,
+            "Roll": 0,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 720,
+            "Explode": 0
+          },
+          "V8Spread": 1
+        }
+      },
+      {
+        "path": "Examples/01-case.glb",
+        "size": 4084252,
+        "sha256": "d369527720397220021fd9229ffc499bec54362dc0628e6e0e1bd529f2c05fd4",
+        "label": "缸体",
+        "meshes": 367,
+        "triangles": 120210,
+        "pose": {
+          "version": 1,
+          "view": "strip",
+          "finish": 0,
+          "lamps": true,
+          "controls": {
+            "Door.L": 0,
+            "Door.R": 0,
+            "Steer": 0,
+            "Aero": 0,
+            "Airbrake": 0,
+            "Race": 0,
+            "Roll": 0,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 0,
+            "Explode": 0
+          },
+          "V8Spread": 1,
+          "V8Unit": "case"
+        }
+      },
+      {
+        "path": "Examples/13-rotor.glb",
+        "size": 4173736,
+        "sha256": "c9071b1e538984001f4828f48d1bfabb96f6ff9b32b7f0ccec146b55db3206b7",
+        "label": "曲轴连杆与活塞",
+        "meshes": 397,
+        "triangles": 144968,
+        "pose": {
+          "version": 1,
+          "view": "strip",
+          "finish": 0,
+          "lamps": true,
+          "controls": {
+            "Door.L": 0,
+            "Door.R": 0,
+            "Steer": 0,
+            "Aero": 0,
+            "Airbrake": 0,
+            "Race": 0,
+            "Roll": 0,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 62.96479999999983,
+            "Explode": 0
+          },
+          "V8Spread": 1,
+          "V8Unit": "rotor"
+        }
+      },
+      {
+        "path": "Examples/22-chain.L.glb",
+        "size": 1702792,
+        "sha256": "99b1e6edb6deb31c2d98c3e2b43c696f76be4a87d78cfcf853e6663611466cc3",
+        "label": "左正时链条与链轮",
+        "meshes": 276,
+        "triangles": 40072,
+        "pose": {
+          "version": 1,
+          "view": "strip",
+          "finish": 0,
+          "lamps": true,
+          "controls": {
+            "Door.L": 0,
+            "Door.R": 0,
+            "Steer": 0,
+            "Aero": 0,
+            "Airbrake": 0,
+            "Race": 0,
+            "Roll": 0,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 188.94159999999997,
+            "Explode": 0
+          },
+          "V8Spread": 1,
+          "V8Unit": "chain.L"
+        }
+      },
+      {
+        "path": "Examples/23-coils.L.glb",
+        "size": 376880,
+        "sha256": "c32a0f9b96bf6f76f702fe5ca4bb4387a8b12a38fa6511ea32c7a6bd0881b92c",
+        "label": "左点火线圈与线束",
+        "meshes": 52,
+        "triangles": 13802,
+        "pose": {
+          "version": 1,
+          "view": "strip",
+          "finish": 0,
+          "lamps": true,
+          "controls": {
+            "Door.L": 0,
+            "Door.R": 0,
+            "Steer": 0,
+            "Aero": 0,
+            "Airbrake": 0,
+            "Race": 0,
+            "Roll": 0,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 253.8770000000002,
+            "Explode": 0
+          },
+          "V8Spread": 1,
+          "V8Unit": "coils.L"
+        }
+      },
+      {
+        "path": "Examples/53-liners.R.glb",
+        "size": 573224,
+        "sha256": "13c0d78dba58420d54636490968a6e1302d744707c71fa2ea26ca4297a1a45a7",
+        "label": "右缸套",
+        "meshes": 20,
+        "triangles": 16640,
+        "pose": {
+          "version": 1,
+          "view": "strip",
+          "finish": 0,
+          "lamps": true,
+          "controls": {
+            "Door.L": 0,
+            "Door.R": 0,
+            "Steer": 0,
+            "Aero": 0,
+            "Airbrake": 0,
+            "Race": 0,
+            "Roll": 0,
+            "Display": 0,
+            "FrontService": 0,
+            "OilService": 0,
+            "Fuel": 0,
+            "Coolant": 0,
+            "Crank": 389.6832000000011,
+            "Explode": 0
+          },
+          "V8Spread": 1,
+          "V8Unit": "liners.R"
+        }
+      }
+    ],
+    "Senna_Macro_Subtitles.zip": [
+      {
+        "path": "Senna_Prelude_4K.zh-CN.srt",
+        "size": 304,
+        "sha256": "1984229779faa2cdbb449aa977bd9a88e248a791c07352e8eea00b23fccb6a82",
+        "film": "Senna_Prelude_4K.mp4",
+        "cues": 4
+      },
+      {
+        "path": "Senna_Prelude_4K.zh-CN.vtt",
+        "size": 279,
+        "sha256": "4cc468658e0137c70a8319864591dde8fe2acf1189dde074ffe6370c2729958e",
+        "film": "Senna_Prelude_4K.mp4",
+        "cues": 4
+      }
+    ]
+  }
+}

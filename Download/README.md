@@ -53,6 +53,8 @@ python download.py --join --cache Packages --dest Studio
 
 [渲染序列](Frames.md)单独分发，共 3,240 张 4K PNG，可按镜头下载。上表的 all 不包含这些原始帧。
 
+另有 [V8 分组、整车和动力总成姿态](Studies/README.md)，可在[补充发行版](https://github.com/helloZ10001/McLaren-Senna/releases/tag/v1.0.0-components)单独下载。
+
 ## 发行附件索引
 
 链接对应当前固定版本。只有原件的组成部分会列入完整组合，同内容的便携包或单文件仍可独立下载。

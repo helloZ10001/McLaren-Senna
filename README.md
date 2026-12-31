@@ -40,6 +40,12 @@
 
 [整车结构与参考资料](Senna/README_中文.md) · [建模脚本](Senna/Source) · [独立发动机工程](Senna/Powertrain/Senna_V8.blend) · [48.5 秒结构动画](https://github.com/helloZ10001/McLaren-Senna/releases/download/v1.0.0/McLaren_Senna.mp4)
 
+## V8 分组与剖面
+
+[53 组精细版 GLB · 46 MB](https://github.com/helloZ10001/McLaren-Senna/releases/download/v1.0.0-components/Senna_V8_Groups_HD.zip) · [53 组轻量版 · 20 MB](https://github.com/helloZ10001/McLaren-Senna/releases/download/v1.0.0-components/Senna_V8_Groups_Lite.zip) · [全部部件与姿态](Download/Studies/README.md)
+
+每套都包含一个完整总成和 53 个独立文件。分件沿用装配坐标，可以直接导入同一场景。另有车身纵剖、轮毂分解、发动机内部等 30 份静态姿态文件和重新导出脚本。
+
 ## 剪辑与重建
 
 [影片工程](Senna_Film/README_中文.md)将画面、透明图层、声音和字幕分开保存。只看正片可以直接下载页首的 MP4。需要重剪时，从[发行页](https://github.com/helloZ10001/McLaren-Senna/releases/tag/v1.0.0)获取 [download.py](https://github.com/helloZ10001/McLaren-Senna/releases/download/v1.0.0/download.py)，用 Python 3.11 或更新版本执行。
