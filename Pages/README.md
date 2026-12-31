@@ -13,3 +13,9 @@ python Pages/build.py ../Exhibition
 启动任意支持 HTTP Range 的本地静态服务器，以输出目录为根目录进行检查。部署时保留 .nojekyll、ultra、字幕和索引文件的相对位置。4K 流使用 HLS 分段传输，页面也保留较低清晰度的 MP4 路径。在片库中点选章节，可直接跳到对应镜头。分段与原始 4K 文件使用同一时间轴。
 
 hls.light.min.js 是随作品分发的 hls.js 浏览器构建，授权条款保存在 [HLS-LICENSE.txt](HLS-LICENSE.txt)。仓库的 gh-pages 分支包含可直接托管的静态成品。
+
+## 1080P 快速定位
+
+手动选择 1080P 时，播放器直接读取带有文件头索引的 7.4 Mbps 视频。自动清晰度继续按网络状况分段请求，4K 以 HLS 分段传输原片的音视频流，不重新编码。这样从片尾切换清晰度时可以直接定位到附近的关键帧。
+
+若从 v1.0.0 发行附件开始还原，直接打开 Web/site 即可使用原始展厅。要复现最新的 GitHub Pages 版本，请在下载并解压后使用主分支的 [build.py](build.py) 替换项目内的 Pages/build.py，再运行上面的构建命令。

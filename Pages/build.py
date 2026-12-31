@@ -73,7 +73,13 @@ def build():
         for row in raw['streams']:
             if row['key']=='2160':row['src']='ultra/film.m3u8'
             if row['key']=='1080':
-                skip.add(base/row['src']);row['src']=raw['fast']['src']
+                # Manual selection needs a front-loaded MP4 index. The adaptive stream
+                # uses sparse byte ranges and must stay separate from native seeking.
+                hd=base/row['src']
+                with hd.open('rb') as f:
+                    data=f.read(512)
+                if b'moov' not in data or hd.stat().st_size>=100*1024*1024:
+                    raise ValueError('Use the indexed 1080p MP4 in the Web archive')
         new=publish_asset('catalogue','window.P15 = '+json.dumps(raw,ensure_ascii=False,separators=(',',':'))+';\n')
         page=exact(page,file(catalog),new)
         skip.add(catalog)
@@ -89,7 +95,6 @@ def build():
     }else{film.src=stream.src;film.load()}""")
         page=exact(page,file(code),publish_asset('screen',js))
         page=page.replace(file(high),file_url).replace('download="Senna_Showcase_4K.mp4"','rel="noopener"')
-        page=page.replace(file(one('senna-1080p.*.mp4')),raw['fast']['src'])
         page=re.sub(r'<a class="back"[^>]*>.*?</a>',f'<a class="back" href="{repo}" aria-label="GitHub 仓库"><svg><use href="#arrow"/></svg><span>GitHub</span></a>',page,flags=re.S,count=1)
         page=page.replace('<div class="foot-links">',f'<div class="foot-links"><a href="{release}">工程下载</a>')
     else:
@@ -116,7 +121,7 @@ def build():
         page=page.replace('<div class="credits-links">',f'<div class="credits-links"><a href="{release}">工程下载</a><a href="{file_url}">下载 4K 正片</a>')
     for p in sorted(base.rglob('*')):
         if p in skip or not p.is_file() or p==base/'index.html':continue
-        assert p.stat().st_size<100_000_000,p.name
+        assert p.stat().st_size<100*1024*1024,p.name
         copy(p,target/file(p))
     for key in ['hls-route.js','hls.light.min.js','HLS-LICENSE.txt']:copy(src/key,target/'files'/key)
     page=page.replace('<head>','<head>\n  <link rel="canonical" href="'+homepage+'">\n  <meta property="og:url" content="'+homepage+'">',1)
