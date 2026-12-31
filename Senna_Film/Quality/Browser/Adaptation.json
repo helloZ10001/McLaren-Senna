@@ -1,0 +1,273 @@
+{
+  "version": "4fab19c801ff95ee",
+  "environment": "Edge, local HTTP with time-varying bandwidth. 160 ms per request, streamed in blocks of at most 32 KiB. Full 108 seconds, no input after Play.",
+  "schedule": [
+    [
+      0,
+      8.2
+    ],
+    [
+      16,
+      2.02
+    ],
+    [
+      44,
+      3.6
+    ],
+    [
+      70,
+      9.1
+    ]
+  ],
+  "requests": [
+    {
+      "at": 0,
+      "height": 720,
+      "rate": 8.2,
+      "length": 1700940,
+      "ms": 1820
+    },
+    {
+      "at": 5.4,
+      "height": 720,
+      "rate": 8.2,
+      "length": 1184510,
+      "ms": 1327
+    },
+    {
+      "at": 9.4,
+      "height": 1080,
+      "rate": 8.2,
+      "length": 2020862,
+      "ms": 2144
+    },
+    {
+      "at": 12.8,
+      "height": 720,
+      "rate": 8.2,
+      "length": 1495673,
+      "ms": 1629
+    },
+    {
+      "at": 17.8,
+      "height": 720,
+      "rate": 2.02,
+      "length": 1447594,
+      "ms": 5900
+    },
+    {
+      "at": 22.6,
+      "height": 720,
+      "rate": 2.02,
+      "length": 1535292,
+      "ms": 6252
+    },
+    {
+      "at": 27.6,
+      "height": 720,
+      "rate": 2.02,
+      "length": 1659141,
+      "ms": 6731
+    },
+    {
+      "at": 32.8,
+      "height": 720,
+      "rate": 2.02,
+      "length": 1582443,
+      "ms": 6429
+    },
+    {
+      "at": 38,
+      "height": 540,
+      "rate": 2.02,
+      "length": 875192,
+      "ms": 3633
+    },
+    {
+      "at": 43,
+      "height": 540,
+      "rate": 2.02,
+      "length": 877705,
+      "ms": 3648
+    },
+    {
+      "at": 47.6,
+      "height": 540,
+      "rate": 3.6,
+      "length": 851218,
+      "ms": 2051
+    },
+    {
+      "at": 52.6,
+      "height": 540,
+      "rate": 3.6,
+      "length": 966082,
+      "ms": 2312
+    },
+    {
+      "at": 58,
+      "height": 720,
+      "rate": 3.6,
+      "length": 1444251,
+      "ms": 3374
+    },
+    {
+      "at": 62.6,
+      "height": 720,
+      "rate": 3.6,
+      "length": 1697924,
+      "ms": 3947
+    },
+    {
+      "at": 68,
+      "height": 720,
+      "rate": 3.6,
+      "length": 1524898,
+      "ms": 3559
+    },
+    {
+      "at": 73,
+      "height": 720,
+      "rate": 9.1,
+      "length": 1482599,
+      "ms": 1465
+    },
+    {
+      "at": 77.73333333333333,
+      "height": 1080,
+      "rate": 9.1,
+      "length": 1886837,
+      "ms": 1831
+    },
+    {
+      "at": 81,
+      "height": 1080,
+      "rate": 9.1,
+      "length": 2132766,
+      "ms": 2040
+    },
+    {
+      "at": 84.8,
+      "height": 1080,
+      "rate": 9.1,
+      "length": 2103640,
+      "ms": 2030
+    },
+    {
+      "at": 88.4,
+      "height": 1080,
+      "rate": 9.1,
+      "length": 2291032,
+      "ms": 2178
+    },
+    {
+      "at": 92.4,
+      "height": 1080,
+      "rate": 9.1,
+      "length": 1794457,
+      "ms": 1740
+    },
+    {
+      "at": 95.46666666666667,
+      "height": 1080,
+      "rate": 9.1,
+      "length": 1937163,
+      "ms": 1868
+    },
+    {
+      "at": 98.86666666666666,
+      "height": 1080,
+      "rate": 9.1,
+      "length": 2285450,
+      "ms": 2173
+    },
+    {
+      "at": 103,
+      "height": 1080,
+      "rate": 9.1,
+      "length": 2086440,
+      "ms": 2007
+    },
+    {
+      "at": 107,
+      "height": 1080,
+      "rate": 9.1,
+      "length": 435889,
+      "ms": 547
+    }
+  ],
+  "tests": [
+    {
+      "view": "desktop",
+      "dimensions": [
+        [
+          0,
+          720
+        ],
+        [
+          9.383,
+          1080
+        ],
+        [
+          12.785,
+          720
+        ],
+        [
+          38.006,
+          540
+        ],
+        [
+          58.023,
+          720
+        ],
+        [
+          77.739,
+          1080
+        ]
+      ],
+      "waiting": [],
+      "stalled": [],
+      "seek": [],
+      "droppedAt": [
+        [
+          71.629,
+          1
+        ]
+      ],
+      "gaps": [],
+      "chapters": [
+        "从链轮到灯光",
+        "环绕整车",
+        "进入座舱",
+        "轮组与悬架",
+        "车身纵剖",
+        "V8 内部",
+        "动力总成分解与复位",
+        "整车装配",
+        "驶上赛道",
+        "尾声"
+      ],
+      "began": 0,
+      "speed": 1,
+      "source": "stream-feature.5de4483ed8480a7f.mp4",
+      "size": [
+        1280,
+        720
+      ],
+      "before": {
+        "total": 4,
+        "dropped": 0,
+        "corrupt": 0
+      },
+      "end": 108,
+      "activeSeconds": 108.07729999995232,
+      "after": {
+        "total": 3240,
+        "dropped": 1,
+        "corrupt": 0
+      },
+      "droppedPlaying": 1,
+      "sameFile": true
+    }
+  ]
+}

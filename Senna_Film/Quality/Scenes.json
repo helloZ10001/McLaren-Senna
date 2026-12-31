@@ -7,203 +7,203 @@
       "frames": 102,
       "verified_samples": 102,
       "rig": "SENNA",
-      "sha256": "4734cff2a3bd499385ebb283444b3e3fb7551a248a551b09732c74f8f06fe162"
+      "sha256": "99fc71b1ec94b9e04480f1cb73828ff8afc67fc665de8ec64cae9f52ecfc4574"
     },
     {
       "id": "Foil",
       "frames": 90,
       "verified_samples": 90,
       "rig": "SENNA",
-      "sha256": "5cf970b9e35bed0d85f12fbe3b8baf1fb6167f30d08e06e1f0cf1dbccec79018"
+      "sha256": "3bf4a8bfeeb7021335520db5b93fcab21d104c24a9f6de8eaec810d36e107558"
     },
     {
       "id": "Optic",
       "frames": 96,
       "verified_samples": 96,
       "rig": "SENNA",
-      "sha256": "3cb301144a42197a5a647a0edd51edae6e7963fa951ab6fad9aa38d5796a15cb"
+      "sha256": "4180cc78e9c2ccbcb4001390e0498b34ae7ec5bfae4ae74d98ed06cfed14e6da"
     },
     {
       "id": "Approach",
       "frames": 96,
       "verified_samples": 96,
       "rig": "SENNA",
-      "sha256": "1effe501c306816828530a6d813ce093a88bacf721402724a739cb02124d0e12"
+      "sha256": "86bc22339924689ed9c5e2ebe7afb19622eb8a1886ca85b87f5deb1c7675cfa9"
     },
     {
       "id": "Orbit",
       "frames": 294,
       "verified_samples": 294,
       "rig": "SENNA",
-      "sha256": "34cc807b8e2fcecb177cbc708117c96711f57d0f12dd0595b8a8b1e763ce43bd"
+      "sha256": "8eb528c9bf2689837817d0ba727ddbe5a9d0ae25b8d8673dfe0b661e02d7f3f2"
     },
     {
       "id": "Profile",
       "frames": 150,
       "verified_samples": 150,
       "rig": "SENNA",
-      "sha256": "660134f0a4b8ea19e2d31656f073f74c1e472b4aa4d600a8bbd1f99e75894def"
+      "sha256": "b8ea71521fb5377a358c680197fecec5a25d4c8d82cb5a0f766ad75b9fecb152"
     },
     {
       "id": "Dihedral",
       "frames": 96,
       "verified_samples": 96,
       "rig": "SENNA",
-      "sha256": "5a872a2524fc75016dd0315359dae843de776c66d736412980fa9e86b1d0e5fc"
+      "sha256": "d5c7d7eab6eefb8d3c74e9c10e75d632986629d1c07a45aad13711b4c75d8d0e"
     },
     {
       "id": "Pilot",
       "frames": 72,
       "verified_samples": 72,
       "rig": "SENNA",
-      "sha256": "34f0ffeb3d0637a91e883436753691048a792cdb233dada5c255ecd90db47763"
+      "sha256": "cf67c616666683175b7e9cf1476de4f26868804a0a7383bd27005e18f4ff593f"
     },
     {
       "id": "Display",
       "frames": 54,
       "verified_samples": 54,
       "rig": "SENNA",
-      "sha256": "6ceb2bdf2bf02d148c0dd8a6a3b7c2fc9cc256067350efbe5f9ea5462736e8af"
+      "sha256": "95cbe025af0de18d6edbe13978fb60c739a06b5fdee9bdb64b4a0567356ca9b3"
     },
     {
       "id": "Seal",
       "frames": 96,
       "verified_samples": 96,
       "rig": "SENNA",
-      "sha256": "7221ba6364cb8814f6da418b7985449c33c3f8cf985631314fb661955ac3580c"
+      "sha256": "42a0fb960329de819147dc6769d8a633084751c77813148eaffe89de36f9841c"
     },
     {
       "id": "Wheel",
       "frames": 54,
       "verified_samples": 54,
       "rig": "SENNA",
-      "sha256": "959a935f070fb74ae9537bc56f70e73db3c76060c989f2263d17e07cb63c44ba"
+      "sha256": "b4d873e901a8c017f59db1d4997d6b4f4e723e0e55cd7380dd41b8f7389ea8fa"
     },
     {
       "id": "Rim",
       "frames": 180,
       "verified_samples": 180,
       "rig": "SENNA",
-      "sha256": "e601b58fc2ced77f8783a07a59f9e9ef0b4c6ce19446e11fc914389031e8448a"
+      "sha256": "86da70c46aa3b54a6276488d36f7ab7a3320056b231beba469ad783ecb9d8c6a"
     },
     {
       "id": "Disc",
       "frames": 48,
       "verified_samples": 48,
       "rig": "SENNA",
-      "sha256": "19aabbbc6e6a2bd370768f86311549b6a241d268dd3591c3ec3bd0ec7212851b"
+      "sha256": "7d65faac44cd4844afdcae3092c9c837813fb292fd4947a2f7c37006dd9d3608"
     },
     {
       "id": "Suspension",
       "frames": 60,
       "verified_samples": 60,
       "rig": "SENNA",
-      "sha256": "c5537da9da02b972a708ecd8ca79d58dc6b4bf6eaaf8318c8fa53ab6c1814a20"
+      "sha256": "7b84b92028d87baaa95712f91a89ffb7b09b3ee9339fb4d72d9fd4607c728e53"
     },
     {
       "id": "Section",
       "frames": 150,
       "verified_samples": 150,
       "rig": "SENNA",
-      "sha256": "5457e0d71a020cdee52bf58ea7fa605aa898beb8fb4d4b8e8a5878dd91cbfbc0"
+      "sha256": "66f7f29e84e6e4b01d611ce31e630fc82cf4f555ca7c8e7ea9c7a89779232b77"
     },
     {
       "id": "TwinTurbo",
       "frames": 72,
       "verified_samples": 72,
       "rig": "SENNA",
-      "sha256": "756bed1936fe1a9cfdb1833efe4230e6e91906221c88dcb26a17c9105cfacf3d"
+      "sha256": "327acfed7cee0f9d6b9620016a321fe0326771804c24a97ec84da65249fb18ee"
     },
     {
       "id": "ValveTrain",
       "frames": 108,
       "verified_samples": 108,
       "rig": "SENNA",
-      "sha256": "de847aac017a6d91d721deefcb2c1da119c3a1911c0a4526a416563988885204"
+      "sha256": "f6b72e7f0fa12e84404d4706fe51f16caa9c1145a7b9621db8ab8cd33825448b"
     },
     {
       "id": "Bores",
       "frames": 72,
       "verified_samples": 72,
       "rig": "SENNA",
-      "sha256": "653f5cbdc013554ba7e017c366b20127f1f102fc64f6496413b7fdefa02e0c54"
+      "sha256": "4b1f42a68852b291140ee330739ebfa98da22a75b169fd537af8564e2c2c1608"
     },
     {
       "id": "CylinderHead",
       "frames": 60,
       "verified_samples": 60,
       "rig": "SENNA",
-      "sha256": "ea5f4658af742efe65d9438577a9e31b10691ad1bc5321d9ef2cb712f7d8c1b9"
+      "sha256": "9352d50859b2c8843938d678a7910fb44391c193452b729df75fbe4fbfb17dc0"
     },
     {
       "id": "Window",
       "frames": 120,
       "verified_samples": 120,
       "rig": "SENNA",
-      "sha256": "f0485b484b6e79d90027747d9b61d1d814bae1f44b61b9ea733f58e1ccf11734"
+      "sha256": "bee3941957dd93e9c8b426314711165c54df39e89c53030291c92108a2e25b8e"
     },
     {
       "id": "Spread",
       "frames": 172,
       "verified_samples": 172,
       "rig": "V8",
-      "sha256": "e199f9c8898da0c76278885c0ff30c0445b8c66707344c5ac12df3bf63555d41"
+      "sha256": "9034c960469d3cdac28d6f04602a2ed62d02c18e89cb17583114dde6dbc5dcfe"
     },
     {
       "id": "Return",
       "frames": 188,
       "verified_samples": 188,
       "rig": "V8",
-      "sha256": "58f977e59d7faf385bbfc5fda0d6485a65b14e89e3035b1a32d3a3b7c00b09fd"
+      "sha256": "7becd8358b741200425643c24b45316439dbd4ac5ea5703fd9cf9151239e78ce"
     },
     {
       "id": "Disassembly",
       "frames": 84,
       "verified_samples": 84,
       "rig": "SENNA",
-      "sha256": "802889d5e4d9df2a1e4f97e051a9060dc792893f26010e6bb303404f5a682312"
+      "sha256": "9417183dd1d068631f0691cccec59d8eb6b3be567eba5294ea75006f497445f9"
     },
     {
       "id": "Assembly",
       "frames": 78,
       "verified_samples": 78,
       "rig": "SENNA",
-      "sha256": "fde9e157ef065e7b80bf7c83b7287446823b1a57caa2ba4dedcb976aae9628ba"
+      "sha256": "ac2149c6af3e0ecc22bb968942b2d2581926621b05e3efad84fb871148f9424c"
     },
     {
       "id": "Airbrake",
       "frames": 60,
       "verified_samples": 60,
       "rig": "SENNA",
-      "sha256": "01e441e5b9c275bf228ed4ea8c8ac432ea042ee3f84049b3609d3af6762e58a3"
+      "sha256": "3cdb0103a53d88548f97c23ac6a388421da84c9ea8895bf71e2b54e6ea39a735"
     },
     {
       "id": "Grid",
       "frames": 122,
       "verified_samples": 122,
       "rig": "SENNA",
-      "sha256": "2aac9c774df7adaf1babe1130889e3dd23ae113322087c34dd6ab9b44af52769"
+      "sha256": "1a8a3ed0dc79136f2d828e89feef2f67ead20bd88b557201c0ec6a00e9db93ed"
     },
     {
       "id": "Chase",
       "frames": 162,
       "verified_samples": 162,
       "rig": "SENNA",
-      "sha256": "8944d688507e141c7cd3cbebe74ae31390fc720aa7bf75aa62198cbadc8ee8b1"
+      "sha256": "0966792938359a3b3ef5b0c128a180c14a2b9118c58d25fb5551aa4a2b61386f"
     },
     {
       "id": "Pass",
       "frames": 124,
       "verified_samples": 124,
       "rig": "SENNA",
-      "sha256": "dea67196fc2224dfd80af130509e43497f24c80a7005a06432aab4f62d2cb319"
+      "sha256": "a00197b059abeffd0be848bb9f5d8d23c34b67b2e6492005a487d132165602cb"
     },
     {
       "id": "Hero",
       "frames": 180,
       "verified_samples": 180,
       "rig": "SENNA",
-      "sha256": "7e9a8d4cb68ac34b044f65369553a6aa3f42e932e59bb4e4ecc825db35ec45fd"
+      "sha256": "16f0e96d769e0fca75c7de94f3be23c608c0e6f96a62f4befd098eaf355abaef"
     }
   ]
 }

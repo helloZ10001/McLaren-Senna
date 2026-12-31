@@ -1,0 +1,102 @@
+{
+  "version": "4fab19c801ff95ee",
+  "network": "Local, delayed film responses at 5.9 Mbit/s + 32 ms per request",
+  "chapters": [
+    {
+      "title": "从链轮到灯光",
+      "ms": 1748,
+      "time": 0.068
+    },
+    {
+      "title": "V8 内部",
+      "ms": 15,
+      "time": 54.668
+    },
+    {
+      "title": "进入座舱",
+      "ms": 887,
+      "time": 27.668
+    },
+    {
+      "title": "尾声",
+      "ms": 649,
+      "time": 102.068
+    },
+    {
+      "title": "轮组与悬架",
+      "ms": 737,
+      "time": 35.068
+    },
+    {
+      "title": "驶上赛道",
+      "ms": 733,
+      "time": 88.468
+    },
+    {
+      "title": "车身纵剖",
+      "ms": 864,
+      "time": 49.668
+    },
+    {
+      "title": "动力总成分解与复位",
+      "ms": 717,
+      "time": 69.068
+    },
+    {
+      "title": "环绕整车",
+      "ms": 836,
+      "time": 9.668
+    },
+    {
+      "title": "整车装配",
+      "ms": 932,
+      "time": 81.068
+    }
+  ],
+  "studies": [
+    {
+      "key": "orbit",
+      "frame": 367,
+      "ms": 594
+    },
+    {
+      "key": "door",
+      "frame": 65,
+      "ms": 550
+    },
+    {
+      "key": "wheel",
+      "frame": 80,
+      "ms": 499
+    },
+    {
+      "key": "section",
+      "frame": 101,
+      "ms": 601
+    },
+    {
+      "key": "cylinder",
+      "frame": 81,
+      "ms": 565
+    },
+    {
+      "key": "engine",
+      "frame": 116,
+      "ms": 533
+    },
+    {
+      "key": "assembly",
+      "frame": 56,
+      "ms": 565
+    }
+  ],
+  "errors": [],
+  "cancelled": 7,
+  "bytes": 10317642,
+  "fragments": 26,
+  "first": 820,
+  "maxChapterMs": 1748,
+  "maxStudyMs": 601,
+  "ended": true,
+  "repeat": true
+}

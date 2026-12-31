@@ -1041,9 +1041,9 @@
       "asset": "Senna-Film-Source.zip"
     },
     "Senna_Film/Quality/Scenes.json": {
-      "sha": "b276f8c9efe4e881aaea17e01f771a8409be8f95348839631b43321237272ad3",
-      "size": 6001,
-      "asset": "Senna-Film-Source.zip"
+      "sha": "bd4b1a18ca1ec56fb035ad93fbe5e6bc04a37b24ba5626c6a786da280a8d5647",
+      "asset": "Senna-Film-Source.zip",
+      "size": 5792
     },
     "Senna_Film/Quality/Senna_4K.json": {
       "sha": "fe15dbb1b66dad86855b0f4c541e30d93a9ac6dd27403d7c22bc7c3f132f98f1",
@@ -1206,9 +1206,9 @@
       "asset": "Senna-Film-Source.zip"
     },
     "Senna_Film/README_中文.md": {
-      "sha": "60a07b5acae65d33e2380e0623840d907a5d162a16f2a9ee77a74d44aaad3a18",
-      "size": 6506,
-      "asset": "Senna-Film-Source.zip"
+      "sha": "e4d2726c665493c8c1bd8325ddbab9a1e4d339487fcfa0265fa9460dd774b0ba",
+      "asset": "Senna-Film-Source.zip",
+      "size": 6624
     },
     "Senna_Film/Senna_Shots.csv": {
       "sha": "6dfa031f364faddcedefaa8bdfd26c0689e89b8297711f1a82cf78c1769368f6",
@@ -1221,9 +1221,9 @@
       "asset": "Senna-Film-Source.zip"
     },
     "Senna_Film/SHA256SUMS.txt": {
-      "sha": "7a26000a44f497fdb37a44c3807dd01f1766ac64a041f82d190b47050c7fa6d8",
-      "size": 54025,
-      "asset": "Senna-Film-Source.zip"
+      "sha": "f28ffd721d926a5406b31b6c538749b6d356ddacb5867b1bc8e96c7a57cfebe2",
+      "asset": "Senna-Film-Source.zip",
+      "size": 55010
     },
     "Senna_Film/Site/adaptive.py": {
       "sha": "3d577f4d8d241fa104b26f406155e9a0aafc922f3366757807330026319d6926",
@@ -2866,9 +2866,9 @@
       "asset": "Senna-Film-Source.zip"
     },
     "Senna_Film/Source/package.json": {
-      "sha": "4a5944e60cb50be2d717fc68c3bb65330e47a9bdef1c5b0f81066bc86fcc76d2",
-      "size": 187,
-      "asset": "Senna-Film-Source.zip"
+      "sha": "69462b4868d1a3f0eccfde9b405f276536a11f6a1831258a1243ad9276c700e9",
+      "asset": "Senna-Film-Source.zip",
+      "size": 242
     },
     "Senna_Film/Source/picturecheck.py": {
       "sha": "38f08c85498eec885febc2d9d74c2bd7f7300bb8a53d827367400d3feef88184",
@@ -3854,7 +3854,57 @@
       "sha": "d6aa8590639159acd155c1f6ec4ff526ec69f5f83e2c2dc41cdf79804b0ef45d",
       "size": 2323659915,
       "asset": "Senna_4K.mp4.001+Senna_4K.mp4.002+Senna_4K.mp4.003+Senna_4K.mp4.004+Senna_4K.mp4.005+Senna_4K.mp4.006"
+    },
+    "Senna_Film/Quality/Browser/Adaptation.json": {
+      "sha": "54f68124707774cdbb1bc5f73021df33ab29e56552270cfc725a1227d1c0735b",
+      "asset": "Senna-Film-Source.zip",
+      "size": 4501
+    },
+    "Senna_Film/Quality/Browser/Boundaries.json": {
+      "sha": "2adb1c66a6406195f7ab3d200fade5de43230771637fab7506532b09508aaddb",
+      "asset": "Senna-Film-Source.zip",
+      "size": 4334
+    },
+    "Senna_Film/Quality/Browser/ContinuousHTTPS.json": {
+      "sha": "d1fbfed9293b0ce7bb028c0ea27691ae31ca77b876dbede2ad6c5c75fee31d8c",
+      "asset": "Senna-Film-Source.zip",
+      "size": 2807
+    },
+    "Senna_Film/Quality/Browser/LocalRanges.json": {
+      "sha": "815adeb3e371dba77ce3833443ea909208839655cd9de9b0b9a90f745f376eb2",
+      "asset": "Senna-Film-Source.zip",
+      "size": 1590
+    },
+    "Senna_Film/Quality/Browser/Recovery.json": {
+      "sha": "33a4b433610f13e1bb48c17f5b3cfd2f928098ca0370123b185fa02145e47eec",
+      "asset": "Senna-Film-Source.zip",
+      "size": 5573
+    },
+    "Senna_Film/Quality/Browser/ShapedRanges.json": {
+      "sha": "7bc214f51cd5235f9e945e1b340be3483ed562499dadde47ae05f18d0d76494a",
+      "asset": "Senna-Film-Source.zip",
+      "size": 1660
+    },
+    "Senna_Film/Quality/Browser/Traffic.json": {
+      "sha": "a9218d1096eda5d29b464d0cdecf6f3d32081857c3fcc2aa786d0d187bdd8f0d",
+      "asset": "Senna-Film-Source.zip",
+      "size": 8822
+    },
+    "Senna_Film/Quality/StreamMetrics.json": {
+      "sha": "b011b1e9aa31ab82086364a8feadd208b1ede9671bc4423819a8572509b240f2",
+      "asset": "Senna-Film-Source.zip",
+      "size": 23481
+    },
+    "Senna_Film/Source/BrowserChecks/compare_streams.py": {
+      "sha": "bf35dbe95c58d47d720fe0905017b4e43e1cb7c44fc4d83690d87c3c94b007ec",
+      "asset": "Senna-Film-Source.zip",
+      "size": 6238
+    },
+    "Senna_Film/Source/BrowserChecks/README.md": {
+      "sha": "a242fff3e0625607c87a1c5640ab6bc4fbf2a6fbd44f200851a10a787f07e6f8",
+      "asset": "Senna-Film-Source.zip",
+      "size": 2245
     }
   },
-  "total": 9796135722
+  "total": 9796197922
 }

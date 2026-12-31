@@ -89,8 +89,8 @@ ARCHIVE = json.loads(r'''{
     },
     {
       "name": "Senna-Film-Source.zip",
-      "size": 28013942,
-      "sha": "9057910523e53f41faaa53bf9c456f75e87ab4e800597786839498dae307e7eb",
+      "size": 28030692,
+      "sha": "0932d35c710b9566e5c0bc2ceb22bb9bc9836813c9b0a2b640924474492b6948",
       "groups": [
         "edit",
         "source",

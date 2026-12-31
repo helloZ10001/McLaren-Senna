@@ -84,6 +84,8 @@ python Source/build.py compression --work ../Senna_Work --original ../Senna_Work
 
 ## 质量记录
 
+[网页画质与浏览器测试](Source/BrowserChecks/README.md) · [网页各档画质](Quality/StreamMetrics.json)
+
 - [编码与时长](Quality/Senna_4K.json) · [逐镜压缩检验](Quality/Compression/Report.md) · [声音同步](Quality/AudioSync.json) · [接镜连续性](Quality/Joins.json)
 - [工程回读](Quality/Projects.json) · [镜头轨迹](Quality/Scenes.json) · [动力总成取景](Quality/Framing.json) · [渲染帧校验](Quality/Sequences)
 - [车身截面](Quality/Contours_Section.json) · [发动机截面](Quality/Contours_Window.json) · [独立展厅构建](Site/README.md)

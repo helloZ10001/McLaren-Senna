@@ -1,0 +1,161 @@
+{
+  "version": "4fab19c801ff95ee",
+  "environment": "Edge, HTTPS, one uninterrupted play per viewport, automatic quality, no user seeking",
+  "tests": [
+    {
+      "view": "desktop",
+      "dimensions": [
+        [
+          0,
+          720
+        ],
+        [
+          8.349,
+          540
+        ],
+        [
+          48.63,
+          720
+        ],
+        [
+          53.602,
+          1080
+        ]
+      ],
+      "waiting": [
+        8.288
+      ],
+      "stalled": [],
+      "seek": [],
+      "droppedAt": [
+        [
+          8.349,
+          2
+        ],
+        [
+          53.284,
+          1
+        ],
+        [
+          93.684,
+          1
+        ]
+      ],
+      "gaps": [],
+      "chapters": [
+        "从链轮到灯光",
+        "环绕整车",
+        "进入座舱",
+        "轮组与悬架",
+        "车身纵剖",
+        "V8 内部",
+        "动力总成分解与复位",
+        "整车装配",
+        "驶上赛道",
+        "尾声"
+      ],
+      "began": 0,
+      "speed": 1,
+      "source": "stream-feature.5de4483ed8480a7f.mp4",
+      "size": [
+        1280,
+        720
+      ],
+      "before": {
+        "total": 4,
+        "dropped": 0,
+        "corrupt": 0
+      },
+      "end": 108,
+      "activeSeconds": 112.82670000004768,
+      "after": {
+        "total": 3240,
+        "dropped": 4,
+        "corrupt": 0
+      },
+      "droppedPlaying": 4,
+      "sameFile": true
+    },
+    {
+      "view": "mobile",
+      "dimensions": [
+        [
+          0,
+          720
+        ],
+        [
+          34.206,
+          1080
+        ],
+        [
+          70.986,
+          540
+        ],
+        [
+          89.389,
+          720
+        ],
+        [
+          99.864,
+          1080
+        ]
+      ],
+      "waiting": [
+        67.886,
+        68.892,
+        69.895,
+        71.874
+      ],
+      "stalled": [],
+      "seek": [],
+      "droppedAt": [
+        [
+          67.965,
+          2
+        ],
+        [
+          69.895,
+          2
+        ],
+        [
+          71.939,
+          1
+        ]
+      ],
+      "gaps": [],
+      "chapters": [
+        "从链轮到灯光",
+        "环绕整车",
+        "进入座舱",
+        "轮组与悬架",
+        "车身纵剖",
+        "V8 内部",
+        "动力总成分解与复位",
+        "整车装配",
+        "驶上赛道",
+        "尾声"
+      ],
+      "began": 0,
+      "speed": 1,
+      "source": "stream-feature.5de4483ed8480a7f.mp4",
+      "size": [
+        1280,
+        720
+      ],
+      "before": {
+        "total": 4,
+        "dropped": 0,
+        "corrupt": 0
+      },
+      "end": 108,
+      "activeSeconds": 165.30410000002385,
+      "after": {
+        "total": 3240,
+        "dropped": 5,
+        "corrupt": 0
+      },
+      "droppedPlaying": 5,
+      "sameFile": true
+    }
+  ]
+}

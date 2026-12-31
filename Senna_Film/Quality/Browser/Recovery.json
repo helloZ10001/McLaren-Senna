@@ -1,0 +1,281 @@
+{
+  "version": "4fab19c801ff95ee",
+  "environment": "Microsoft Edge, controlled HTTP faults, 127.0.0.1 only",
+  "cases": [
+    {
+      "id": "temporaryFailure",
+      "requests": [
+        {
+          "requested": 54.6,
+          "ms": 329,
+          "resolution": 1080,
+          "fault": "HTTP 503"
+        },
+        {
+          "requested": 54.6,
+          "ms": 332,
+          "resolution": 540
+        },
+        {
+          "requested": 55.6,
+          "ms": 705,
+          "resolution": 540
+        },
+        {
+          "requested": 59,
+          "ms": 713,
+          "resolution": 540
+        },
+        {
+          "requested": 62.6,
+          "ms": 722,
+          "resolution": 540
+        },
+        {
+          "requested": 68,
+          "ms": 728,
+          "resolution": 540
+        },
+        {
+          "requested": 73,
+          "ms": 737,
+          "resolution": 540
+        },
+        {
+          "requested": 77.73333333333333,
+          "ms": 749,
+          "resolution": 540
+        },
+        {
+          "requested": 83,
+          "ms": 1222,
+          "resolution": 540
+        }
+      ],
+      "initial": {
+        "time": 54.6,
+        "stream": true
+      },
+      "pauseMs": 587,
+      "played": {
+        "waits": [],
+        "seeks": [],
+        "height": [
+          540
+        ],
+        "sameStream": true,
+        "corrupt": 0,
+        "subs": 35,
+        "seconds": 55.719046,
+        "playing": true
+      }
+    },
+    {
+      "id": "redirect",
+      "requests": [
+        {
+          "requested": 54.6,
+          "ms": 209,
+          "resolution": 1080,
+          "fault": "No more bytes after first 8192"
+        },
+        {
+          "requested": 95.46666666666667,
+          "ms": 251,
+          "resolution": 1080
+        },
+        {
+          "requested": 96.46666666666667,
+          "ms": 256,
+          "resolution": 1080
+        },
+        {
+          "requested": 97.46666666666667,
+          "ms": 370,
+          "resolution": 1080
+        },
+        {
+          "requested": 100.86666666666666,
+          "ms": 382,
+          "resolution": 1080
+        },
+        {
+          "requested": 105,
+          "ms": 396,
+          "resolution": 1080
+        }
+      ],
+      "moved": 233,
+      "initial": {
+        "time": 96.44,
+        "stream": true
+      },
+      "pauseMs": 290,
+      "played": {
+        "waits": [],
+        "seeks": [],
+        "height": [
+          1080
+        ],
+        "sameStream": true,
+        "corrupt": 0,
+        "subs": 35,
+        "seconds": 97.555705,
+        "playing": true
+      }
+    },
+    {
+      "id": "interrupted",
+      "requests": [
+        {
+          "requested": 0,
+          "ms": 237,
+          "resolution": 720
+        },
+        {
+          "requested": 5.4,
+          "ms": 366,
+          "resolution": 720
+        },
+        {
+          "requested": 10.6,
+          "ms": 377,
+          "resolution": 1080,
+          "fault": "Body truncated"
+        },
+        {
+          "requested": 10.6,
+          "ms": 521,
+          "resolution": 540
+        },
+        {
+          "requested": 15.8,
+          "ms": 527,
+          "resolution": 540
+        },
+        {
+          "requested": 20.8,
+          "ms": 534,
+          "resolution": 540
+        },
+        {
+          "requested": 25.6,
+          "ms": 540,
+          "resolution": 540
+        },
+        {
+          "requested": 30.6,
+          "ms": 3267,
+          "resolution": 540
+        },
+        {
+          "requested": 36,
+          "ms": 8580,
+          "resolution": 540
+        },
+        {
+          "requested": 41,
+          "ms": 13628,
+          "resolution": 720
+        }
+      ],
+      "initial": {
+        "time": 0,
+        "stream": true
+      },
+      "pauseMs": 284,
+      "played": {
+        "waits": [],
+        "seeks": [],
+        "height": [
+          720,
+          540
+        ],
+        "sameStream": true,
+        "corrupt": 0,
+        "subs": 35,
+        "seconds": 16.171698,
+        "playing": true
+      }
+    },
+    {
+      "id": "stall",
+      "requests": [
+        {
+          "requested": 0,
+          "ms": 224,
+          "resolution": 720
+        },
+        {
+          "requested": 5.4,
+          "ms": 351,
+          "resolution": 720
+        },
+        {
+          "requested": 10.6,
+          "ms": 362,
+          "resolution": 1080,
+          "fault": "No more bytes after first 8192"
+        },
+        {
+          "requested": 10.6,
+          "ms": 7594,
+          "resolution": 540
+        },
+        {
+          "requested": 13.8,
+          "ms": 7609,
+          "resolution": 540
+        },
+        {
+          "requested": 18.8,
+          "ms": 7618,
+          "resolution": 540
+        },
+        {
+          "requested": 23.6,
+          "ms": 7625,
+          "resolution": 540
+        },
+        {
+          "requested": 28.6,
+          "ms": 7632,
+          "resolution": 540
+        },
+        {
+          "requested": 33.2,
+          "ms": 7638,
+          "resolution": 540
+        },
+        {
+          "requested": 38,
+          "ms": 10422,
+          "resolution": 540
+        },
+        {
+          "requested": 43,
+          "ms": 15487,
+          "resolution": 540
+        }
+      ],
+      "initial": {
+        "time": 0,
+        "stream": true
+      },
+      "pauseMs": 269,
+      "played": {
+        "waits": [],
+        "seeks": [],
+        "height": [
+          720,
+          540
+        ],
+        "sameStream": true,
+        "corrupt": 0,
+        "subs": 35,
+        "seconds": 16.198796,
+        "playing": true
+      }
+    }
+  ]
+}
