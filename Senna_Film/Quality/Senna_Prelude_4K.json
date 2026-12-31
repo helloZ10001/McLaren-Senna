@@ -1,0 +1,97 @@
+{
+  "name": "Senna_Prelude_4K.mp4",
+  "bytes": 274946142,
+  "frames": 384,
+  "seconds": 12.8,
+  "width": 3840,
+  "height": 2160,
+  "codec": "h264",
+  "fps": "30/1",
+  "video_mbps": 171.513,
+  "pixel_format": "yuv420p",
+  "profile": "High",
+  "primaries": "bt709",
+  "timebase": "1/90000",
+  "step": 3000,
+  "audio": {
+    "codec": "aac",
+    "hz": 48000,
+    "channels": 2,
+    "kbps": 316.9,
+    "seconds": 12.8,
+    "integrated_lufs": -16.5,
+    "range_lu": 8.9,
+    "true_peak_dbtp": -1.6
+  },
+  "optional_subtitle": "zho",
+  "subtitle_cues": 4,
+  "sha256": "68017b8cd7d4198cf60e9ce56f3df3b21cc6a9a076ce515fb7d3296c25758403",
+  "decode": [
+    {
+      "id": "Link",
+      "n": 102,
+      "start": 0,
+      "luma_mean_min_max": [
+        84.706,
+        114.984
+      ],
+      "frame_difference_median": 4.9177,
+      "frame_difference_max": 5.4644,
+      "incoming_difference": null,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Foil",
+      "n": 90,
+      "start": 102,
+      "luma_mean_min_max": [
+        94.311,
+        147.475
+      ],
+      "frame_difference_median": 3.1971,
+      "frame_difference_max": 4.7019,
+      "incoming_difference": 73.6004,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Optic",
+      "n": 96,
+      "start": 192,
+      "luma_mean_min_max": [
+        63.813,
+        68.015
+      ],
+      "frame_difference_median": 5.3504,
+      "frame_difference_max": 7.8347,
+      "incoming_difference": 60.8756,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Approach",
+      "n": 96,
+      "start": 288,
+      "luma_mean_min_max": [
+        54.878,
+        69.649
+      ],
+      "frame_difference_median": 3.0277,
+      "frame_difference_max": 4.2003,
+      "incoming_difference": 67.5596,
+      "identical_small_previews": [],
+      "local_change_review": []
+    }
+  ],
+  "chapters": [
+    {
+      "title": "从链轮到灯光",
+      "seconds": 0.0
+    },
+    {
+      "title": "整车亮相",
+      "seconds": 9.6
+    }
+  ]
+}

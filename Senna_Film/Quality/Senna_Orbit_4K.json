@@ -1,0 +1,47 @@
+{
+  "name": "Senna_Orbit_4K.mp4",
+  "bytes": 355404295,
+  "frames": 540,
+  "seconds": 18.0,
+  "width": 3840,
+  "height": 2160,
+  "codec": "h264",
+  "fps": "30/1",
+  "video_mbps": 157.952,
+  "pixel_format": "yuv420p",
+  "profile": "High",
+  "primaries": "bt709",
+  "timebase": "1/90000",
+  "step": 3000,
+  "sha256": "19be447ddab8967ec38222b0d26a45820b745fe9ca39053a4226a3fa287cabc1",
+  "decode": [
+    {
+      "id": "OrbitLoop",
+      "n": 540,
+      "start": 0,
+      "luma_mean_min_max": [
+        52.381,
+        76.663
+      ],
+      "frame_difference_median": 3.1441,
+      "frame_difference_max": 4.2042,
+      "incoming_difference": null,
+      "identical_small_previews": [],
+      "local_change_review": []
+    }
+  ],
+  "loop_seam": {
+    "delta_mae": [
+      2.32184,
+      2.13908,
+      1.99555,
+      1.81562,
+      1.67058,
+      1.01924,
+      1.17892,
+      1.34099,
+      1.49365
+    ],
+    "relative_to_local_median": 1.0096
+  }
+}

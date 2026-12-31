@@ -1,0 +1,27 @@
+{
+  "group_count": 53,
+  "objects": 3499,
+  "frames": 360,
+  "bounds_type": "eight corners of each original object AABB, transformed by group and camera",
+  "corners_projected": 10077120,
+  "min_border_fraction": {
+    "left": 0.1428954,
+    "right": 0.1390091,
+    "top": 0.0740002,
+    "bottom": 0.0743696
+  },
+  "min_border_pixels": {
+    "left": 548.72,
+    "right": 533.79,
+    "top": 159.84,
+    "bottom": 160.64
+  },
+  "tightest_frame_one_based": {
+    "left": 57,
+    "right": 360,
+    "top": 261,
+    "bottom": 85
+  },
+  "first_and_last_fully_assembled": true,
+  "group_positions_checked": 19080
+}

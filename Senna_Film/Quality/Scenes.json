@@ -1,0 +1,209 @@
+{
+  "engine": "Blender 5.2.1 LTS / Cycles",
+  "method": "Open each saved Blender animation and compare every frame to the source camera trajectory. Check animated rig controls where applicable. See Source/inspect_scene.py --every.",
+  "scenes": [
+    {
+      "id": "Link",
+      "frames": 102,
+      "verified_samples": 102,
+      "rig": "SENNA",
+      "sha256": "4734cff2a3bd499385ebb283444b3e3fb7551a248a551b09732c74f8f06fe162"
+    },
+    {
+      "id": "Foil",
+      "frames": 90,
+      "verified_samples": 90,
+      "rig": "SENNA",
+      "sha256": "5cf970b9e35bed0d85f12fbe3b8baf1fb6167f30d08e06e1f0cf1dbccec79018"
+    },
+    {
+      "id": "Optic",
+      "frames": 96,
+      "verified_samples": 96,
+      "rig": "SENNA",
+      "sha256": "3cb301144a42197a5a647a0edd51edae6e7963fa951ab6fad9aa38d5796a15cb"
+    },
+    {
+      "id": "Approach",
+      "frames": 96,
+      "verified_samples": 96,
+      "rig": "SENNA",
+      "sha256": "1effe501c306816828530a6d813ce093a88bacf721402724a739cb02124d0e12"
+    },
+    {
+      "id": "Orbit",
+      "frames": 294,
+      "verified_samples": 294,
+      "rig": "SENNA",
+      "sha256": "34cc807b8e2fcecb177cbc708117c96711f57d0f12dd0595b8a8b1e763ce43bd"
+    },
+    {
+      "id": "Profile",
+      "frames": 150,
+      "verified_samples": 150,
+      "rig": "SENNA",
+      "sha256": "660134f0a4b8ea19e2d31656f073f74c1e472b4aa4d600a8bbd1f99e75894def"
+    },
+    {
+      "id": "Dihedral",
+      "frames": 96,
+      "verified_samples": 96,
+      "rig": "SENNA",
+      "sha256": "5a872a2524fc75016dd0315359dae843de776c66d736412980fa9e86b1d0e5fc"
+    },
+    {
+      "id": "Pilot",
+      "frames": 72,
+      "verified_samples": 72,
+      "rig": "SENNA",
+      "sha256": "34f0ffeb3d0637a91e883436753691048a792cdb233dada5c255ecd90db47763"
+    },
+    {
+      "id": "Display",
+      "frames": 54,
+      "verified_samples": 54,
+      "rig": "SENNA",
+      "sha256": "6ceb2bdf2bf02d148c0dd8a6a3b7c2fc9cc256067350efbe5f9ea5462736e8af"
+    },
+    {
+      "id": "Seal",
+      "frames": 96,
+      "verified_samples": 96,
+      "rig": "SENNA",
+      "sha256": "7221ba6364cb8814f6da418b7985449c33c3f8cf985631314fb661955ac3580c"
+    },
+    {
+      "id": "Wheel",
+      "frames": 54,
+      "verified_samples": 54,
+      "rig": "SENNA",
+      "sha256": "959a935f070fb74ae9537bc56f70e73db3c76060c989f2263d17e07cb63c44ba"
+    },
+    {
+      "id": "Rim",
+      "frames": 180,
+      "verified_samples": 180,
+      "rig": "SENNA",
+      "sha256": "e601b58fc2ced77f8783a07a59f9e9ef0b4c6ce19446e11fc914389031e8448a"
+    },
+    {
+      "id": "Disc",
+      "frames": 48,
+      "verified_samples": 48,
+      "rig": "SENNA",
+      "sha256": "19aabbbc6e6a2bd370768f86311549b6a241d268dd3591c3ec3bd0ec7212851b"
+    },
+    {
+      "id": "Suspension",
+      "frames": 60,
+      "verified_samples": 60,
+      "rig": "SENNA",
+      "sha256": "c5537da9da02b972a708ecd8ca79d58dc6b4bf6eaaf8318c8fa53ab6c1814a20"
+    },
+    {
+      "id": "Section",
+      "frames": 150,
+      "verified_samples": 150,
+      "rig": "SENNA",
+      "sha256": "5457e0d71a020cdee52bf58ea7fa605aa898beb8fb4d4b8e8a5878dd91cbfbc0"
+    },
+    {
+      "id": "TwinTurbo",
+      "frames": 72,
+      "verified_samples": 72,
+      "rig": "SENNA",
+      "sha256": "756bed1936fe1a9cfdb1833efe4230e6e91906221c88dcb26a17c9105cfacf3d"
+    },
+    {
+      "id": "ValveTrain",
+      "frames": 108,
+      "verified_samples": 108,
+      "rig": "SENNA",
+      "sha256": "de847aac017a6d91d721deefcb2c1da119c3a1911c0a4526a416563988885204"
+    },
+    {
+      "id": "Bores",
+      "frames": 72,
+      "verified_samples": 72,
+      "rig": "SENNA",
+      "sha256": "653f5cbdc013554ba7e017c366b20127f1f102fc64f6496413b7fdefa02e0c54"
+    },
+    {
+      "id": "CylinderHead",
+      "frames": 60,
+      "verified_samples": 60,
+      "rig": "SENNA",
+      "sha256": "ea5f4658af742efe65d9438577a9e31b10691ad1bc5321d9ef2cb712f7d8c1b9"
+    },
+    {
+      "id": "Window",
+      "frames": 120,
+      "verified_samples": 120,
+      "rig": "SENNA",
+      "sha256": "f0485b484b6e79d90027747d9b61d1d814bae1f44b61b9ea733f58e1ccf11734"
+    },
+    {
+      "id": "Spread",
+      "frames": 172,
+      "verified_samples": 172,
+      "rig": "V8",
+      "sha256": "e199f9c8898da0c76278885c0ff30c0445b8c66707344c5ac12df3bf63555d41"
+    },
+    {
+      "id": "Return",
+      "frames": 188,
+      "verified_samples": 188,
+      "rig": "V8",
+      "sha256": "58f977e59d7faf385bbfc5fda0d6485a65b14e89e3035b1a32d3a3b7c00b09fd"
+    },
+    {
+      "id": "Disassembly",
+      "frames": 84,
+      "verified_samples": 84,
+      "rig": "SENNA",
+      "sha256": "802889d5e4d9df2a1e4f97e051a9060dc792893f26010e6bb303404f5a682312"
+    },
+    {
+      "id": "Assembly",
+      "frames": 78,
+      "verified_samples": 78,
+      "rig": "SENNA",
+      "sha256": "fde9e157ef065e7b80bf7c83b7287446823b1a57caa2ba4dedcb976aae9628ba"
+    },
+    {
+      "id": "Airbrake",
+      "frames": 60,
+      "verified_samples": 60,
+      "rig": "SENNA",
+      "sha256": "01e441e5b9c275bf228ed4ea8c8ac432ea042ee3f84049b3609d3af6762e58a3"
+    },
+    {
+      "id": "Grid",
+      "frames": 122,
+      "verified_samples": 122,
+      "rig": "SENNA",
+      "sha256": "2aac9c774df7adaf1babe1130889e3dd23ae113322087c34dd6ab9b44af52769"
+    },
+    {
+      "id": "Chase",
+      "frames": 162,
+      "verified_samples": 162,
+      "rig": "SENNA",
+      "sha256": "8944d688507e141c7cd3cbebe74ae31390fc720aa7bf75aa62198cbadc8ee8b1"
+    },
+    {
+      "id": "Pass",
+      "frames": 124,
+      "verified_samples": 124,
+      "rig": "SENNA",
+      "sha256": "dea67196fc2224dfd80af130509e43497f24c80a7005a06432aab4f62d2cb319"
+    },
+    {
+      "id": "Hero",
+      "frames": 180,
+      "verified_samples": 180,
+      "rig": "SENNA",
+      "sha256": "7e9a8d4cb68ac34b044f65369553a6aa3f42e932e59bb4e4ecc825db35ec45fd"
+    }
+  ]
+}

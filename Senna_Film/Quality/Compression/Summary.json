@@ -1,0 +1,304 @@
+{
+  "movie": "Senna_4K.mp4",
+  "sha256": "d6aa8590639159acd155c1f6ec4ff526ec69f5f83e2c2dc41cdf79804b0ef45d",
+  "whole": {
+    "frames": 3240,
+    "psnr_db": 52.65865,
+    "ssim_mean": 0.9959172,
+    "ssim_min": 0.993799,
+    "min_shot": "Foil",
+    "min_edit_frame": 190
+  },
+  "shots": [
+    {
+      "id": "Link",
+      "frames": 102,
+      "psnr_db": 52.743444,
+      "psnr_y_db": 51.795947,
+      "ssim_mean": 0.995496,
+      "ssim_min": 0.994976,
+      "luma_ssim_min": 0.993897,
+      "min_edit_frame": 16
+    },
+    {
+      "id": "Foil",
+      "frames": 90,
+      "psnr_db": 53.089663,
+      "psnr_y_db": 52.334488,
+      "ssim_mean": 0.9952319,
+      "ssim_min": 0.993799,
+      "luma_ssim_min": 0.992246,
+      "min_edit_frame": 190
+    },
+    {
+      "id": "Optic",
+      "frames": 96,
+      "psnr_db": 52.665547,
+      "psnr_y_db": 51.803633,
+      "ssim_mean": 0.9953597,
+      "ssim_min": 0.994678,
+      "luma_ssim_min": 0.993568,
+      "min_edit_frame": 232
+    },
+    {
+      "id": "Approach",
+      "frames": 96,
+      "psnr_db": 52.717177,
+      "psnr_y_db": 51.733229,
+      "ssim_mean": 0.9959346,
+      "ssim_min": 0.995102,
+      "luma_ssim_min": 0.993865,
+      "min_edit_frame": 378
+    },
+    {
+      "id": "Orbit",
+      "frames": 294,
+      "psnr_db": 52.479323,
+      "psnr_y_db": 51.493997,
+      "ssim_mean": 0.9956549,
+      "ssim_min": 0.994515,
+      "luma_ssim_min": 0.993118,
+      "min_edit_frame": 502
+    },
+    {
+      "id": "Profile",
+      "frames": 150,
+      "psnr_db": 52.71358,
+      "psnr_y_db": 51.743504,
+      "ssim_mean": 0.9959331,
+      "ssim_min": 0.994708,
+      "luma_ssim_min": 0.993466,
+      "min_edit_frame": 797
+    },
+    {
+      "id": "Dihedral",
+      "frames": 96,
+      "psnr_db": 52.506143,
+      "psnr_y_db": 51.539434,
+      "ssim_mean": 0.9958007,
+      "ssim_min": 0.994759,
+      "luma_ssim_min": 0.993499,
+      "min_edit_frame": 886
+    },
+    {
+      "id": "Pilot",
+      "frames": 72,
+      "psnr_db": 51.617284,
+      "psnr_y_db": 50.565044,
+      "ssim_mean": 0.9952581,
+      "ssim_min": 0.993888,
+      "luma_ssim_min": 0.992663,
+      "min_edit_frame": 995
+    },
+    {
+      "id": "Display",
+      "frames": 54,
+      "psnr_db": 51.637708,
+      "psnr_y_db": 50.655768,
+      "ssim_mean": 0.9952033,
+      "ssim_min": 0.994334,
+      "luma_ssim_min": 0.993223,
+      "min_edit_frame": 1048
+    },
+    {
+      "id": "Seal",
+      "frames": 96,
+      "psnr_db": 52.103871,
+      "psnr_y_db": 51.129146,
+      "ssim_mean": 0.9953464,
+      "ssim_min": 0.994552,
+      "luma_ssim_min": 0.993649,
+      "min_edit_frame": 1145
+    },
+    {
+      "id": "Wheel",
+      "frames": 54,
+      "psnr_db": 51.612989,
+      "psnr_y_db": 50.619334,
+      "ssim_mean": 0.9950246,
+      "ssim_min": 0.993827,
+      "luma_ssim_min": 0.992365,
+      "min_edit_frame": 1190
+    },
+    {
+      "id": "Rim",
+      "frames": 180,
+      "psnr_db": 53.664377,
+      "psnr_y_db": 52.546716,
+      "ssim_mean": 0.9961813,
+      "ssim_min": 0.995278,
+      "luma_ssim_min": 0.993954,
+      "min_edit_frame": 1379
+    },
+    {
+      "id": "Disc",
+      "frames": 48,
+      "psnr_db": 53.030143,
+      "psnr_y_db": 51.959017,
+      "ssim_mean": 0.9961491,
+      "ssim_min": 0.994496,
+      "luma_ssim_min": 0.993075,
+      "min_edit_frame": 1427
+    },
+    {
+      "id": "Suspension",
+      "frames": 60,
+      "psnr_db": 53.813425,
+      "psnr_y_db": 52.704272,
+      "ssim_mean": 0.9964186,
+      "ssim_min": 0.995949,
+      "luma_ssim_min": 0.994805,
+      "min_edit_frame": 1478
+    },
+    {
+      "id": "Section",
+      "frames": 150,
+      "psnr_db": 51.855541,
+      "psnr_y_db": 50.975697,
+      "ssim_mean": 0.9964092,
+      "ssim_min": 0.994436,
+      "luma_ssim_min": 0.993627,
+      "min_edit_frame": 1638
+    },
+    {
+      "id": "TwinTurbo",
+      "frames": 72,
+      "psnr_db": 52.799255,
+      "psnr_y_db": 51.745017,
+      "ssim_mean": 0.9960068,
+      "ssim_min": 0.994998,
+      "luma_ssim_min": 0.993816,
+      "min_edit_frame": 1686
+    },
+    {
+      "id": "ValveTrain",
+      "frames": 108,
+      "psnr_db": 52.408417,
+      "psnr_y_db": 51.352262,
+      "ssim_mean": 0.9958255,
+      "ssim_min": 0.994938,
+      "luma_ssim_min": 0.993902,
+      "min_edit_frame": 1817
+    },
+    {
+      "id": "Bores",
+      "frames": 72,
+      "psnr_db": 52.588701,
+      "psnr_y_db": 51.425368,
+      "ssim_mean": 0.9961106,
+      "ssim_min": 0.995054,
+      "luma_ssim_min": 0.993921,
+      "min_edit_frame": 1866
+    },
+    {
+      "id": "CylinderHead",
+      "frames": 60,
+      "psnr_db": 52.986623,
+      "psnr_y_db": 51.891003,
+      "ssim_mean": 0.9964796,
+      "ssim_min": 0.995969,
+      "luma_ssim_min": 0.99511,
+      "min_edit_frame": 1932
+    },
+    {
+      "id": "Window",
+      "frames": 120,
+      "psnr_db": 51.474616,
+      "psnr_y_db": 50.6892,
+      "ssim_mean": 0.9961692,
+      "ssim_min": 0.995185,
+      "luma_ssim_min": 0.994459,
+      "min_edit_frame": 2069
+    },
+    {
+      "id": "Spread",
+      "frames": 172,
+      "psnr_db": 53.286271,
+      "psnr_y_db": 52.201225,
+      "ssim_mean": 0.9965666,
+      "ssim_min": 0.995331,
+      "luma_ssim_min": 0.994245,
+      "min_edit_frame": 2188
+    },
+    {
+      "id": "Return",
+      "frames": 188,
+      "psnr_db": 53.289671,
+      "psnr_y_db": 52.204899,
+      "ssim_mean": 0.9963938,
+      "ssim_min": 0.995116,
+      "luma_ssim_min": 0.994,
+      "min_edit_frame": 2420
+    },
+    {
+      "id": "Disassembly",
+      "frames": 84,
+      "psnr_db": 52.957186,
+      "psnr_y_db": 51.975278,
+      "ssim_mean": 0.996058,
+      "ssim_min": 0.995126,
+      "luma_ssim_min": 0.993894,
+      "min_edit_frame": 2484
+    },
+    {
+      "id": "Assembly",
+      "frames": 78,
+      "psnr_db": 53.128276,
+      "psnr_y_db": 52.131266,
+      "ssim_mean": 0.9961385,
+      "ssim_min": 0.9951,
+      "luma_ssim_min": 0.993904,
+      "min_edit_frame": 2568
+    },
+    {
+      "id": "Airbrake",
+      "frames": 60,
+      "psnr_db": 52.138088,
+      "psnr_y_db": 51.176744,
+      "ssim_mean": 0.9955449,
+      "ssim_min": 0.994513,
+      "luma_ssim_min": 0.99318,
+      "min_edit_frame": 2634
+    },
+    {
+      "id": "Grid",
+      "frames": 122,
+      "psnr_db": 52.479386,
+      "psnr_y_db": 51.530407,
+      "ssim_mean": 0.995797,
+      "ssim_min": 0.995297,
+      "luma_ssim_min": 0.994385,
+      "min_edit_frame": 2690
+    },
+    {
+      "id": "Chase",
+      "frames": 162,
+      "psnr_db": 52.751246,
+      "psnr_y_db": 51.796374,
+      "ssim_mean": 0.9958689,
+      "ssim_min": 0.995453,
+      "luma_ssim_min": 0.994477,
+      "min_edit_frame": 2892
+    },
+    {
+      "id": "Pass",
+      "frames": 124,
+      "psnr_db": 52.934168,
+      "psnr_y_db": 51.94251,
+      "ssim_mean": 0.9955309,
+      "ssim_min": 0.994342,
+      "luma_ssim_min": 0.992825,
+      "min_edit_frame": 3040
+    },
+    {
+      "id": "Hero",
+      "frames": 180,
+      "psnr_db": 53.091334,
+      "psnr_y_db": 52.104195,
+      "ssim_mean": 0.9962329,
+      "ssim_min": 0.995556,
+      "luma_ssim_min": 0.994561,
+      "min_edit_frame": 3178
+    }
+  ]
+}

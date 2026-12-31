@@ -1,0 +1,304 @@
+{
+  "Senna_Film/Project/Senna_Edit.blend": {
+    "scenes": 1,
+    "objects": 1,
+    "meshes": 0,
+    "materials": 0,
+    "width": 3840,
+    "height": 2160,
+    "fps": 30,
+    "frame_start": 1,
+    "frame_end": 3240,
+    "markers": 10,
+    "strips": {
+      "SOUND": 4,
+      "MOVIE": 46,
+      "TEXT": 35
+    }
+  },
+  "Senna/McLaren_Senna.blend": {
+    "scenes": 10,
+    "objects": 8496,
+    "meshes": 7846,
+    "materials": 85
+  },
+  "Senna/Powertrain/Senna_V8.blend": {
+    "scenes": 2,
+    "objects": 3854,
+    "meshes": 3479,
+    "materials": 31
+  },
+  "Senna_Film/Project/Models/McLaren_Senna.blend": {
+    "scenes": 10,
+    "objects": 8496,
+    "meshes": 7846,
+    "materials": 85
+  },
+  "Senna_Film/Project/Models/Senna_V8.blend": {
+    "scenes": 2,
+    "objects": 3854,
+    "meshes": 3479,
+    "materials": 31
+  },
+  "Senna_Film/Project/Scenes/Airbrake.blend": {
+    "scenes": 10,
+    "objects": 8497,
+    "meshes": 7846,
+    "materials": 85,
+    "camera": true,
+    "start": 1,
+    "end": 60
+  },
+  "Senna_Film/Project/Scenes/Approach.blend": {
+    "scenes": 10,
+    "objects": 8497,
+    "meshes": 7846,
+    "materials": 85,
+    "camera": true,
+    "start": 1,
+    "end": 96
+  },
+  "Senna_Film/Project/Scenes/Assembly.blend": {
+    "scenes": 10,
+    "objects": 8497,
+    "meshes": 7846,
+    "materials": 85,
+    "camera": true,
+    "start": 1,
+    "end": 78
+  },
+  "Senna_Film/Project/Scenes/Bores.blend": {
+    "scenes": 10,
+    "objects": 8497,
+    "meshes": 7846,
+    "materials": 85,
+    "camera": true,
+    "start": 1,
+    "end": 72
+  },
+  "Senna_Film/Project/Scenes/Chase.blend": {
+    "scenes": 10,
+    "objects": 8669,
+    "meshes": 8007,
+    "materials": 110,
+    "camera": true,
+    "start": 1,
+    "end": 162
+  },
+  "Senna_Film/Project/Scenes/CylinderHead.blend": {
+    "scenes": 10,
+    "objects": 8497,
+    "meshes": 7846,
+    "materials": 85,
+    "camera": true,
+    "start": 1,
+    "end": 60
+  },
+  "Senna_Film/Project/Scenes/Dihedral.blend": {
+    "scenes": 10,
+    "objects": 8497,
+    "meshes": 7846,
+    "materials": 85,
+    "camera": true,
+    "start": 1,
+    "end": 96
+  },
+  "Senna_Film/Project/Scenes/Disassembly.blend": {
+    "scenes": 10,
+    "objects": 8497,
+    "meshes": 7846,
+    "materials": 85,
+    "camera": true,
+    "start": 1,
+    "end": 84
+  },
+  "Senna_Film/Project/Scenes/Disc.blend": {
+    "scenes": 10,
+    "objects": 8497,
+    "meshes": 7846,
+    "materials": 85,
+    "camera": true,
+    "start": 1,
+    "end": 48
+  },
+  "Senna_Film/Project/Scenes/Display.blend": {
+    "scenes": 10,
+    "objects": 8497,
+    "meshes": 7846,
+    "materials": 85,
+    "camera": true,
+    "start": 1,
+    "end": 54
+  },
+  "Senna_Film/Project/Scenes/Foil.blend": {
+    "scenes": 10,
+    "objects": 8502,
+    "meshes": 7846,
+    "materials": 85,
+    "camera": true,
+    "start": 1,
+    "end": 90
+  },
+  "Senna_Film/Project/Scenes/Grid.blend": {
+    "scenes": 10,
+    "objects": 8693,
+    "meshes": 8007,
+    "materials": 110,
+    "camera": true,
+    "start": 1,
+    "end": 122
+  },
+  "Senna_Film/Project/Scenes/Hero.blend": {
+    "scenes": 10,
+    "objects": 8505,
+    "meshes": 7846,
+    "materials": 85,
+    "camera": true,
+    "start": 1,
+    "end": 180
+  },
+  "Senna_Film/Project/Scenes/Link.blend": {
+    "scenes": 10,
+    "objects": 8501,
+    "meshes": 7846,
+    "materials": 85,
+    "camera": true,
+    "start": 1,
+    "end": 102
+  },
+  "Senna_Film/Project/Scenes/Optic.blend": {
+    "scenes": 10,
+    "objects": 8500,
+    "meshes": 7846,
+    "materials": 85,
+    "camera": true,
+    "start": 1,
+    "end": 96
+  },
+  "Senna_Film/Project/Scenes/Orbit.blend": {
+    "scenes": 10,
+    "objects": 8497,
+    "meshes": 7846,
+    "materials": 85,
+    "camera": true,
+    "start": 1,
+    "end": 294
+  },
+  "Senna_Film/Project/Scenes/Pass.blend": {
+    "scenes": 10,
+    "objects": 8669,
+    "meshes": 8007,
+    "materials": 110,
+    "camera": true,
+    "start": 1,
+    "end": 124
+  },
+  "Senna_Film/Project/Scenes/Pilot.blend": {
+    "scenes": 10,
+    "objects": 8497,
+    "meshes": 7846,
+    "materials": 85,
+    "camera": true,
+    "start": 1,
+    "end": 72
+  },
+  "Senna_Film/Project/Scenes/Profile.blend": {
+    "scenes": 10,
+    "objects": 8497,
+    "meshes": 7846,
+    "materials": 85,
+    "camera": true,
+    "start": 1,
+    "end": 150
+  },
+  "Senna_Film/Project/Scenes/Return.blend": {
+    "scenes": 2,
+    "objects": 3857,
+    "meshes": 3479,
+    "materials": 31,
+    "camera": true,
+    "start": 1,
+    "end": 188
+  },
+  "Senna_Film/Project/Scenes/Rim.blend": {
+    "scenes": 10,
+    "objects": 8499,
+    "meshes": 7846,
+    "materials": 85,
+    "camera": true,
+    "start": 1,
+    "end": 180
+  },
+  "Senna_Film/Project/Scenes/Seal.blend": {
+    "scenes": 10,
+    "objects": 8501,
+    "meshes": 7846,
+    "materials": 85,
+    "camera": true,
+    "start": 1,
+    "end": 96
+  },
+  "Senna_Film/Project/Scenes/Section.blend": {
+    "scenes": 10,
+    "objects": 8499,
+    "meshes": 7846,
+    "materials": 85,
+    "camera": true,
+    "start": 1,
+    "end": 150
+  },
+  "Senna_Film/Project/Scenes/Spread.blend": {
+    "scenes": 2,
+    "objects": 3857,
+    "meshes": 3479,
+    "materials": 31,
+    "camera": true,
+    "start": 1,
+    "end": 172
+  },
+  "Senna_Film/Project/Scenes/Suspension.blend": {
+    "scenes": 10,
+    "objects": 8497,
+    "meshes": 7846,
+    "materials": 85,
+    "camera": true,
+    "start": 1,
+    "end": 60
+  },
+  "Senna_Film/Project/Scenes/TwinTurbo.blend": {
+    "scenes": 10,
+    "objects": 8497,
+    "meshes": 7846,
+    "materials": 85,
+    "camera": true,
+    "start": 1,
+    "end": 72
+  },
+  "Senna_Film/Project/Scenes/ValveTrain.blend": {
+    "scenes": 10,
+    "objects": 8497,
+    "meshes": 7846,
+    "materials": 85,
+    "camera": true,
+    "start": 1,
+    "end": 108
+  },
+  "Senna_Film/Project/Scenes/Wheel.blend": {
+    "scenes": 10,
+    "objects": 8497,
+    "meshes": 7846,
+    "materials": 85,
+    "camera": true,
+    "start": 1,
+    "end": 54
+  },
+  "Senna_Film/Project/Scenes/Window.blend": {
+    "scenes": 10,
+    "objects": 8500,
+    "meshes": 7846,
+    "materials": 85,
+    "camera": true,
+    "start": 1,
+    "end": 120
+  }
+}

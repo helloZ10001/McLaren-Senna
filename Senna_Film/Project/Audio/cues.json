@@ -1,0 +1,1347 @@
+{
+  "sample_rate": 48000,
+  "duration": 108,
+  "fade_in_samples": 2880,
+  "events": [
+    {
+      "bus": "01_Score",
+      "asset": "Pulse",
+      "start": 0,
+      "clip": [
+        0,
+        108
+      ],
+      "speed": 1.0,
+      "levels": [
+        [
+          0.0,
+          -1.09375
+        ],
+        [
+          0.56,
+          -0.35
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          7.35,
+          7
+        ],
+        [
+          9.25,
+          -1.2
+        ],
+        [
+          12,
+          -0.3
+        ],
+        [
+          25,
+          -0.5
+        ],
+        [
+          27,
+          -1
+        ],
+        [
+          28.86,
+          -1
+        ],
+        [
+          32,
+          2.2
+        ],
+        [
+          38.25,
+          3.65
+        ],
+        [
+          43,
+          3.2
+        ],
+        [
+          49,
+          4.15
+        ],
+        [
+          54,
+          3.8
+        ],
+        [
+          64,
+          2.5
+        ],
+        [
+          68,
+          2.1
+        ],
+        [
+          69.15,
+          5.2
+        ],
+        [
+          74,
+          4.8
+        ],
+        [
+          80,
+          4.3
+        ],
+        [
+          83,
+          2.9
+        ],
+        [
+          84,
+          0.4
+        ],
+        [
+          85.5,
+          3.9
+        ],
+        [
+          86.75,
+          4.7
+        ],
+        [
+          87.96,
+          -3.9
+        ],
+        [
+          92,
+          -3.8
+        ],
+        [
+          94,
+          -3.4
+        ],
+        [
+          97.84,
+          -4
+        ],
+        [
+          99.65,
+          -6.2
+        ],
+        [
+          100.7,
+          -5.5
+        ],
+        [
+          101.84,
+          -2.8
+        ],
+        [
+          102.15,
+          0
+        ],
+        [
+          103,
+          6
+        ],
+        [
+          106,
+          8
+        ],
+        [
+          107.998,
+          8
+        ]
+      ],
+      "panning": 0,
+      "reverse": false
+    },
+    {
+      "bus": "04_Space",
+      "asset": "Air",
+      "start": -0.165,
+      "clip": [
+        4.68,
+        7.91
+      ],
+      "speed": 1.0,
+      "levels": 0.5,
+      "panning": -0.045,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": -0.06,
+      "clip": [
+        0.068,
+        3.86
+      ],
+      "speed": 1.04,
+      "levels": 9.3,
+      "panning": [
+        0.20999999344348907,
+        -0.05999999865889549
+      ],
+      "reverse": false
+    },
+    {
+      "bus": "04_Space",
+      "asset": "Air",
+      "start": 2.12,
+      "clip": [
+        10.38,
+        12.961
+      ],
+      "speed": 1.18,
+      "levels": -0.5,
+      "panning": [
+        0.4300000071525574,
+        -0.27000001072883606
+      ],
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 6.97,
+      "clip": [
+        7.76,
+        8.385
+      ],
+      "speed": 0.71,
+      "levels": 13.6,
+      "panning": -0.11,
+      "reverse": false
+    },
+    {
+      "bus": "04_Space",
+      "asset": "Air",
+      "start": 8.28,
+      "clip": [
+        8.01,
+        9.583
+      ],
+      "speed": 1.064,
+      "levels": -6,
+      "panning": [
+        -0.25999999046325684,
+        0.18000000715255737
+      ],
+      "reverse": false
+    },
+    {
+      "bus": "04_Space",
+      "asset": "Air",
+      "start": 15.985,
+      "clip": [
+        10.46,
+        13.16
+      ],
+      "speed": 0.7,
+      "levels": -6.7,
+      "panning": [
+        -0.5,
+        0.17000000178813934
+      ],
+      "reverse": false
+    },
+    {
+      "bus": "04_Space",
+      "asset": "Air",
+      "start": 21.122,
+      "clip": [
+        11.275,
+        13.6
+      ],
+      "speed": 1.16,
+      "levels": -6.8,
+      "panning": [
+        0.38999998569488525,
+        -0.41999998688697815
+      ],
+      "reverse": true
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 27.82,
+      "clip": [
+        8.904,
+        9.445
+      ],
+      "speed": 1.0,
+      "levels": 10,
+      "panning": 0.12,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 27.785,
+      "clip": [
+        3.947,
+        7.23
+      ],
+      "speed": 1.54,
+      "levels": 7.1,
+      "panning": [
+        0.17000000178813934,
+        -0.27000001072883606
+      ],
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 29.69,
+      "clip": [
+        7.784,
+        8.379
+      ],
+      "speed": 0.72,
+      "levels": 10,
+      "panning": -0.36,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 31.17,
+      "clip": [
+        4.12,
+        6.34
+      ],
+      "speed": 1.305,
+      "levels": -0.7,
+      "panning": [
+        0.05999999865889549,
+        -0.17000000178813934
+      ],
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 32.515,
+      "clip": [
+        13.399,
+        15.72
+      ],
+      "speed": 0.85,
+      "levels": 6,
+      "panning": -0.15,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 33.45,
+      "clip": [
+        5.785,
+        6.828
+      ],
+      "speed": 1.08,
+      "levels": 3.8,
+      "panning": -0.074,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 34.497,
+      "clip": [
+        9.0,
+        9.414
+      ],
+      "speed": 0.85,
+      "levels": 9,
+      "panning": -0.078,
+      "reverse": false
+    },
+    {
+      "bus": "04_Space",
+      "asset": "Air",
+      "start": 34.283,
+      "clip": [
+        10.615,
+        13.43
+      ],
+      "speed": 0.828,
+      "levels": -4.5,
+      "panning": [
+        -0.14000000059604645,
+        0.17000000178813934
+      ],
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 35.29,
+      "clip": [
+        10.044,
+        10.891
+      ],
+      "speed": 0.84,
+      "levels": 0.37,
+      "panning": 0.09,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 38.36,
+      "clip": [
+        4.27,
+        5.91
+      ],
+      "speed": 0.82,
+      "levels": -2.5,
+      "panning": -0.18,
+      "reverse": true
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 40.007,
+      "clip": [
+        8.98,
+        9.425
+      ],
+      "speed": 0.94,
+      "levels": 11,
+      "panning": -0.25,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 40.039,
+      "clip": [
+        4.267,
+        6.34
+      ],
+      "speed": 0.925,
+      "levels": 4.1,
+      "panning": [
+        -0.03999999910593033,
+        -0.5899999737739563
+      ],
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 40.43,
+      "clip": [
+        11.532,
+        12.191
+      ],
+      "speed": 0.78,
+      "levels": 1.1,
+      "panning": -0.05,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 41.626,
+      "clip": [
+        7.767,
+        8.43
+      ],
+      "speed": 0.78,
+      "levels": 14,
+      "panning": 0.47,
+      "reverse": false
+    },
+    {
+      "bus": "04_Space",
+      "asset": "Air",
+      "start": 41.515,
+      "clip": [
+        10.672,
+        13.355
+      ],
+      "speed": 1.01,
+      "levels": -0.4,
+      "panning": [
+        0.25999999046325684,
+        0.6100000143051147
+      ],
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 43.51,
+      "clip": [
+        9.001,
+        9.507
+      ],
+      "speed": 1.07,
+      "levels": 10,
+      "panning": 0.26,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 44.417,
+      "clip": [
+        4.09,
+        6.916
+      ],
+      "speed": 1.917,
+      "levels": 5.6,
+      "panning": [
+        0.6600000262260437,
+        -0.029999999329447746
+      ],
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 45.586,
+      "clip": [
+        13.37,
+        15.548
+      ],
+      "speed": 1.0,
+      "levels": 8.7,
+      "panning": -0.09,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 45.936,
+      "clip": [
+        0.491,
+        3.57
+      ],
+      "speed": 1.785,
+      "levels": -1.8,
+      "panning": [
+        0.15000000596046448,
+        -0.20000000298023224
+      ],
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 47.655,
+      "clip": [
+        5.53,
+        6.72
+      ],
+      "speed": 0.722,
+      "levels": 1.6,
+      "panning": 0.14,
+      "reverse": true
+    },
+    {
+      "bus": "04_Space",
+      "asset": "Air",
+      "start": 48.369,
+      "clip": [
+        10.097,
+        13.731
+      ],
+      "speed": 1.065,
+      "levels": 1.34,
+      "panning": [
+        0.3499999940395355,
+        -0.3700000047683716
+      ],
+      "reverse": false
+    },
+    {
+      "bus": "04_Space",
+      "asset": "Air",
+      "start": 51.128,
+      "clip": [
+        8.048,
+        9.603
+      ],
+      "speed": 0.676,
+      "levels": -4,
+      "panning": [
+        -0.2800000011920929,
+        0.3499999940395355
+      ],
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 54.4,
+      "clip": [
+        13.35,
+        15.42
+      ],
+      "speed": 1.06,
+      "levels": 6,
+      "panning": 0.06,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 56.87,
+      "clip": [
+        0.078,
+        3.864
+      ],
+      "speed": 1.013,
+      "levels": 7.25,
+      "panning": [
+        0.20999999344348907,
+        -0.23999999463558197
+      ],
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 60.235,
+      "clip": [
+        0.546,
+        3.825
+      ],
+      "speed": 0.737,
+      "levels": 1.29,
+      "panning": [
+        -0.20000000298023224,
+        0.20999999344348907
+      ],
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 64.961,
+      "clip": [
+        0.135,
+        3.24
+      ],
+      "speed": 1.0,
+      "levels": -3.4,
+      "panning": [
+        0.10000000149011612,
+        -0.07999999821186066
+      ],
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 65.028,
+      "clip": [
+        8.918,
+        9.378
+      ],
+      "speed": 1.0,
+      "levels": 6,
+      "panning": 0.26,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 65.523833,
+      "clip": [
+        7.78,
+        8.24
+      ],
+      "speed": 1.023,
+      "levels": 9,
+      "panning": -0.09999999999999998,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 66.019667,
+      "clip": [
+        8.918,
+        9.378
+      ],
+      "speed": 1.046,
+      "levels": 6,
+      "panning": 0.26,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 66.5155,
+      "clip": [
+        7.78,
+        8.24
+      ],
+      "speed": 1.069,
+      "levels": 9,
+      "panning": -0.09999999999999998,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 67.011333,
+      "clip": [
+        8.918,
+        9.378
+      ],
+      "speed": 1.092,
+      "levels": 6,
+      "panning": 0.26,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 67.507167,
+      "clip": [
+        7.78,
+        8.24
+      ],
+      "speed": 1.115,
+      "levels": 9,
+      "panning": -0.09999999999999998,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 68.003,
+      "clip": [
+        8.918,
+        9.378
+      ],
+      "speed": 1.138,
+      "levels": 6,
+      "panning": 0.26,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 68.498833,
+      "clip": [
+        7.78,
+        8.24
+      ],
+      "speed": 1.161,
+      "levels": 9,
+      "panning": -0.09999999999999998,
+      "reverse": false
+    },
+    {
+      "bus": "04_Space",
+      "asset": "Air",
+      "start": 68.545,
+      "clip": [
+        11.207,
+        13.997
+      ],
+      "speed": 1.12,
+      "levels": 3.5,
+      "panning": [
+        0.20999999344348907,
+        -0.25
+      ],
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 69.201,
+      "clip": [
+        3.905,
+        7.25
+      ],
+      "speed": 0.848,
+      "levels": 3.7,
+      "panning": [
+        -0.550000011920929,
+        0.27000001072883606
+      ],
+      "reverse": true
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 69.31,
+      "clip": [
+        10.06,
+        11.073
+      ],
+      "speed": 0.839,
+      "levels": 5.5,
+      "panning": 0.15,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 69.782,
+      "clip": [
+        13.28,
+        15.07
+      ],
+      "speed": 0.96,
+      "levels": 8.2,
+      "panning": -0.25,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 70.13,
+      "clip": [
+        7.845000000000001,
+        8.211
+      ],
+      "speed": 0.8716311429333663,
+      "levels": 15.25914435914454,
+      "panning": -0.44,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 70.542,
+      "clip": [
+        9.003,
+        9.369
+      ],
+      "speed": 0.863541411044066,
+      "levels": 10.369901578592946,
+      "panning": 0.29,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 71.212,
+      "clip": [
+        7.845000000000001,
+        8.211
+      ],
+      "speed": 1.0485133749843207,
+      "levels": 14.250772846210415,
+      "panning": -0.28,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 71.592,
+      "clip": [
+        9.003,
+        9.369
+      ],
+      "speed": 0.6845998945959766,
+      "levels": 8.39132518679973,
+      "panning": 0.42,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 72.007,
+      "clip": [
+        7.845000000000001,
+        8.211
+      ],
+      "speed": 1.0570430141821046,
+      "levels": 14.625740693275931,
+      "panning": -0.25,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 73.022,
+      "clip": [
+        9.003,
+        9.369
+      ],
+      "speed": 0.7673093925566123,
+      "levels": 9.648413936523383,
+      "panning": 0.26,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 73.834,
+      "clip": [
+        7.845000000000001,
+        8.211
+      ],
+      "speed": 0.7585966646124035,
+      "levels": 13.970987904035388,
+      "panning": -0.12,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 75.282,
+      "clip": [
+        9.003,
+        9.369
+      ],
+      "speed": 1.003158541827112,
+      "levels": 9.15682684225496,
+      "panning": 0.1,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 75.773,
+      "clip": [
+        7.845000000000001,
+        8.211
+      ],
+      "speed": 0.8784500184999877,
+      "levels": 13.808088179320178,
+      "panning": -0.15,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 76.22,
+      "clip": [
+        9.003,
+        9.369
+      ],
+      "speed": 0.8020931124968038,
+      "levels": 9.277655383927582,
+      "panning": 0.51,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 76.802,
+      "clip": [
+        7.845000000000001,
+        8.211
+      ],
+      "speed": 1.0773329605780995,
+      "levels": 15.797360004433271,
+      "panning": -0.52,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 77.182,
+      "clip": [
+        9.003,
+        9.369
+      ],
+      "speed": 0.669013325117925,
+      "levels": 9.73051111363387,
+      "panning": 0.23,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 77.812,
+      "clip": [
+        7.845000000000001,
+        8.211
+      ],
+      "speed": 0.8314560160745462,
+      "levels": 13.800757019557672,
+      "panning": -0.45,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 78.342,
+      "clip": [
+        9.003,
+        9.369
+      ],
+      "speed": 1.0673997868716445,
+      "levels": 9.360291838595671,
+      "panning": 0.28,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 78.922,
+      "clip": [
+        9.003,
+        9.369
+      ],
+      "speed": 0.7666611181278234,
+      "levels": 10.368846531933073,
+      "panning": 0.13,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 79.672,
+      "clip": [
+        7.845000000000001,
+        8.211
+      ],
+      "speed": 0.7031210010384311,
+      "levels": 14.062948003874983,
+      "panning": -0.2,
+      "reverse": false
+    },
+    {
+      "bus": "04_Space",
+      "asset": "Air",
+      "start": 73.14,
+      "clip": [
+        8.09,
+        9.61
+      ],
+      "speed": 0.835,
+      "levels": -5.3,
+      "panning": [
+        -0.28999999165534973,
+        0.4699999988079071
+      ],
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 76.07,
+      "clip": [
+        4.081,
+        7.178
+      ],
+      "speed": 1.116,
+      "levels": 4.05,
+      "panning": [
+        0.41999998688697815,
+        -0.1899999976158142
+      ],
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 77.78,
+      "clip": [
+        11.54,
+        12.37
+      ],
+      "speed": 1.02,
+      "levels": 3.14,
+      "panning": -0.13,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 79.69,
+      "clip": [
+        10.01,
+        10.9
+      ],
+      "speed": 1.17,
+      "levels": 5.34,
+      "panning": 0.06,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 80.333,
+      "clip": [
+        13.38,
+        15.44
+      ],
+      "speed": 0.945,
+      "levels": 8.05,
+      "panning": 0.091,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 80.341,
+      "clip": [
+        15.97,
+        18.926
+      ],
+      "speed": 1.17,
+      "levels": 4.12,
+      "panning": 0,
+      "reverse": false
+    },
+    {
+      "bus": "04_Space",
+      "asset": "Air",
+      "start": 80.677,
+      "clip": [
+        10.93,
+        13.909
+      ],
+      "speed": 0.832,
+      "levels": -0.25,
+      "panning": [
+        0.36000001430511475,
+        -0.1599999964237213
+      ],
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 81.157,
+      "clip": [
+        3.944,
+        7.28
+      ],
+      "speed": 1.162,
+      "levels": 0.8,
+      "panning": [
+        -0.18000000715255737,
+        0.2800000011920929
+      ],
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 83.393,
+      "clip": [
+        8.984,
+        9.44
+      ],
+      "speed": 0.813,
+      "levels": 9,
+      "panning": -0.13,
+      "reverse": false
+    },
+    {
+      "bus": "04_Space",
+      "asset": "Air",
+      "start": 84.19,
+      "clip": [
+        8.2,
+        9.58
+      ],
+      "speed": 0.718,
+      "levels": -2.45,
+      "panning": [
+        0.30000001192092896,
+        -0.2800000011920929
+      ],
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 84.304,
+      "clip": [
+        5.607,
+        7.24
+      ],
+      "speed": 0.825,
+      "levels": 8.88,
+      "panning": 0.1,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 86.033,
+      "clip": [
+        15.951,
+        19.795
+      ],
+      "speed": 0.99,
+      "levels": 6.39,
+      "panning": -0.12,
+      "reverse": false
+    },
+    {
+      "bus": "03_Mechanism",
+      "asset": "Assembly",
+      "start": 86.574,
+      "clip": [
+        4.74,
+        7.138
+      ],
+      "speed": 1.48,
+      "levels": 4,
+      "panning": 0.14,
+      "reverse": false
+    },
+    {
+      "bus": "05_Track",
+      "asset": "Slipstream",
+      "start": 88.025,
+      "clip": [
+        0,
+        9.951
+      ],
+      "speed": 0.953,
+      "levels": [
+        [
+          0,
+          -4
+        ],
+        [
+          0.98,
+          0.15
+        ],
+        [
+          2.61,
+          0.3
+        ],
+        [
+          4.78,
+          -2.0
+        ],
+        [
+          6.37,
+          6.2
+        ],
+        [
+          7.15,
+          11.0
+        ],
+        [
+          9.6,
+          12.0
+        ]
+      ],
+      "panning": [
+        -0.07999999821186066,
+        0.17800000309944153
+      ],
+      "reverse": false
+    },
+    {
+      "bus": "04_Space",
+      "asset": "Air",
+      "start": 90.51,
+      "clip": [
+        10.24,
+        13.693
+      ],
+      "speed": 0.849,
+      "levels": -7.2,
+      "panning": [
+        0.18000000715255737,
+        -0.20999999344348907
+      ],
+      "reverse": false
+    },
+    {
+      "bus": "05_Track",
+      "asset": "Slipstream",
+      "start": 92.514,
+      "clip": [
+        4.75,
+        9.47
+      ],
+      "speed": 0.943,
+      "levels": [
+        [
+          0,
+          -9
+        ],
+        [
+          0.63,
+          -2.5
+        ],
+        [
+          1.84,
+          4
+        ],
+        [
+          4.2,
+          8.6
+        ]
+      ],
+      "panning": [
+        0.07999999821186066,
+        -0.25999999046325684
+      ],
+      "reverse": false
+    },
+    {
+      "bus": "05_Track",
+      "asset": "Slipstream",
+      "start": 97.733,
+      "clip": [
+        8.88,
+        17.865
+      ],
+      "speed": 1.0,
+      "levels": [
+        [
+          0,
+          5.13
+        ],
+        [
+          1.45,
+          4.3
+        ],
+        [
+          2.28,
+          1.8
+        ],
+        [
+          3.49,
+          5.2
+        ],
+        [
+          4.81,
+          2.7
+        ],
+        [
+          6.04,
+          -2.2
+        ],
+        [
+          8.6,
+          -4
+        ]
+      ],
+      "panning": [
+        -0.4300000071525574,
+        0.550000011920929
+      ],
+      "reverse": false
+    },
+    {
+      "bus": "04_Space",
+      "asset": "Air",
+      "start": 101.77,
+      "clip": [
+        4.64,
+        7.926
+      ],
+      "speed": 0.935,
+      "levels": 0.24,
+      "panning": 0.013,
+      "reverse": false
+    }
+  ]
+}

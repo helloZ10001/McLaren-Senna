@@ -1,0 +1,3860 @@
+{
+  "files": {
+    "Senna/Colours/Beauty.png": {
+      "sha": "915aaef8a3b679220c475b7a907437d6df2ae5e03aefa7b5e65d4907b96172d7",
+      "size": 7344570,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Colours/Flyby.png": {
+      "sha": "605692c9a6791e84b09ea0b2dd0ad39b040118b07e78262dcd134b143653dfa8",
+      "size": 7238477,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Colours/Opposite.png": {
+      "sha": "fa929382bed56c33703cbcaea7d9d746b9201f602936eec65a64ab39e69c096a",
+      "size": 7939796,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Colours/Profile.png": {
+      "sha": "7f200edaabbde87611582f3e2fb62443435736bdfcaa4ead787f6a35fd7c1e30",
+      "size": 6499740,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Colours/TrackRear.png": {
+      "sha": "ce645ff2290524edce222e1eab095d4afd2cebe1d95f1d72bb682e3d57e7f4d6",
+      "size": 7450238,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Block.png": {
+      "sha": "8bea36741f4c1945cc9624f0103eabed03b12f1fbc2d642c8da9f13e97277099",
+      "size": 6617937,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Bores.png": {
+      "sha": "2380a74e2371f0bd35015b0f07ed6f74c2ddded746b54a86be7ad5b494051772",
+      "size": 5232757,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Brake.png": {
+      "sha": "c63ce3a64c715a4bb3f91126f8980265c05305d27b7bbd2bc414e7dba497c897",
+      "size": 4741969,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Caps.png": {
+      "sha": "35ce72cba83f0dc8d453a0430d5558803c4f4de4c12b86d82537de28035ba11c",
+      "size": 6925163,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Cell.png": {
+      "sha": "74d4ab3bd17acf02796eaa31e2506f7faa09a9bb3e343dfc5358a13d34bfb3ba",
+      "size": 6626482,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/ChainMacro.png": {
+      "sha": "c79aaa01072b6d79d30cf903dbf7b678a6817b82273dff42a58a641839f73d63",
+      "size": 6987250,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Chains.png": {
+      "sha": "59b46ef4cdd3487a809be789dfc97ca77c2c176ec9d2d53f587ae9a4a5b0332d",
+      "size": 6427068,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Chassis.png": {
+      "sha": "7191b4704a86a995f3b825354091e0f2f38e12a7d7e57e4c9ff2758011051ff8",
+      "size": 4715091,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Cockpit.png": {
+      "sha": "1bc80cdef73bf30dd8b0136a6f64506b523ececa1660522e6511e160e22c8ff6",
+      "size": 5415999,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Console.png": {
+      "sha": "0c97e04b59af6c6724c163cbe15b39f11e4aea257ddb29d39dffe4dc9dcfa978",
+      "size": 7496482,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Coolant.png": {
+      "sha": "6d6cccd992b01327427d58a1f93145b84a431f77c649fba9205c2d59a061dfd6",
+      "size": 6728080,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Crank.png": {
+      "sha": "65cd4298b452e4a0c0e743c46a92e5b022d1b786fb7a322c463e454e30e5583c",
+      "size": 5800664,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Door.png": {
+      "sha": "4a41a053ab819bbe6e6df6d7007964402ca552537848547fa43a75e379558cc8",
+      "size": 5594936,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Engine.png": {
+      "sha": "4e3092155847e5cb80506afb2f49c05e11e5819f870425c516d6f47fd535ab31",
+      "size": 6201270,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Fender.png": {
+      "sha": "bc4bb12a47a9faf96af98657abb7ba8be595389df01a5da2f64bbe2180ec313a",
+      "size": 5603708,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/FrontBrake.png": {
+      "sha": "fc89c1baa12a2bd929c2da7790e1fc4bd7c5d1e5e2a9c62f06201669ac361e0f",
+      "size": 6917443,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/FrontService.png": {
+      "sha": "2d06013439c253495ca4116bc2ca7786f47b849aab7200a1c8f44a55bd5dd576",
+      "size": 5830961,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Fuel.png": {
+      "sha": "c77b4b0573b33686f6a68e51955893641c5db65524034a9bfe87fdc8aae00a71",
+      "size": 6627647,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Head.png": {
+      "sha": "84299e707bc75499ed65939d8e874b5100240e07357dc0e4887cd3812802005f",
+      "size": 5726867,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Lamp.png": {
+      "sha": "03d67db7e2021af9a0f40062b9cc6f942f66742df01aacb8e2861d870fc76783",
+      "size": 6111102,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Liner.png": {
+      "sha": "a71eeca2dba15002663e334700e50e431fdbe5a7a4bfe147948af7388a2e28a3",
+      "size": 6224126,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Lock.png": {
+      "sha": "74ae17d7f07c56e0d0effd803e9ce6d6dec3406f8d2308548f065258bf9dfd4e",
+      "size": 6359293,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Monobloc.png": {
+      "sha": "813ac0ddd97b3397c41bb6e108bf42e39d13359d0d8e796f61e05ec9cef8281f",
+      "size": 7762061,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Oil.png": {
+      "sha": "4a80392c5821c7473781045ebda21215ff6cdaa1cd91866fc726c6ab0de02027",
+      "size": 6069958,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Pilot.png": {
+      "sha": "c67ebb75bfe198b1b9c12284d95b8b3b4c1cc465e26681c095a4db1c477a8f21",
+      "size": 6186774,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Plenum.png": {
+      "sha": "787d557dea3864ec2714bd87289c0f6e83df3129a00330af26d6d8a60035671d",
+      "size": 7718207,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Plug.png": {
+      "sha": "295a39024abb2466328f3aec280e9164774d5ec5a87510707f7583a199798c64",
+      "size": 6689063,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/RCC.png": {
+      "sha": "da3157fe846f22c25ad94b97b473e1dd1f15f956b6d46b7f5dc1b533b8dc5bea",
+      "size": 5681340,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/RearWheel.png": {
+      "sha": "9baa76e669f5d154cff20433e953c663021c842b8023c304014551021aaec08f",
+      "size": 7271510,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Rod.png": {
+      "sha": "4caed7ff7e5a1a7129d241a1e083366fe344f6382501b39e32645f70ba5d4495",
+      "size": 7850258,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Running.png": {
+      "sha": "78f5e5c58dcee1487ba0dcef683315b2e53065e27f7ba1693a96296b5337039b",
+      "size": 6481962,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Seat.png": {
+      "sha": "c1abb4184ea23e2411f9db04fff6f57133c6b02305869f94f1a79284e692c337",
+      "size": 6261321,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Shifter.png": {
+      "sha": "d80b77ee73b7b7d7b384acac6178ca8303daa6f77b5a980e96c4cd4977ae3b6b",
+      "size": 6810605,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Signature.png": {
+      "sha": "068687f1132d1f10b9ab4ae5568deeea8cd449ec2b359496503ebb0a4d3b199d",
+      "size": 4864227,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Tablet.png": {
+      "sha": "84e2deb4dfadbdcf5543990ebd8a3820c3f07560236458f780ffdf8fd97ee5f4",
+      "size": 9628902,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Tips.png": {
+      "sha": "bc3f9a8a8b165eb12219d25193fc61de741816a86f07e00f49cb1bfefb4973be",
+      "size": 6051681,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Track.png": {
+      "sha": "95ea8330dad6911808aee2494f35129c11f4b54312c83e962d7394fd564cba3b",
+      "size": 4934040,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Valves.png": {
+      "sha": "ea93bc44209632ddd77fdafaa5271917fa7753b6a7a7d6b92d485c3effc1c34a",
+      "size": 5426683,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Detail/Wheel.png": {
+      "sha": "d8ffd759c56d035a766fd87c876437f7ae223a2f866db5500357e79e559b2df4",
+      "size": 8228384,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Drawings/Bore.svg": {
+      "sha": "192018bf522324f34b43404c44eb7f37dfb4843cfc5f0fb6d9c7b3900a868f9d",
+      "size": 445345,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Drawings/Caliper.svg": {
+      "sha": "e8453dde018b8c589c22e0818f4093902de7f94ce9d515ccbc463533e94cb581",
+      "size": 276947,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Drawings/Centre.svg": {
+      "sha": "b62250b79f1b1949add90b5b1470c4e64b136ab6f2cf5ea9eb5794521c8c5322",
+      "size": 1262569,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Drawings/Chassis.svg": {
+      "sha": "138048323d45a144a89575f44845df4e99a8f8e145410c097a887e7ede80183c",
+      "size": 2090281,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Drawings/Cylinder.svg": {
+      "sha": "ce3fee625ca44293ee79ac5cdaa3a72d409a92b8c0588286442e28c2425bd85b",
+      "size": 665436,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Drawings/Front.svg": {
+      "sha": "6fa1057a8be7ffdf80e314a67f6dba4614ca749c2fa554c78a85b651476e4955",
+      "size": 1058041,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Drawings/Open.svg": {
+      "sha": "b973b5a1e2e171895a1a9329cb19df385cdfa90d665bde04ae6ed3801593f933",
+      "size": 1043313,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Drawings/Overview.svg": {
+      "sha": "64fbf15bbf6aaa503e00062d4f73074265c5a309c33cd25f4f951c5fa6339fed",
+      "size": 1992328,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Drawings/Plan.svg": {
+      "sha": "6a120811332040da6f7a700c02ad1cbe7aa7cdff90dbd108fe3d1543bf73a89f",
+      "size": 1247040,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Drawings/Right.svg": {
+      "sha": "79c2f249077e3cbbbff59391a6cde9eb050b557084184be83a83cda8cefd40ac",
+      "size": 2001745,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Drawings/Section.svg": {
+      "sha": "c019fa1f393fb5e9bf870b50feab108afe05d99d531abae8becb8037c06ecc88",
+      "size": 1393500,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Drawings/Senna_P15.pdf": {
+      "sha": "0cc46ce5aeb3d0a1cef7ae42157af955269c0b67719908136c38b10d007688fb",
+      "size": 11600613,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Drawings/Side.svg": {
+      "sha": "6437379ce9453662cccb5c14da1e12a6bc604a2992868af487084419638922ab",
+      "size": 2049233,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Drawings/Spread.svg": {
+      "sha": "48f7aac8bbcd67bc7b98b925aa1bc7c719a689199e6990bc7aa5c45184cf9e95",
+      "size": 3355889,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Drawings/Suspension.svg": {
+      "sha": "33d90482a4d07778f88b8f67110039886c607f2f3f0e53830ac32b69e70af146",
+      "size": 267602,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Drawings/Tail.svg": {
+      "sha": "2c27ea9cc7562587334536b73cdc40a4dc21c68ac76ff42b18d7aacde56276e2",
+      "size": 704903,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Drawings/Timing.svg": {
+      "sha": "151041ee611f20c3eedae3fc0f3d50c7e5ecc07c98a84651f467c3f419bcd12e",
+      "size": 1006521,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Drawings/Tub.svg": {
+      "sha": "6180155a2906a5dc42cf7671d5a8f303357b9717402a803b5ba23517c1c01658",
+      "size": 151390,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Drawings/Underside.svg": {
+      "sha": "7be6a70e8c16ba45666f4f5af5bc12350924832dd9f3fa704d5561fe2d5bf5f3",
+      "size": 855802,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Drawings/V8.svg": {
+      "sha": "ef9e74f122c10aa1a9963d3b0ed05182821a632dd3980a82e3ab3646c39fca02",
+      "size": 449926,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Drawings/Wheel.svg": {
+      "sha": "d07d8b04ae507541ca7ca723e69d23ed09d2202734d95948a25a665abd5eb780",
+      "size": 1502775,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Drawings/WheelSet.svg": {
+      "sha": "4a80568d2b60d268808a074c4cd3ebf3ec3e5edcaf0f1296248c6a9c7a9ec9f5",
+      "size": 708733,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/McLaren_Senna.blend": {
+      "sha": "443ae5da10b2dc4c14371387c5e5dc1a8e8d79c7c4ce94ea50ff0a9eb4d6a793",
+      "size": 30689581,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/McLaren_Senna.glb": {
+      "sha": "25bbbd4911c5398bdab4152ccd4dd639ddac4dc5dbc1087aca175eb5b0ca546a",
+      "size": 193192752,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/McLaren_Senna.html": {
+      "sha": "b6a14207e73afc991bd5cfb4a1a489a64d8a0eb5cb25549d38cafe827efe559c",
+      "size": 131077805,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/McLaren_Senna.mp4": {
+      "sha": "372849e0c8a86c3f4d352a10f7f5318ea5bf035e62b3417643d46b92ba24393b",
+      "size": 185952584,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/McLaren_Senna.pdf": {
+      "sha": "7378c39fe0b689def40f35e561c7b481a588b40600b04351a13637c0a7b476c7",
+      "size": 19440511,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Orthographic/Front.png": {
+      "sha": "6af5d45ca4f1c60a85de98749348a7fa7ff89822f697397e466cdf583efb755f",
+      "size": 8350573,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Orthographic/Lowered.png": {
+      "sha": "936f07383b39dfdd2978f4df9c94b3214c77e72cf76a16cd500b1f46a91412bf",
+      "size": 5515098,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Orthographic/Plan.png": {
+      "sha": "4c12c8b1527852bd6161be466138c60840747a6e51a22965dac05ec45f6e3610",
+      "size": 7808446,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Orthographic/Right.png": {
+      "sha": "4f389fe4651f29cd31ede13f6f36b77652c1fd51731b0c1f91e2dcaa7b30c5ba",
+      "size": 5452966,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Orthographic/Side.png": {
+      "sha": "5e8e5a36b9b4a8f9ed74eece244ad1d1436ea1b9d10b11abdfba898a8447d354",
+      "size": 5496187,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Orthographic/Tail.png": {
+      "sha": "f6ce59e74e550dbabcaf23b697f3dfac7d6083acea7c221a3225c29a19794918",
+      "size": 8418788,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Orthographic/Under.png": {
+      "sha": "6687763c999db9b92d23e698b9898bdb005d1aeab0aa8004a989cebb8a344cd5",
+      "size": 7001560,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Parts.csv": {
+      "sha": "0cbf1f63f9115ba1b816b4aa427e57323da8c1c92b8ada928d04cb951ee9c520",
+      "size": 1165083,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Portable/McLaren_Senna.html": {
+      "sha": "5fa2deaa9fbfd3197753a96faf14dc4306c0e750177f7a79ac7c369b71b444d7",
+      "size": 64672529,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Powertrain/Senna_V8.blend": {
+      "sha": "dc1f8ba38c38916f9c31a5c05e7c5d240571a5903fbff2ca0ccd3ec00b2792fa",
+      "size": 6727119,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Powertrain/Senna_V8.glb": {
+      "sha": "ecc1a4d064c4518c3fc82aba6e5718f3430ebf04319ab132996aca14afa2105e",
+      "size": 69283540,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Powertrain/Senna_V8.pdf": {
+      "sha": "43ec43489b12e3a7bae8d09ad9ae672cd508f51839baff0cbab391062e42b2a7",
+      "size": 4106209,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/README_中文.md": {
+      "sha": "b434d3ce60bb00242ef1d55bf8ce19eeb107cdfc0946ce4c1841a647a73f2eea",
+      "size": 14495,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/SHA256SUMS.txt": {
+      "sha": "fcaffcc13d3721c68194477d852d3e630c7fefcdb38be5be09d5fc7a44afe5a6",
+      "size": 13195,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/album.py": {
+      "sha": "81edecb2abbf135b09c4cea3f4bb6b5c428b945cfbe67569f998aa007867117a",
+      "size": 21071,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/apply_pose.py": {
+      "sha": "96a128f4a934272000ced9c4996b3562c9194401802b04bf3def9acd2be750e7",
+      "size": 3148,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/assembly.py": {
+      "sha": "80b1e4b402d0ca8a4a1648bad0e19c72fb4653ec90d06e1268428db9ed190b9c",
+      "size": 5954,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/bay_detail.py": {
+      "sha": "47492c705dbb9f623cc279ff2f8522473a09d38158c4e5a2082d7e97ddc62a20",
+      "size": 11710,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/block.py": {
+      "sha": "94770abf559d454cfb0df0c508ea7c35cd38ebe789519f0410948864ffb021f9",
+      "size": 20414,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/build.py": {
+      "sha": "6ade014e7a7a187df10d2dd572a771bcf8c3f7cdbce3ed7117036e1edd6e9299",
+      "size": 3314,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/cabin.py": {
+      "sha": "fd038f2e692539f6763f48e8ca89aeabd779dd8be9b800b58e26f4a6b562884c",
+      "size": 17181,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/canopy.py": {
+      "sha": "08afd65211d4166aaaccc01c89f26a089cb2f8cc7ea3b147d0bb9ac4792bc00c",
+      "size": 11792,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/carriers.py": {
+      "sha": "2c6b51863ec36fd832118c279cf95a88760b2f9f7ea8df2999b35e2010ca0290",
+      "size": 8805,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/ccmr.py": {
+      "sha": "f328446163e6f40a67dedc91154d71fa2af2171c24ea213c360d24e8ded141cc",
+      "size": 12821,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/Chapters.ffmeta": {
+      "sha": "fbb962efcaf079ffc54faceddd9623f77e9ffad89ac0394f74e96c895eb7f51d",
+      "size": 1106,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/contact.py": {
+      "sha": "9bb6144c488322615681b7c3ae6fd9d6a0e83afa9fbfabd215c35799c96f91fb",
+      "size": 2689,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/control.py": {
+      "sha": "8222c586a1dcbc476a1c2b790b473e27571ecb08f3801a4ae916c3eaa51a9e69",
+      "size": 2796,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/deck.py": {
+      "sha": "9bbbba18ac8bfb1045dae1afb6a93ca838cc9d5ece24fc2b34adf7a6ee42f59b",
+      "size": 10109,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/exchange.py": {
+      "sha": "8d1fafc1ebb92203c93f7b82594cff98da6017b7b38f9265083a7ddabf0e7838",
+      "size": 20809,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/fairing.py": {
+      "sha": "d7944356d8fa799c0a3f8598faf9ef5768a49427b113187e848f243e1bdad16b",
+      "size": 2677,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/finish.py": {
+      "sha": "7cc3fb718ab5983f884807ee88523ce85b6cdf5b9f6870abbe8528c8303d46a9",
+      "size": 1077,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/finish_controls.py": {
+      "sha": "2dfc1818c9a024c50396af70852076ff27bdbbacd4a65041d044fd8d666d8110",
+      "size": 3498,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/flanks.py": {
+      "sha": "468bc82f3785c438f18825213bd628a9a466ded5458e11ee6653cb5ce8fbfa93",
+      "size": 15639,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/forging.py": {
+      "sha": "2946806ccf21d2575fa3272fea31c947d1a7df5254b79a5164bfeb8ed6598f57",
+      "size": 6420,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/geo.py": {
+      "sha": "c6cc9c92e5d940342379d97c53722c03b1dc3d5df230157f586fa218f487c7c4",
+      "size": 16989,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/instruments.py": {
+      "sha": "9a728b181766ec54f2a41af0bda2dcb41973dab6648ebf8c9d27f063440bd8b6",
+      "size": 26555,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/inventory.py": {
+      "sha": "0c86420d002c0490168a2be05a58e6a753e6db37d9cc64310ee30141363b23c5",
+      "size": 4962,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/lights.py": {
+      "sha": "5a6c000dd79fcec0af2eef5caf138eb50607bef9d7fed82a90b6e4c532cc60c2",
+      "size": 9097,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/line.cjs": {
+      "sha": "4286e768ff59a50cda719057bef9bc8c89548c50c7890e66c5faa426f218c952",
+      "size": 18561,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/marks.py": {
+      "sha": "6f41c05de90bce30a009e0f7a33d0dab1912ac4ffd55b62509c68c6943e84c3a",
+      "size": 5103,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/materials.py": {
+      "sha": "ff85d4fb3be2b28450b26f206544f2476acc0e9e865c1cf7fcc744cee241a1d6",
+      "size": 11989,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/mechanical.py": {
+      "sha": "5214b95112f2667495d7b3573cf06401501e4cf8e4ae49756a66c15cd776c86f",
+      "size": 41956,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/monocage.py": {
+      "sha": "a5b02a139418261be1b3a3fde06a41800e2640273003b2993f7fcbe89adff938",
+      "size": 21256,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/movie.py": {
+      "sha": "266fcef20478839c80bef45a384ddec1f33eadc8b7d66de0dbde1721b61ab733",
+      "size": 10041,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/nose.py": {
+      "sha": "3e3a393b8860b824a14adf70dd088c4805455dbea7bf1ab6e3c3f0a75b9d1e8d",
+      "size": 24748,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/occlusion.py": {
+      "sha": "755b30ea87bb02643ae80caa176b56ea2e47d36fec942ce5f4ffaab0a8a8544a",
+      "size": 4015,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/Powertrain/catalog.py": {
+      "sha": "86d928b568fb46b217611465f3a0793a8767b3de5b8811c714cbf322221ece66",
+      "size": 14349,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/Powertrain/check.py": {
+      "sha": "e9da983e56dae2db00168eba191fcf4bc4e68ea040ecf50e8243565642a87a23",
+      "size": 5477,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/Powertrain/groups.json": {
+      "sha": "bebce7d7ee1310727b027f0cf4a187c2a9e0c391e17d966dea0c775a82103ac6",
+      "size": 106340,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/Powertrain/layout.py": {
+      "sha": "235b0107efa7864bf1baa75a469d2545d06bafb8049868067b6e4ba223ec9f9e",
+      "size": 7811,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/Powertrain/native.py": {
+      "sha": "52ec4cab5ccd9099f66a8e0c8fa72ce716fa42da9e7792ea0f3c500dffd4d1e8",
+      "size": 15521,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/Powertrain/plates.cjs": {
+      "sha": "6294ea1556b5b2d4545dfea404897e892b466264397f3aaf8bd25d52cfb16d43",
+      "size": 2498,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/Powertrain/portable.py": {
+      "sha": "0731aaf550901b89a2aef8307ea1a4467bcfdb51712001261e385d0d9d537404",
+      "size": 9479,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/powertrain.py": {
+      "sha": "7069b50296a4345486ad4b8298384a224f526b499cb7375b246ad7089ea69c4c",
+      "size": 14514,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/presentation.py": {
+      "sha": "a873ca7fbf53a575521c10131e898b18bcb15273543239d9f3e503b12ab9149b",
+      "size": 14034,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/rcc_detail.py": {
+      "sha": "3c001d0a496e24353cc06ba5805f72b8a4303bd1f82e3b9ebbccfe88f19d08de",
+      "size": 5275,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/README.md": {
+      "sha": "27b9eee585a2d2b770b0ab326520c32a1d1cec2e2b49a93f442e745f9b5be2a1",
+      "size": 14648,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/rear.py": {
+      "sha": "9765c3be9ae00dc55ed9bd3d40b7d37196158acf4f00bad3e6ab98e98d4b4a0e",
+      "size": 13608,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/service.py": {
+      "sha": "1f6a65aa585eab124b187a1f2d528670535ef594727bacbd261254f9b7cbc5ac",
+      "size": 11673,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/sheets.py": {
+      "sha": "f218d523cfcc5c41d2b2f6f0ee8ea56c084f74ed9443708af2bb57ca5aa2f16d",
+      "size": 14986,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/studio.py": {
+      "sha": "51bc8faa4e012a8a630f5ad8938816ab700e9ce18f4998cf2f361149b85b6eaf",
+      "size": 16208,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/suspension.py": {
+      "sha": "eaa0be1acb550d5150d56f8d0c7ef0ec1789a8fac11701bf7fd6cb328fc4458b",
+      "size": 6162,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/timing.py": {
+      "sha": "afe09aa07414224cec98dc9a794b6485aba80bbec1f6894d9486dd2342cff447",
+      "size": 7872,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/Viewer/bench.js": {
+      "sha": "e7bde9b11e1591e771512377f48979e3fafd4cc3beaf1b2cea7236601571da42",
+      "size": 3977,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/Viewer/bundle.cjs": {
+      "sha": "868ee4d805df9d9c8bd19232866182dddb9c8dea8a48e2f534ef109e71b99478",
+      "size": 1259,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/Viewer/contact.js": {
+      "sha": "9d740459f410f174dc041a91e499064b7245f1a384847843d8665a8431a535c1",
+      "size": 1773,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/Viewer/package.json": {
+      "sha": "bfb0643ad986a10819682622bbaf528aea9762d5814b687e7aa13a4339c5de63",
+      "size": 287,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/Viewer/picking.js": {
+      "sha": "184eb63934189eb7f280e9a6ee47ffd2538a650a5753c43353d1d20e705b7ae3",
+      "size": 10150,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/Viewer/pose.js": {
+      "sha": "dabdc343488d47e19dd2a046304966f6ba302d517b81eaadd882b78b30c7da82",
+      "size": 10863,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/Viewer/powertrain.js": {
+      "sha": "8c5a668e4bba48a09ccdd5d7d8ffd31e612f0e6f34e8736f5cfa4d4c37328dcc",
+      "size": 6465,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/Viewer/showroom.css": {
+      "sha": "d29e7e4c3c9a0a57a6afcddf92c3261c432c37df1fc5fc93a5436ea2edcb7632",
+      "size": 18439,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/Viewer/showroom.html": {
+      "sha": "195028cbb467123d0a7613f4bb9067d96ce1941c4e13b7a2289a59f6a221c1dc",
+      "size": 10689,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/Viewer/showroom.js": {
+      "sha": "daabc585064cda07e56d4477bb8d60e24098984db96d63830fd80180ee2d62f6",
+      "size": 38729,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/wheels.py": {
+      "sha": "174177310e1fe07777fb3348dc2dbfa0c7e421ec98d0a2951b797a38cc64c9d3",
+      "size": 10563,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Source/wing.py": {
+      "sha": "659297ad50867fb7cd59409e112b25ed5039477e4ab154761d3cfd8d0dc7278f",
+      "size": 5606,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Views/AssemblyPlan.png": {
+      "sha": "9fdacceb63a905b30396501891a0fc814182190fddf1510b57c12175817bb88e",
+      "size": 12597233,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Views/Elevated.png": {
+      "sha": "c1641a390470302ea3d9a76c02bd728564bdd71d583f7ee6ffb3734cf69b8e47",
+      "size": 12013459,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Views/Exploded.png": {
+      "sha": "5e474fd67ea8bcb1ebb75c2111380f13270ce1439ef014b13bd4a4568351f487",
+      "size": 28136765,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Views/ExplodedRear.png": {
+      "sha": "2e9d19b8f2473ca5106acd1d9cb795d32c567b3823dc1e48dd6d344b07b99ad7",
+      "size": 10395261,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Views/Hero.png": {
+      "sha": "d0d22ed4a36b156c3ded2a43c9d1cd9478f3380977984d8c05133e712a69a642",
+      "size": 31700054,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Views/Open.png": {
+      "sha": "4ba247c1c56539b4a9f58195b7b268500782046da06de19e421d49084ad8298d",
+      "size": 12071442,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Views/Race.png": {
+      "sha": "fbce75799d32b018e36d6f7cc76a538fd39b82f51fcc8f8e2bb83be448a5a1fc",
+      "size": 10471638,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Views/Rear.png": {
+      "sha": "7ea7392932768e182de582277891b96c1edaf39ece4da2aa72b7ad92faef3a80",
+      "size": 31598980,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna/Views/Speed.png": {
+      "sha": "a9da55fe838981efdf99208870bdc66cf327ab4641954f5bfd4dea1e637b4526",
+      "size": 9879707,
+      "asset": "McLaren_Senna.zip"
+    },
+    "Senna_Film/Project/Audio/01_Score.wav": {
+      "sha": "ff4c9338b970ff07ed7207a22de0e3d19b1306b87a9351fff6920bfeaec785fe",
+      "size": 31104044,
+      "asset": "Senna-Edit-Audio.zip"
+    },
+    "Senna_Film/Project/Audio/03_Mechanism.wav": {
+      "sha": "923257d6bcdfdbe62e935917bd1109018033e95366661e843c89c7fdc039475c",
+      "size": 31104044,
+      "asset": "Senna-Edit-Audio.zip"
+    },
+    "Senna_Film/Project/Audio/04_Space.wav": {
+      "sha": "02b441625ad0f1bcdf4a62d0771d6af8fbd21b9490ab89268d89a448cee3e85a",
+      "size": 31104044,
+      "asset": "Senna-Edit-Audio.zip"
+    },
+    "Senna_Film/Project/Audio/05_Track.wav": {
+      "sha": "7cc345b6f43d61bcf90f5d660c98d13caf63c13cc053805a97b80a2d271c0db1",
+      "size": 31104044,
+      "asset": "Senna-Edit-Audio.zip"
+    },
+    "Senna_Film/Project/Audio/Air.wav": {
+      "sha": "af5f61f252e6359aba9c3bdb84047c329af38e255469c638ad5cf0707c8f675e",
+      "size": 2880044,
+      "asset": "Senna-Edit-Audio.zip"
+    },
+    "Senna_Film/Project/Audio/Assembly.wav": {
+      "sha": "98c804ab2fba36a167bd9a8bbab24d9f18f6a14c5ff1eb0a2c2616bc3fcdca48",
+      "size": 3840044,
+      "asset": "Senna-Edit-Audio.zip"
+    },
+    "Senna_Film/Project/Audio/cues.json": {
+      "sha": "9b5b7f6c1cc134865d55c61329e681fc8f645998ef4f833aa308e79e155dcd3e",
+      "size": 23665,
+      "asset": "Senna-Edit-Audio.zip"
+    },
+    "Senna_Film/Project/Audio/Master.wav": {
+      "sha": "bee4e3784861555e3e22d26e3014a59200f0ee1eb2748c5417a48fc3172635df",
+      "size": 31104044,
+      "asset": "Senna-Edit-Audio.zip"
+    },
+    "Senna_Film/Project/Audio/Pulse.wav": {
+      "sha": "7e995f40f398436e11fe0efbbbc3da6a6465e40a29603a5bd70947807962e9ea",
+      "size": 20736044,
+      "asset": "Senna-Edit-Audio.zip"
+    },
+    "Senna_Film/Project/Audio/Slipstream.wav": {
+      "sha": "28dec6d1cf756138adf38cb43a3208d1426ba5c6226b3d07b271a6e2cc4b13b7",
+      "size": 3456044,
+      "asset": "Senna-Edit-Audio.zip"
+    },
+    "Senna_Film/Project/Senna_Edit.blend": {
+      "sha": "6c8c6de8b7430239a20cb7d5a5349dd7bd14b97ca8d7eb986105650fa3f43de8",
+      "size": 85316,
+      "asset": "Senna-Edit-Audio.zip"
+    },
+    "Pages/build.py": {
+      "sha": "44193ae7b8224aa1f83e28b5d60c1bfe4b68fd030eeec99a8e3d92aa9128be4c",
+      "size": 8524,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Pages/HLS-LICENSE.txt": {
+      "sha": "ca8773cf798c7ed997d4dd7c8e23c348699f8d5b7462636694cc14de6cda12db",
+      "size": 1338,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Pages/hls-route.js": {
+      "sha": "20e781fd8b8601d57b0b981b2e20163dc581fb72ec284d591a35658178c5f38c",
+      "size": 1395,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Pages/hls.light.min.js": {
+      "sha": "6e83372892850a3e373527284b455252f304ecd96449b305136a82888d382f6d",
+      "size": 389335,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Pages/README.md": {
+      "sha": "40047a51b4dff2454c8f92183cf7c21b3b9e34edacb026ae5b666ba55046fe46",
+      "size": 858,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/AudioSync.json": {
+      "sha": "69243af6e706b46146a6bc0cc5de57c9480934a44f6884073540ec0409cfd107",
+      "size": 624,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Airbrake.json": {
+      "sha": "6a4c654fdb8d4f4f1840700e5922ed386f2fdd59bab2513c924300cc39d55b12",
+      "size": 1163,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Approach.json": {
+      "sha": "970a62e170cf217b5bede4f04d640de1ac4b1c3781c91c55bbff563bc009f375",
+      "size": 1626,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Assembly.json": {
+      "sha": "83dbcff22de31d4db2683288972d81b527a2972a072f1262b9c8400753148ffa",
+      "size": 1388,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Bores.json": {
+      "sha": "57f8bb43398a35cf5edaffbebcaf2829b6136b1ae3ed597003a920ca9ecf2228",
+      "size": 1319,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Chase.json": {
+      "sha": "b58f520c5ade4fad86a39c030c472771a8cfbcaf742571646dd7284685ffc86e",
+      "size": 2474,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/CylinderHead.json": {
+      "sha": "6371492727bf42ce16be103c86d381cb42f67978d92d93d85498d235270a4e8d",
+      "size": 1171,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Dihedral.json": {
+      "sha": "253c0ee0279efe147e90838ef0832e2faa3ae2c983415885126bcccb80f1c04c",
+      "size": 1625,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Disassembly.json": {
+      "sha": "188536ddd16c6086a60b2b886ee0ac300553904d09db3db78a87a6801b911a3b",
+      "size": 1476,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Disc.json": {
+      "sha": "db03a80daaf97d8053621043630399df7f5f119de556c27c291c4d801b8864a3",
+      "size": 1008,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Display.json": {
+      "sha": "a634cd1df882bbf43086d3cef49738f9368278a55f9c35e478d8c65b9e2b283d",
+      "size": 1086,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Foil.json": {
+      "sha": "d8fdb6aef3eda9e466f5d6b31356970977805b1054fa497d0addbbddbd3fdd64",
+      "size": 1547,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Grid.json": {
+      "sha": "cbbcfb58458d03d70d7756561da96f58644dcea95c75b87a754b135c020797e5",
+      "size": 1962,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Hero.json": {
+      "sha": "f17512e69655f94e355a029efbaf22cbd15ea1a290cbe29e0a06f24c46fe56b2",
+      "size": 2714,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Link.json": {
+      "sha": "bc664f23e186e3e20ae9d02fe4912d769e1d8b15abe91fdf11b9cb229efcec4e",
+      "size": 1701,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Optic.json": {
+      "sha": "f4ed26ed42ba900dd7db6afbd00a0c56b782389daa21484f05a472ebb6d97454",
+      "size": 1627,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Orbit.json": {
+      "sha": "fd7f5fe23fc5ae7199df8d6239dd8fe2e66923eacc7739c3167e8f00b273f279",
+      "size": 4181,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Pass.json": {
+      "sha": "c091025028f99e3ca11dfa1e749e2409b74935df9418a61a936c25f083fd2b04",
+      "size": 1986,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Pilot.json": {
+      "sha": "8a4d442ccc253f3357e6ac40dc535a5233c3b973af7e28aafb20059a7c3a41e7",
+      "size": 1318,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Profile.json": {
+      "sha": "edad2a1b624af6dbf6b07bee1be634de09885e6288e9af82e0be908cb38678fb",
+      "size": 2326,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Report.md": {
+      "sha": "ad5d42b84e713674c6abb24ee8cb2a85953175b9c5275729e3dfd391a6791144",
+      "size": 3494,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Return.json": {
+      "sha": "27bc2f9371dc13c514503fcac5c9b9c59fb74de09a5f2ea5ab4be4cc7361890f",
+      "size": 2808,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Rim.json": {
+      "sha": "c7b95122c484b8c16516b412312c33dd9724bf3598d269e423dcff82f1ba2275",
+      "size": 2708,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Seal.json": {
+      "sha": "653c9ad278e2ea7686ca5da485e987e130e8285c2f25e3a65c3d85140c82b491",
+      "size": 1624,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Section.json": {
+      "sha": "6ae6ccf87b634b02aee70e7477c22968f35d592b88c14286a0eb7a06279cb4fa",
+      "size": 2334,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Spread.json": {
+      "sha": "d1df26f364c5c2337677f943b67fe073b502e09337400a363e0cf173e85a6ba1",
+      "size": 2606,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Summary.json": {
+      "sha": "9d8ba1de498b2bfd187bd679714d756b60ba165c3eac30109845f7e79ab3cd86",
+      "size": 7355,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Suspension.json": {
+      "sha": "31b36fed67963f4d9958f21e7f1b4c75c6aeb617fb32da5d4cc8130ee919a44c",
+      "size": 1161,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/TwinTurbo.json": {
+      "sha": "e2f72ed25ed2eddaab529c9c0bfb4cdb9a864ed6b3a6eb78511735c482fe43be",
+      "size": 1320,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/ValveTrain.json": {
+      "sha": "0e1a2f19f4afd8e9539c5b0c66a19f9e1d1b907ef6ebcada436e9f99e3ba7d22",
+      "size": 1784,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Wheel.json": {
+      "sha": "f64c72c8ffed62ed21a5ab3d1215092b2806773adbadd14ae817c6076968d4a4",
+      "size": 1082,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Compression/Window.json": {
+      "sha": "9d3e428357b6ad3abad309637d440e31e9a0bc971c2c175906dacb28d951c643",
+      "size": 1935,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Contours_Section.json": {
+      "sha": "a0b25ab81411e28f05143868f08682083f353f706822380df6f0fcd1f63a3d5d",
+      "size": 562,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Contours_Window.json": {
+      "sha": "012bfebfd2d7388086b38f3b2fcbe4674f1a6aa91fb033dd1b0a3f42b7feef48",
+      "size": 492,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Framing.json": {
+      "sha": "58843cbe3b2a0f72b39126ddb91fbe6a044eda767e4c1be168477a6ec0be69c4",
+      "size": 634,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Joins.json": {
+      "sha": "60393247254dd3ab0dfe5edf8ecc3e8bb79413f83f6c60fde8b8824b215f5c6b",
+      "size": 3236,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Projects.json": {
+      "sha": "6c451a05ef296ef3bf2c96354ca845d2fd68d661e822e45b4b4a2924735d51d0",
+      "size": 6097,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Scenes.json": {
+      "sha": "b276f8c9efe4e881aaea17e01f771a8409be8f95348839631b43321237272ad3",
+      "size": 6001,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Senna_4K.json": {
+      "sha": "fe15dbb1b66dad86855b0f4c541e30d93a9ac6dd27403d7c22bc7c3f132f98f1",
+      "size": 11333,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Senna_Orbit_4K.json": {
+      "sha": "1fcaafe2a5d66e04233514e8900d2e6f5be0bb49331ab1f4b9705089978d55e2",
+      "size": 995,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Senna_Prelude_4K.json": {
+      "sha": "89d0a504608a68fe457cbe422e6ab5722844d39f6ca3307a8c2bcf3d39183aa3",
+      "size": 2200,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/Airbrake.json": {
+      "sha": "f15ac3502e617b2456fc1685fcfbb52ac2688f05ce8925ef816092ab9b75f2f6",
+      "size": 4577,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/Approach.json": {
+      "sha": "f3fda5d92703afbc8ff33d678e6118918c442f1318b233c62bda212ade4bc07d",
+      "size": 7169,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/Assembly.json": {
+      "sha": "af5c6c64fb73cd7f1bf8483d4fa649e89b795e4e17c65cb6cbb22db9a50639fa",
+      "size": 5873,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/Bores.json": {
+      "sha": "217b88c9250ba60a2e52f10dcdd9123a96ef2abe3f1624944d45ceb137219c73",
+      "size": 5438,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/Chase.json": {
+      "sha": "e6c02c17364e46e26122ecc3c7b5983544dc314327065c3abf8db96cbc2a0339",
+      "size": 12036,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/CylinderHead.json": {
+      "sha": "39d78a2868c95e8b82fb2bd2dedc987102ac04f4cd389a48df72ba326597e204",
+      "size": 4581,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/Dihedral.json": {
+      "sha": "2994b52f1ee5d8b1644f42227b8217fe97281d6a9cbb610438c3875532612f88",
+      "size": 7169,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/Disassembly.json": {
+      "sha": "489b1fff15f71a34c7900fe43f70f9f28f8c9c3fb90797ba73b64712634d907a",
+      "size": 6308,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/Disc.json": {
+      "sha": "970374b3fa0df0699e177ddbae91ac39ecc68da743448ff0a47c0f4350b2ba78",
+      "size": 3709,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/Display.json": {
+      "sha": "0c0aa7ef1386a967adf7631e7a769f5d2f263188d815181317dc23b02962189f",
+      "size": 4144,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/Foil.json": {
+      "sha": "d457099b2648ea9c928038d4a855073008957d8a26b5794a30a2e7796e36737b",
+      "size": 6849,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/Grid.json": {
+      "sha": "3a2bae5af484aa45f6e54bb7f9225641d523ac03b0a8686a2d1457df0c0c3a6b",
+      "size": 9154,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/Hero.json": {
+      "sha": "cd3e63bbe22a086feed4dbe6093136776e828e5c3cfa8e9022d1cc0a183ff80b",
+      "size": 13331,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/Link.json": {
+      "sha": "b9cf350c267a0b081b74eb5ea140c6f796264364e4cdcb6c1f9c2942872e43cb",
+      "size": 7714,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/Optic.json": {
+      "sha": "fc810458dfd9cda74550fc2dea2f5991f5f1a524c19860882343a6415311d1e9",
+      "size": 7282,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/Orbit.json": {
+      "sha": "8fc90c8cb71e41e2c27d9c7d9e293e58e974d69367b3f459c5200197d7a19790",
+      "size": 21540,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/Pass.json": {
+      "sha": "4bb1f8443915e112a4fed058c69bc691f170fe75b4319a070d8e4748e3797703",
+      "size": 9298,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/Pilot.json": {
+      "sha": "e1e2eb545348adfdf0c71813463e39e7c67525d2057169bbf6286c06c9079771",
+      "size": 5438,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/Profile.json": {
+      "sha": "5308b45d0c305327c9a5fdf477b9893c9030fccc3be154823c99bbd9a5fa1146",
+      "size": 11058,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/Return.json": {
+      "sha": "97f90f567a3e7261b3e1f0131c7c907da7f7f7e82e78b2941ffd6763dfb308f5",
+      "size": 13909,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/Rim.json": {
+      "sha": "2b8ad85bd6edb55766fb5dca64a2e3954912a468ed400abaaaa0fa09215a9001",
+      "size": 13330,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/Seal.json": {
+      "sha": "4edc38996a6b4e49dca40a487597d9eeaae624ec04812b97ccbdc83ae00f8109",
+      "size": 7281,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/Section.json": {
+      "sha": "ad7a89b86b1daf8f8e57e8b68b24bb9e482e4f867534a734af4905c2046f1ca9",
+      "size": 24274,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/Spread.json": {
+      "sha": "81bc0da6996434e12fa3115a6a49c8250d1616e91cef25af300d2ed851827703",
+      "size": 12757,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/Suspension.json": {
+      "sha": "774a5d42b9b1c58ff4829c473e9d9141f90d8a6a980241efe501e11cb0052a9b",
+      "size": 4579,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/TwinTurbo.json": {
+      "sha": "55e555d65ae9a6f36adec91892962c8f72d4383d0b8477e112508da5c47025e8",
+      "size": 5442,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/ValveTrain.json": {
+      "sha": "5134e0b24b2da0bde3964fa38b94dd3d361ab7fdf60681c2f19fd8933944db7d",
+      "size": 8036,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/Wheel.json": {
+      "sha": "4b2298b13c2c7c9f8004c4c3c901db1265935d59bb3a99bb756936b4924f422a",
+      "size": 4142,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Quality/Sequences/Window.json": {
+      "sha": "5b78d06c99854d5de3a430b3ad54486fe602214e48ce640371b9fa77bc4dee1d",
+      "size": 19492,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/README_中文.md": {
+      "sha": "60a07b5acae65d33e2380e0623840d907a5d162a16f2a9ee77a74d44aaad3a18",
+      "size": 6506,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Senna_Shots.csv": {
+      "sha": "6dfa031f364faddcedefaa8bdfd26c0689e89b8297711f1a82cf78c1769368f6",
+      "size": 6917,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Senna_Shots.html": {
+      "sha": "2e9a4ab8995ec6d62aa95a12841eab3b4c3a8c2dff7bc0a9ccfab202d6ae3d13",
+      "size": 2684240,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/SHA256SUMS.txt": {
+      "sha": "7a26000a44f497fdb37a44c3807dd01f1766ac64a041f82d190b47050c7fa6d8",
+      "size": 54025,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Site/adaptive.py": {
+      "sha": "3d577f4d8d241fa104b26f406155e9a0aafc922f3366757807330026319d6926",
+      "size": 5018,
+      "asset": "Senna-Web.zip"
+    },
+    "Senna_Film/Site/base.css": {
+      "sha": "12f21bd31f8ee4137d276e5ab0334f6245e09a219a365ac88f633d64f6dc4897",
+      "size": 14417,
+      "asset": "Senna-Web.zip"
+    },
+    "Senna_Film/Site/build.cjs": {
+      "sha": "10f0728eeef00c012330c3046fda61e75ec79ec4f2e2c8a4a695666b14d0954f",
+      "size": 8297,
+      "asset": "Senna-Web.zip"
+    },
+    "Senna_Film/Site/fragments.cjs": {
+      "sha": "fbd2ef444e2a0ab02a7c7bf6c60abe192f28a18fd54deab6be700fcde01b597e",
+      "size": 1909,
+      "asset": "Senna-Web.zip"
+    },
+    "Senna_Film/Site/index.html": {
+      "sha": "cf68d12bf52891834bfbb939a9f3a056bd3308cfbac471527cc0b99d0bfafd45",
+      "size": 13265,
+      "asset": "Senna-Web.zip"
+    },
+    "Senna_Film/Site/media.py": {
+      "sha": "0c9e305f763e19b0840d7ff0a5d6a60bdd2ce7c19b3314bf332258f040da1ce4",
+      "size": 9075,
+      "asset": "Senna-Web.zip"
+    },
+    "Senna_Film/Site/package.json": {
+      "sha": "b0a217de8078a5e31be171091e4e1a94c2987f3ce311dc92dae38f0d94e795bb",
+      "size": 410,
+      "asset": "Senna-Web.zip"
+    },
+    "Senna_Film/Site/page.js": {
+      "sha": "87f34c778a82132d46f4ecb4b459f3eb0d53bf0f92228f33da596cd6e427a779",
+      "size": 3393,
+      "asset": "Senna-Web.zip"
+    },
+    "Senna_Film/Site/player.js": {
+      "sha": "e29fe79e3e49138cfa1b23673f833941445b105e60f62df8c6000380cc269030",
+      "size": 15564,
+      "asset": "Senna-Web.zip"
+    },
+    "Senna_Film/Site/prepare.py": {
+      "sha": "093d7e67b8a4e63687a8f4b38cc88115b597753e1ce47aeba397d118e44fcb8e",
+      "size": 879,
+      "asset": "Senna-Web.zip"
+    },
+    "Senna_Film/Site/README.md": {
+      "sha": "60416004053e629f106e3564505c1c25be4e93e1cf0525ea2fe000009fc8d1df",
+      "size": 878,
+      "asset": "Senna-Web.zip"
+    },
+    "Senna_Film/Site/selection.json": {
+      "sha": "6ff24190615207e4e117ad1d13c0430c091c2ea0944a2415491cd1155f8e218a",
+      "size": 4009,
+      "asset": "Senna-Web.zip"
+    },
+    "Senna_Film/Site/senna.css": {
+      "sha": "bbf321322edb0cb98fb30e88bdaccdf6c90ee6435c6f84c188b86c8908bf034c",
+      "size": 14013,
+      "asset": "Senna-Web.zip"
+    },
+    "Senna_Film/Site/senna.svg": {
+      "sha": "4a40f5f9f221c7898bc257ceee4118fa8244d45cde73ffbc9fe148641449dba4",
+      "size": 358,
+      "asset": "Senna-Web.zip"
+    },
+    "Senna_Film/Site/serve.cjs": {
+      "sha": "391d347f00386b4c53356b818168ec1fff6271bfb19cf6600e191c5db4c03474",
+      "size": 2695,
+      "asset": "Senna-Web.zip"
+    },
+    "Senna_Film/Site/studio.cjs": {
+      "sha": "b332a498345ab1097af617a0f02c560f5bcfa71a0e9b318c61497c93e4d2d992",
+      "size": 7209,
+      "asset": "Senna-Web.zip"
+    },
+    "Senna_Film/Site/study.js": {
+      "sha": "aac59044f70a77c479dc051f6f64795ff0034115694a9471119496af2b0218b3",
+      "size": 7503,
+      "asset": "Senna-Web.zip"
+    },
+    "Senna_Film/Site/test-browser.cjs": {
+      "sha": "da6e7a07170676bb5e4463497715fa4fda23036d8a05935a211bff43469309ee",
+      "size": 11263,
+      "asset": "Senna-Web.zip"
+    },
+    "Senna_Film/Site/transport.js": {
+      "sha": "bac0cc1861d14a4431db53bb40a965b79247333989b278e7f94fd9d807da280f",
+      "size": 12831,
+      "asset": "Senna-Web.zip"
+    },
+    "Senna_Film/Site/verify.cjs": {
+      "sha": "c47697b60d17a68f68cb2310d3d38464969e53277c0aaf15e709383049d67b8d",
+      "size": 9282,
+      "asset": "Senna-Web.zip"
+    },
+    "Senna_Film/Source/atelier.py": {
+      "sha": "e9b27e8a66ef3b2a4c15bef7cca126faae46ce1520971518d8d28c70fe563f5b",
+      "size": 7660,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/BrowserChecks/abrQA.cjs": {
+      "sha": "ffe2722bf8ec42c3e4e237536482199e73336452054e9f077167eaee24b76ab2",
+      "size": 6945,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/BrowserChecks/boundaryQA.cjs": {
+      "sha": "3a559e584d2b96740882d8a0116124ad9147da1efd3e65f1c8f60d3bd75ba4c1",
+      "size": 5400,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/BrowserChecks/earlyQA.cjs": {
+      "sha": "7278baddaed38f0ed79c7030b8dba9df4fa54f5f35ef0f2560ca64d9be8a2b8c",
+      "size": 5333,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/BrowserChecks/paths.cjs": {
+      "sha": "5c31cdca67cbf417f2751eb2a2b1d64888f9b6e3e2d1c64d588527fc210290cd",
+      "size": 871,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/BrowserChecks/rangeQA.cjs": {
+      "sha": "d7773ed5ff765f22ffde0c0f6fa363179fe6ea0c5882f519714629ec1f6cc714",
+      "size": 9787,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/BrowserChecks/realtime.cjs": {
+      "sha": "a36b9c6fabb4ea1ba3ea966d4647ba969e0a55fbc51b72786d87da87cbc98dea",
+      "size": 6705,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/BrowserChecks/recoveryQA.cjs": {
+      "sha": "12d78b932fca13841e9dfb4db03b4182597a500c3efaae65b181fd353a3c23c7",
+      "size": 5557,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/BrowserChecks/screening.cjs": {
+      "sha": "0edb5a3512ad35a4fa614c1ef0e6e52d1d3f906ac26464b5e06e5f2da65f81f6",
+      "size": 6823,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/BrowserChecks/trafficQA.cjs": {
+      "sha": "e83bd8c501a13084ccee93469f35d4a0c6f2c6a11eb0a1b6a9ecbb46d585d7dc",
+      "size": 8297,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/build.py": {
+      "sha": "27c43b0d73208a706e1057225b47140d4aee421240dd171cf28258881c62a8ef",
+      "size": 9659,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/captions.json": {
+      "sha": "5ab4eeb36f8c917fc796abad8f7c3ca3e23bca9ad7300688b3eac4ebc3342727",
+      "size": 3553,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/chapters.ffmeta": {
+      "sha": "b19ad0f03d5dcc127a727ba530e800e5ce9639488435cde90102646bf5df3b82",
+      "size": 744,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/check_contours.py": {
+      "sha": "fde3a393feb064b17459827d494fd30cd038209c4fef707a794bc752d092c07e",
+      "size": 3698,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/check_framing.py": {
+      "sha": "48e6d88a46468c9e67cebe376362d6ff828eb1e8478879b18743ec833efcf1e4",
+      "size": 3935,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/cinema.py": {
+      "sha": "3b7b3f46282960accb89dece5bb40f3392e3d1ff6d94a1b16118ad4cb482ffda",
+      "size": 7486,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/circuit.py": {
+      "sha": "47830b117f5f3c03e91537da0e9f4cbc6dbd59533e44082c7e397c4daf62ffe6",
+      "size": 27914,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/camera_v8.json": {
+      "sha": "339819a46f974725831de1211067f0b178cb71fbda56368aaddc42cd22a92029",
+      "size": 49005,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0000.edges": {
+      "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0001.edges": {
+      "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0002.edges": {
+      "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0003.edges": {
+      "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0004.edges": {
+      "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0005.edges": {
+      "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0006.edges": {
+      "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0007.edges": {
+      "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0008.edges": {
+      "sha": "07996e3130fca7a9054eba70118c9be4c17d12a21475a97b8b34c2f9c8902c02",
+      "size": 560,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0009.edges": {
+      "sha": "3ca45355773805b410a18b6f2c6699e7425cfe8a40e3fa14b0ac7b55bf443c26",
+      "size": 2416,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0010.edges": {
+      "sha": "4436aba074abd58b6f63668093333e00cd255b13b834480554b1c9f3a34cb5e2",
+      "size": 3952,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0011.edges": {
+      "sha": "77fa669d7d7f0654207d000e7d6399f2777adbe7aaf2f9fbbda6a2a7c692eb4d",
+      "size": 4496,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0012.edges": {
+      "sha": "dbd2f06f26e68949156b5ba75d965a18d9c2fa3c211bb22fdba96db3a8bdadd2",
+      "size": 5136,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0013.edges": {
+      "sha": "1537ef37ce37e7230e699a0786b92e7f206fb3fdd9172e79e235a3fdd10cdecc",
+      "size": 5600,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0014.edges": {
+      "sha": "d3e0561193c5c9b6ef4edb27500731ac9b37b43ac5e8883c5c0e54e3c383f980",
+      "size": 6176,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0015.edges": {
+      "sha": "7e6da513c056a847f2f43e4c5a03e197c96eebcd1fbf2ba95c4ac6725c177d18",
+      "size": 6992,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0016.edges": {
+      "sha": "ddca839bfe6265ccbf7e42d9180b79c9d4a32beffcffae8584d649ace1894df1",
+      "size": 7776,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0017.edges": {
+      "sha": "9f2f5f9829409b9d353e05ecbd7376a2d58cb2a393d9f3bdcaf493a92357d664",
+      "size": 22064,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0018.edges": {
+      "sha": "fab5b314660d7a426912bb8511ff887f6bdd48ae9f7193a65b950390c82022ad",
+      "size": 154016,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0019.edges": {
+      "sha": "b8c902fbaebb5f436a041c0bd9fe779906fa662c376c518d9a83bbf49557b717",
+      "size": 244224,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0020.edges": {
+      "sha": "b53009e74e02dbd726b6e1e1a63f03d39d551e83cdefd9ee09ea38003cf86c58",
+      "size": 259072,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0021.edges": {
+      "sha": "ca4a62efc1ebc2b3de4483d3b174d796f34d788ac1140641810db8284107119f",
+      "size": 279712,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0022.edges": {
+      "sha": "bda531a5febb1a3823b4b87de49b5e3b68056462aad340155860c4f91b10bf7f",
+      "size": 375296,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0023.edges": {
+      "sha": "72933fe970f2f81eef724819f5fe7edc7ef879caae03c5a32676d6d4e5ad324d",
+      "size": 381632,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0024.edges": {
+      "sha": "86ead4c074e1248ae479771be009b8c19eaea770d63f7e27e2034afee0d99f81",
+      "size": 380592,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0025.edges": {
+      "sha": "a6993849b7acca4c876b48670d4a544ccfa93d70c4668e1e2becc9fba5c71950",
+      "size": 225104,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0026.edges": {
+      "sha": "4bd61b6253f0f6b94dbef0fd27018f811d32201e78c3d36182977ab0379d071f",
+      "size": 202240,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0027.edges": {
+      "sha": "495fec4478899d140d7085a6619b2ac37b11f632cc1a550c357420c987d2bae8",
+      "size": 194592,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0028.edges": {
+      "sha": "e3e955c1feb711bf7ffb509211541570ae43123c5f187c59f03c34339d3141d7",
+      "size": 221616,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0029.edges": {
+      "sha": "c2875f0f7bcfa314d105a3feb2f9d3a3e5591cfc0dcca8090bab9d627adf2187",
+      "size": 251360,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0030.edges": {
+      "sha": "9000696f6d3cb420d545a2f4dbcfa3d197ccb9672eb8d87cfee67416e434da77",
+      "size": 260144,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0031.edges": {
+      "sha": "3f823a39ec2af6bb20ce56484b69431c11e2199e667a103bff6a8a50a58e96fd",
+      "size": 229504,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0032.edges": {
+      "sha": "22ee3f671d6829ad90ed8647dd025bff2bf2c57d4fe450ba86eb3dfbb4e92684",
+      "size": 201952,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0033.edges": {
+      "sha": "4bdf88ff9c29c74b13535900728d4c76114f94395d91d47715ba66e1aa58f827",
+      "size": 202944,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0034.edges": {
+      "sha": "ac671df31cc049e53c025e6c22d65c2405b9a89a38d4a3b9193b5cc86a44a138",
+      "size": 219024,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0035.edges": {
+      "sha": "a5089630b8c3b92f8133d281531cdeb2e54f88fa08cb37c77af13fe0f97ca9c0",
+      "size": 223040,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0036.edges": {
+      "sha": "5136baa17d997cb537d82cffa79b7a0b3289ec86e364e33540b590f1b9710638",
+      "size": 251344,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0037.edges": {
+      "sha": "c9b3c87a95ec31702016b2c1b49098bf573611f681506bf5adc8ec4769571bab",
+      "size": 224144,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0038.edges": {
+      "sha": "daa044db8357ce7bf33c90220dfc518264459de239ac4167cd8b40b324d19876",
+      "size": 204416,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0039.edges": {
+      "sha": "97c5905103b765cf2ac08edb5f7e937a91aeab5869ca7ab24d7496cc17e95069",
+      "size": 210192,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0040.edges": {
+      "sha": "a5666ebe192e3df611aeaea0271e76b979ee7a501b16802568144a80998f3c72",
+      "size": 220112,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0041.edges": {
+      "sha": "a5d45e250e044119ed7e1400102f70f9751b56a6e66bf8c17e696ec9c9ec7fb8",
+      "size": 230624,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0042.edges": {
+      "sha": "21fe1fad6675ff208955ac370a7d4a3f92ff2bcbde8965fc386f169686398341",
+      "size": 242688,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0043.edges": {
+      "sha": "5a3b1b6044fcbd3c4c0d93d5728c1b7a09c41716931676749d09587429483656",
+      "size": 267920,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0044.edges": {
+      "sha": "155d45b0b5b9d15cfd51014d94b6c865819efe383817d2a918e046e25007b5eb",
+      "size": 270464,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0045.edges": {
+      "sha": "08bc5545412e12f7e14b0d40628fe659b7ce4be3dbc40248bc836029816d7dc4",
+      "size": 283472,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0046.edges": {
+      "sha": "fd4f7c42cbdacdb59485cb7398668f9011eca582b519a5ac03fc07791be9d104",
+      "size": 269008,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0047.edges": {
+      "sha": "3dddfdc5c50d4037c61f042a1d0a4de34291e73c8edc36564ac113c005af584a",
+      "size": 247104,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0048.edges": {
+      "sha": "dea4f40b8fe393f11116df66380bfa243bd043eb910fcf2b4cf1241d9b62c35e",
+      "size": 256352,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0049.edges": {
+      "sha": "c7318ae53cdb35162f997e40b896a388bd343c4a545dab523b589ae93967240f",
+      "size": 303424,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0050.edges": {
+      "sha": "4e558ab7179cbb75cd6d39d7378e74840c45a822642b21d466c500495e8ce5e2",
+      "size": 314224,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0051.edges": {
+      "sha": "53ca88340a71568b8543cf24e16c2d570fd4ccce3c15567ed0a8cd25e3f8ba0f",
+      "size": 280416,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0052.edges": {
+      "sha": "73d5f9010bc65e6eb594f4b97d72cd7d66af26b377b0002558306a375abfb4e6",
+      "size": 275824,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0053.edges": {
+      "sha": "779aae8553c5a941d0d05c6914468f5ae7912c5e7a07bfebdac89aa2bc4c615f",
+      "size": 265120,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0054.edges": {
+      "sha": "31b324cf7881e3bab605f060d86461f843f39380756d78c5c42c0e5d27c714ca",
+      "size": 254592,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0055.edges": {
+      "sha": "1676cf279b3b45c4ad77f396d8b1fc58fa80c35e933ba4ca8f9ba26be410a1eb",
+      "size": 246992,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0056.edges": {
+      "sha": "b08995b96143ad0c36a5771248ef802c19c78b4044d20b7380304ab2ad188145",
+      "size": 237008,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0057.edges": {
+      "sha": "1bc7e9296914ee273da2e036dabe6e6cdc03b8a5f0362c017c7b7b4db4a3dc96",
+      "size": 233104,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0058.edges": {
+      "sha": "6dfbb59daf524b843022f4748d52c11c4c0ae88165db7a325bad391c12f75392",
+      "size": 233472,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0059.edges": {
+      "sha": "279c10122b58f7c88187a940d5dd3d7823476a2c10b74a152aef331989eb4881",
+      "size": 232288,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0060.edges": {
+      "sha": "9ef9ed4398ab4764d461990f22828e587d00b8a4ea93de7167508436aeba2f2c",
+      "size": 232288,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0061.edges": {
+      "sha": "64cbdee484a9d46d61f8b165873bd42d5c3e700b65c3d9b9ee3ac2d31c5d5eb4",
+      "size": 232288,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0062.edges": {
+      "sha": "1bf3fd040f1d117bbf146216c5353732b8f9cf227b8e82d0c2c28de490156eac",
+      "size": 232288,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0063.edges": {
+      "sha": "578de4e21cf2166dc7cc7d773a03d7ca42db2bddb00434626456c72a2c31a5b8",
+      "size": 232288,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0064.edges": {
+      "sha": "82fd13458c02e172931f78b0e8e28374cd76b1cede7477eb44f46ae6f4171a5d",
+      "size": 232288,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0065.edges": {
+      "sha": "a96f9be276c00c799be2d0b3417d1ab4b0261002b85d03db23a1a595f7300a2d",
+      "size": 232288,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0066.edges": {
+      "sha": "cee60b984b00fc2bce247d95bc3b3c9027887ec77d0937efb512f23b0a5762e2",
+      "size": 232288,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0067.edges": {
+      "sha": "ddfd7c3e51be32ab5acec4a7153c0372055e1814f3853a12b69ac77813db28e5",
+      "size": 232288,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0068.edges": {
+      "sha": "12238875a6e87ad0c31cb77b3d62f3aa6143f5ce587edfb6c8c516279cc212bb",
+      "size": 232352,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0069.edges": {
+      "sha": "f805653fc0087ed72a7ddab23450e27e8cd478f0bcee08c36b192bf84b025d35",
+      "size": 232848,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0070.edges": {
+      "sha": "cfe484261171e90d905c80e15e5e94dfe71dcd4d2f2bb03a95270c974b464af4",
+      "size": 236416,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0071.edges": {
+      "sha": "0e95870dbbcba334a2db3c7b4452103073e26ed944ecb191025d8502f3f381b7",
+      "size": 239984,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0072.edges": {
+      "sha": "61ec94f9b1dd0a30400735dd7b0c3b1c7a088087c81d2b5b1c19f8933e5f54e4",
+      "size": 250000,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0073.edges": {
+      "sha": "751cab93a2d69ccb3cfdb20bc3fdc204381d3dd7dbe609306192023bed908cc9",
+      "size": 247200,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0074.edges": {
+      "sha": "6a704f726c29eb7c6edaddcfbaec146a0b29740a386d317eb0bcaa59663f97c1",
+      "size": 250672,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0075.edges": {
+      "sha": "989ed991ce6ed2d3bb0bb68d3c725f5188e3f39fccf252b3ae0d8b034bc18cde",
+      "size": 236272,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0076.edges": {
+      "sha": "c2c51ea1ab6a3b465d825afb19c2a6acf9b0016dc8bb4f8e19de6043aacbcbbf",
+      "size": 244016,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0077.edges": {
+      "sha": "c1c96eea953615a3a109f08fb0643cc50cdb4a6cf1557c440c7314ff8013449b",
+      "size": 245344,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0078.edges": {
+      "sha": "83cbbb35685fb0c955a2b01ac6dda755fdab1a8d0f3e6fe0c13491a8f1ca542b",
+      "size": 251600,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0079.edges": {
+      "sha": "2351bc96c5f07e60287b5be20f346d3b9d0b296431a1de6a234dc97786a38cd4",
+      "size": 271136,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0080.edges": {
+      "sha": "53367a099489d76d4e05d040dc4a480a9c070c209682e072ebdff156c143b3ad",
+      "size": 274048,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0081.edges": {
+      "sha": "d0613fc4a414b596697db4900f1c51a9e476acb7f5f527520970ec9868596df5",
+      "size": 287456,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0082.edges": {
+      "sha": "a303fd84f81559b20e11e942b763cce050898c95e35ac38568a4aea46a9b07f5",
+      "size": 282816,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0083.edges": {
+      "sha": "2363a7c1e26cf3db82a97780e61e08037bd2924a92d051e2bd1de3ee55d57e68",
+      "size": 245792,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0084.edges": {
+      "sha": "a265083965858ce7ec3d6edd400c818a34c52c2a56633d525f5fc254502c2011",
+      "size": 231344,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0085.edges": {
+      "sha": "297b7dd7b3052d6df73b020212749c543d141af61542d31e02802d47bb142917",
+      "size": 237280,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0086.edges": {
+      "sha": "7d95bf5c3617e4f3c78a1fa0fe7893fa0d601d7e9bd863cc2f3cdd80811634bf",
+      "size": 281744,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0087.edges": {
+      "sha": "17ee6b2281232d571bb6e24db8ea4a5fd0a7616742925e58e768a78829641507",
+      "size": 287120,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0088.edges": {
+      "sha": "fe9fd2b229f43b31130e813a108bd000c7fb87e3f02b59ba9e33bbf80b4a59cc",
+      "size": 274320,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0089.edges": {
+      "sha": "019377318cf8b37b7d5709d0a9391d9a1fb615e952fca92ccedc822e2cd3c0e7",
+      "size": 259232,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0090.edges": {
+      "sha": "202fc82cf6dc6e081980696ee59cbea7ff173836f5de6248097d3fd0bea2c56c",
+      "size": 232000,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0091.edges": {
+      "sha": "1382b51c5b47a7104bde61065e4c157a2cef9d10b3bec98da17ca1bfb6301e4e",
+      "size": 256928,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0092.edges": {
+      "sha": "bee7585f0bd41c72dffc7a9bb5266ce2e64e1131f6b93e70af0f562ea73d9903",
+      "size": 275552,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0093.edges": {
+      "sha": "ae3985120569b14e6e13fc6eec9bfeaf6c96e5bde2fb386ab7b86594d9139cb8",
+      "size": 300496,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0094.edges": {
+      "sha": "e291007e170b7a7749af19efbd8fbb6dff7c6a705873f34736e35a9192736ece",
+      "size": 342160,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0095.edges": {
+      "sha": "c5d2cfb6489c8777251328ffe591e00d84535e1a572b6af5097a881460647d49",
+      "size": 371744,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0096.edges": {
+      "sha": "1eb9a1833fc40dd1084be9fc6e834381dbd425b43236d8849a88b008f706df26",
+      "size": 365632,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0097.edges": {
+      "sha": "b9dad85fe6cdbc5b4019a9b9c3a25b14c70d3157c98f674d1b13732196c9681e",
+      "size": 390880,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0098.edges": {
+      "sha": "1d5d56043e8bfaeef9f1adfe30d2f2e504b010d6c510238b8bcbf4de15fa4733",
+      "size": 363024,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0099.edges": {
+      "sha": "5daede1eee7e97310f50705de5af11ba7fb4967bc7ef0440b377ebaa49c14317",
+      "size": 396128,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0100.edges": {
+      "sha": "8bdf5935adfe18f497757808af39556c696ad008d5214973aa22dc2a7b835588",
+      "size": 413936,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0101.edges": {
+      "sha": "e740eb38e071bd97918272ceae4efdf06cf791ebfd8fb5f3c727ee60242f7e58",
+      "size": 362368,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0102.edges": {
+      "sha": "9269edaec938cec1e01b751ae8528e5cdb79f7af1f70c730880dc9ef22f233d8",
+      "size": 324624,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0103.edges": {
+      "sha": "4c4226dc00c6ff10822fc7f9913a43b6e45ca2400d2757405e7397516c5d4aa0",
+      "size": 355344,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0104.edges": {
+      "sha": "84f9801fb391f7e9f7dc712616406ecd4d193a1696df719c627e26309ae43de7",
+      "size": 345248,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0105.edges": {
+      "sha": "aac8c4534d86549327cb1cf2f0e1701413a66351f9cc42e592f9ba613ad68c4a",
+      "size": 342096,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0106.edges": {
+      "sha": "b0acdd056e990a9f0b25458cf76c6f356b0a541483eaeacb7a3e6ce7e946b9eb",
+      "size": 336672,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0107.edges": {
+      "sha": "5290a26f3a39c81d1b7b017e23070e51a2900f975c5fcc11d1a3dac9cd9a9018",
+      "size": 311296,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0108.edges": {
+      "sha": "b2bca328d006a8ec2c45e9917a824e33674aaafb9d40b98d714128f28f97cc41",
+      "size": 284256,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0109.edges": {
+      "sha": "601ee01ad95d69a0a8698c6c375b50550ae1ffa68583f61d54227652e5b8f319",
+      "size": 268704,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0110.edges": {
+      "sha": "a53d361bb8fd119473d2ead086e25b7d8367d0d8e1ddb2cd60ef68833a971aa5",
+      "size": 245088,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0111.edges": {
+      "sha": "2c76303e6398a8525d699ed9fc029cf32ea918e96fcb6dfed3505e17f0ac3135",
+      "size": 237760,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0112.edges": {
+      "sha": "5c9b50c10e129a2ace20669377819acf230bfdbb8b5627ff3e09c8dc5f8ea25b",
+      "size": 235328,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0113.edges": {
+      "sha": "979be72d62fd7621cc55b7470c11f00ac763a65034149c9f2d1f0dd5943f7d3e",
+      "size": 228240,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0114.edges": {
+      "sha": "82883d2d6e9ba55a6cc2ad0afd17eab31a9fa74d9ef6e34808790e5b94df27c4",
+      "size": 222784,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0115.edges": {
+      "sha": "a793decf36683ee90b34b4d53d0ae63554b4014cbf650281fc06db604bdee4ed",
+      "size": 231600,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0116.edges": {
+      "sha": "91a07110aa689bf9f9ba3ae384ecaf83fde5336ee143fc55e991d41fe773efda",
+      "size": 235680,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0117.edges": {
+      "sha": "70d1839d506df1956ea28aa84dff06f19681f7af66a3425b62c5958a624467da",
+      "size": 242320,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0118.edges": {
+      "sha": "274af5f326838f9af5bf0f01faebe9a8bf68ee0cd23eac909cc6f4415c0f8c07",
+      "size": 279664,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0119.edges": {
+      "sha": "ce5b29e55fa3e942b761f33d8f2d41f9b7fd7e5b6be42549440a53d371ef6c6e",
+      "size": 290528,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0120.edges": {
+      "sha": "3d8f8200301092b07cb7ce4d0d1f71c8ed7895f061c0ec75b76519b43a104ab6",
+      "size": 294912,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0121.edges": {
+      "sha": "7215721cce5c8a332b41005319bfcaffc8e827872046a0adfb8455fcc29a080f",
+      "size": 288784,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0122.edges": {
+      "sha": "83bbedc2e4c09105af957dff5b3d7fd6ead58d2638154913614f224894b8f837",
+      "size": 278576,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0123.edges": {
+      "sha": "9a6302c2350ef67258c07a81c0aa8c76411d79182d07c11cdaf238e7ece3078f",
+      "size": 278816,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0124.edges": {
+      "sha": "433b373e232b3ef939deefaa0a388b31d73edc626a816eec9af8e83496e68182",
+      "size": 280080,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0125.edges": {
+      "sha": "ff6a6af485271687ef7ea7a6762de3e12a6d6cf537a8810219449b6631e35046",
+      "size": 282576,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0126.edges": {
+      "sha": "17f4760281f89e06de353d1b15b3c89f66a8d77054d18db7af4b7e068e14bd0c",
+      "size": 280560,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0127.edges": {
+      "sha": "18544bce4882e3f507009f12794a4ec7bc64f677b5c21120ec179ea077e3e0dd",
+      "size": 279408,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0128.edges": {
+      "sha": "58835323199b7f5882481b37e274b7bfae6cdf54ad5e1662355f4b35b3e044d2",
+      "size": 290848,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0129.edges": {
+      "sha": "02e036aea053112d7df5c8e9e2aabf27bf727984191be76c2742138244861eef",
+      "size": 294240,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0130.edges": {
+      "sha": "720bfe7d631429b441ad09d278f8dcf665dec07ee9146e1b317a210fd46f9c49",
+      "size": 289296,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0131.edges": {
+      "sha": "bf2fbe38083f716454b3f9b7900ef6389528657a2341060636e33eda34dd9109",
+      "size": 287712,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0132.edges": {
+      "sha": "4c30ce8dc6e20cc48fc08058282a569d864e24c96ced0684806f9f22d8a3576e",
+      "size": 285424,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0133.edges": {
+      "sha": "a937f1de6de57e6699836b8061a3175fed7969c4949bb68d0881fb5c29be846f",
+      "size": 285952,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0134.edges": {
+      "sha": "f9614eea24ec852e0925d08b538015e0c61704734d44577cdadb37e0ae254a08",
+      "size": 278912,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0135.edges": {
+      "sha": "c4dd9cbf8859b3bf93fa34810e10d67dead0e13fed67fc740e4b4f6c089089ae",
+      "size": 274624,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0136.edges": {
+      "sha": "4d7509a9e01096d275cf6f63ea5bd6a84ac58b652f22d4397ff11cebef59e6c5",
+      "size": 271824,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0137.edges": {
+      "sha": "25db514d4919307704eebb0297117b868e5cf93ca98361287b4e31328d8c52ad",
+      "size": 270608,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0138.edges": {
+      "sha": "29994a823c7f1248372f8baf827c64ab3e311fa739a2b44cffb5b35316ea5903",
+      "size": 273040,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0139.edges": {
+      "sha": "de58443c892a21e693cb1a39d63fd454f56f2b980a7f318204a8df6f146100e7",
+      "size": 268048,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0140.edges": {
+      "sha": "8e1027e6083da2e5f9ead8841224cd430b4bf6ea9d88536e683af024eabbcc89",
+      "size": 266640,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0141.edges": {
+      "sha": "beea86b67a7046145b0a8ff0706c54bddb0e05a497cad4039d06ee95e6fba70f",
+      "size": 266000,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0142.edges": {
+      "sha": "b654d7b8afbb00abf7b2126829480d682d9a7267b2c8320a8c1262f9f8aae724",
+      "size": 261056,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0143.edges": {
+      "sha": "03755c689217bbd3d57c0c63178a424ca9e9f401d1102e65483be78aaad2d2b2",
+      "size": 259280,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0144.edges": {
+      "sha": "0d634d011823c0be99f1fce04ce2ce19d01f48ef106116cadacfbcfd64944197",
+      "size": 258320,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0145.edges": {
+      "sha": "aa7bd7f008a20fcbb55b81614654c197f9740d1d40b6e93ce5ebe8c6b9e77bc2",
+      "size": 257776,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0146.edges": {
+      "sha": "2fc668eb4e55788b66909fe4eadecf8519254d0f176efa5b44aa928beb97e55a",
+      "size": 256768,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0147.edges": {
+      "sha": "76352d71797efc7447e0699432bfbaf1c43e5ff3a33098069af61988109bbc6b",
+      "size": 258704,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0148.edges": {
+      "sha": "0303ecc9fde1ef4cfd721aed23761df905a21eec4c6ec11c720efd2fb1d45eee",
+      "size": 254864,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Section_0149.edges": {
+      "sha": "9463792962a4ca99f4f039a6ad9db3646e9ebc25a62821d5369153cfba3ff3aa",
+      "size": 256448,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0000.edges": {
+      "sha": "0cbc4f31c0fbb5bcaadc5d3ca48a835893991c929410b04ea48b633a482e5e74",
+      "size": 174496,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0001.edges": {
+      "sha": "7671351c70dd4f45e2aed25e46b1b3a3faa4ce2a37b82d38796143feff29663d",
+      "size": 174496,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0002.edges": {
+      "sha": "0fce7cb9792d7c0e8cf88843bb8604fdb3c0c8fe5c2120da53d7677108171d59",
+      "size": 174496,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0003.edges": {
+      "sha": "9793a81d3b59eef631992340af2473481a4a48df8f9c1223638db7d970b5f2a1",
+      "size": 174560,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0004.edges": {
+      "sha": "fccd034277f51f757097edb875726a2ba4753a837e6e1f49fb3b180d4f090a83",
+      "size": 175488,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0005.edges": {
+      "sha": "5a4b73dd33d15225d388d00ed66107d988564a050c32e094b0febd639177694c",
+      "size": 175488,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0006.edges": {
+      "sha": "f7f3da724c0c2bf6746674a274cc653640f0dbfefcbc1dd9af477154adc5b266",
+      "size": 174496,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0007.edges": {
+      "sha": "18859e69de4688f85d6d5d56d213ee04ea31cff3a65acaaa4fc6214699b606dc",
+      "size": 174496,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0008.edges": {
+      "sha": "190dc9a6ff98c3a6db320f1ec93bf8cf516152e3ec2a7f2722cbdd32cdf98b87",
+      "size": 174496,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0009.edges": {
+      "sha": "dba2da0a8d6f36806994955a88df36e68b51d384b6d6dace1a6e6452611e6ece",
+      "size": 174496,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0010.edges": {
+      "sha": "2dadbf80a343b44ce57cfa502e5d4a11ae36cb162c21c88de9cea26ee9724e6b",
+      "size": 174496,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0011.edges": {
+      "sha": "53895fc337cef3763dd91437b54d03f73347e4853671004ff6bb20af61c76945",
+      "size": 175504,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0012.edges": {
+      "sha": "572b87f0654dafefc70ad0750812f7e22fc9a2609b1647dcb868783e8e263220",
+      "size": 175488,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0013.edges": {
+      "sha": "6018e77edb2d15b49da62fa841784b05c96517dfb858eb944e4c471d7b233730",
+      "size": 174496,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0014.edges": {
+      "sha": "65437e52fe21989c4e2e388d7c87617aeac6370f2ebb9742e6ad509cff5f8b1d",
+      "size": 174944,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0015.edges": {
+      "sha": "784dbb1fd8ac4b5e257875261182ed9511831c387790712c2c3421acc3bd61d3",
+      "size": 175504,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0016.edges": {
+      "sha": "54c79acc09b67a4a842d030bcd6ea467e772626dbe300748e4ee8eddf8678364",
+      "size": 174944,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0017.edges": {
+      "sha": "eea2dbd22c16143c64ae0774330c026548d822fe1315aa08599012c8cb3ad127",
+      "size": 175504,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0018.edges": {
+      "sha": "62644802760acef2d1f11fdcd24672aa46ff027e394acf60340d0c7566baa5ac",
+      "size": 174496,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0019.edges": {
+      "sha": "4ba044f6915c6abefc8a79672987d34be5556091c1e61f2dc500a47a6831a290",
+      "size": 175504,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0020.edges": {
+      "sha": "d8d56ffe04a295443f6a7c8d6f8705ef572e3ce46c553db73ed5e1dd16e9a79f",
+      "size": 174944,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0021.edges": {
+      "sha": "860407b50fd360fa6a2d52d8690a7a8f2a92de40ba78bb4ec3131567a32cfd23",
+      "size": 174608,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0022.edges": {
+      "sha": "ad517b02621e6c2a93623de05f5d5df86d2ec96154ed4154d2413d15b766fe95",
+      "size": 175072,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0023.edges": {
+      "sha": "826d47fad891c0d3cb086ae064e575e30de05c8d431e457a24e210594abb57fc",
+      "size": 174496,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0024.edges": {
+      "sha": "0df7b1678a86f76a5e5e8f8920f9fc29cf405bcbc780a0648fa15a67732c03d8",
+      "size": 174496,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0025.edges": {
+      "sha": "6c4d7cc35c6c450d25057c1a0fe280ae96c3d5092c83c9f926dff64e1ab7db98",
+      "size": 174496,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0026.edges": {
+      "sha": "274ccef4067954d01fab0b502808f331d8c8bafe23c918221d1b932992b3f800",
+      "size": 174496,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0027.edges": {
+      "sha": "4f890bb0c2a9687b5ba21a3d93db7a7ec33ccc92f528c0e1a6fc83f42ba87348",
+      "size": 174944,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0028.edges": {
+      "sha": "51985728f639fc1c799fa01e7bc51c4f907a444d3ec9a0764a6c8d49f3bb8e56",
+      "size": 174944,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0029.edges": {
+      "sha": "e8fa06ac64231673c0e83bb7bc5204d47cd85308619ed8ae93ec9af52dd40661",
+      "size": 174944,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0030.edges": {
+      "sha": "b4dc902d85c4a7f64ee04602451d1967ff05bf0ec73224c1f12260f00af7ecee",
+      "size": 175504,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0031.edges": {
+      "sha": "cac080332d50d97e8d4f202923088f08c33295d2a379a99033869d122ca8870a",
+      "size": 174496,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0032.edges": {
+      "sha": "4755a2f7b8bafdb738d7bd34e46b6f12ab59acaa0d76081c830a43bf82e277b3",
+      "size": 175488,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0033.edges": {
+      "sha": "de79df3d670180fcd7e337344d88401589e700debdc89ee5fd482481ebc47df9",
+      "size": 174944,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0034.edges": {
+      "sha": "912fc5c34af17ee79861befd7f76dfdf1e6a34b1fd080478f9374dd19311a810",
+      "size": 173936,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0035.edges": {
+      "sha": "f10d6a4c5a297cb07b1dd0dd57f2b974c3866edaf1d117250e9f6310bdae5d64",
+      "size": 172128,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0036.edges": {
+      "sha": "66abc2cf62368f884ea8f00ec40b0114aecba03a7b3a94eb4277717f2b381651",
+      "size": 170720,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0037.edges": {
+      "sha": "5d2a4f683c366a9d4d553327c3ac311221345b8deff742677d3dbd18d9c85b75",
+      "size": 170400,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0038.edges": {
+      "sha": "3c706ec5d839b2bd301d4c096a5c590bf9fb18464c8fe3641c32d0795d5cef69",
+      "size": 170656,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0039.edges": {
+      "sha": "27ca227fd5aef3965e3c9b6b442597b3bf59dd22b71902e296347a3867eb9710",
+      "size": 169952,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0040.edges": {
+      "sha": "930599868c63f85a48141b5235e48ab22050ed5c5118a74cce6fc9df2a1d5685",
+      "size": 170864,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0041.edges": {
+      "sha": "c6d0ce384cc5f60be6b8aaccf0b7d3f808dc8d580e6ed40e30f1d969911186cf",
+      "size": 170224,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0042.edges": {
+      "sha": "e12d76d14cad9652969014c23f59a3fc179c3ccbd88b413b5a5a27b35fb5aef9",
+      "size": 169728,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0043.edges": {
+      "sha": "6c0212a9a32488fcca0c9f6f4ce5ce2c885a6380316aed572a517f8d7e3d0c70",
+      "size": 170640,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0044.edges": {
+      "sha": "f434c509c3a2050e4371b8226e0b72c3151dd40bc9f4054b4978137ecb9d0f34",
+      "size": 169568,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0045.edges": {
+      "sha": "be02005d43d472a97a7430a6d081f3c0ec550f332dd1c8ed24e5e3011820af11",
+      "size": 169488,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0046.edges": {
+      "sha": "942a2322e3872810d8b5464b70a7f80f5652ef6392004b9c15ee81a02f0e89b3",
+      "size": 168832,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0047.edges": {
+      "sha": "29f4bb3e62a30cccda7ca468ce90d4d45d117ef03b767d669ecd6ce85cd9d521",
+      "size": 167376,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0048.edges": {
+      "sha": "a884951cf787091f948261436619f510f0e1bf45082ac5e2960f28157cd631a8",
+      "size": 165520,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0049.edges": {
+      "sha": "c384e96415edf89e8060dc9ede3e5833be8baf480ec7d57403dfd7328916c84d",
+      "size": 164480,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0050.edges": {
+      "sha": "5c37fc56218ab2eda66e3e3de5c800e9eff238e44b82093a03624c35bf0e816e",
+      "size": 164704,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0051.edges": {
+      "sha": "9d65dc3feec486b5db0a7e28e938dc846f74fb88268afb93b048ad092ca97b26",
+      "size": 163136,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0052.edges": {
+      "sha": "f57aeca625760ed588929da880aa8275079baae4ba00a06db9edb0819313d12d",
+      "size": 163760,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0053.edges": {
+      "sha": "94cf281d642321b75dc4f4c3453767b68de5d3506a06f0086f0b3d99756d0f47",
+      "size": 161808,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0054.edges": {
+      "sha": "7bfc63c8aab50fbf7da8bba15ddcb53840c9590490ab788565ca411cbb9ea437",
+      "size": 160768,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0055.edges": {
+      "sha": "b6b5bc3c7f10d79d659801b3d5dd9f1b5f0ea6ec21851dee5436a4c8d190fe74",
+      "size": 160048,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0056.edges": {
+      "sha": "3972ee22d5861fa50130b63c811409215d63dd2e184c28e2ae189c016927f71d",
+      "size": 158144,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0057.edges": {
+      "sha": "fae2dbb88269357217424370a37e892cc66e05dc8a8b99e1decdccf8a1c09034",
+      "size": 155344,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0058.edges": {
+      "sha": "6d158ac609ab7ec3d1cd5c0f44b6791ca1dcbb1e4efa579efb6988c66e79d8b0",
+      "size": 153616,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0059.edges": {
+      "sha": "1f855492a51c0dc92782d300e41d2f9bb2381328d8ee19d540ffb19f4dfba096",
+      "size": 152112,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0060.edges": {
+      "sha": "b3b9c9c8fd6f9316f80d2a3cea9cd2470b796e91e1e561de70d7197c6d1b3fd2",
+      "size": 149232,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0061.edges": {
+      "sha": "6db85ed6c8b5d11a773631b6376ee9c5c0cbde5706999c7c497043eb3b8819dd",
+      "size": 147808,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0062.edges": {
+      "sha": "c7664098bae11a267f13a5bc58a313eb2e7878f345549b45c3ed4382215ffc72",
+      "size": 145792,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0063.edges": {
+      "sha": "ced3047a02f9c27113f13fe1f0df0a528bd06f1bab6f6f9c123031bc6cb173c3",
+      "size": 143792,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0064.edges": {
+      "sha": "23244efa13b8aa8bf9e5aa63b51692916405a50d750430b18a8a1209cd138a0f",
+      "size": 141520,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0065.edges": {
+      "sha": "cb80c2eeedfa269e4f68b466990f719d3699fdd098b822af6ce50eb1b5244833",
+      "size": 140080,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0066.edges": {
+      "sha": "9c54f391a159849770e7aea04c7f81f4e21f970a60a0c27f5a6d69fbdc89c0a8",
+      "size": 138544,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0067.edges": {
+      "sha": "5cae416f636d27a35bdb7987e001ea867a23cf66e19ff4027c34a100c6a63c90",
+      "size": 135952,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0068.edges": {
+      "sha": "29b433ff7cc12ce00534b1aa4e745b21f01a026adfd3d1b91d6cf46fb6f06d2e",
+      "size": 134496,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0069.edges": {
+      "sha": "dcbc41be70f04fc3239ddce987ce90614c4762355da52e2a8ac08f071c7562d2",
+      "size": 131888,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0070.edges": {
+      "sha": "6e399ded08823a6e9e7b30b4e8a52c2df145485e742b5d58544566ed8748b816",
+      "size": 128064,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0071.edges": {
+      "sha": "981e58f2f3dc1a6b085aa4803123263874d957ce2b2f403995049afbf1172f6a",
+      "size": 123376,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0072.edges": {
+      "sha": "2c0ce7827cfb1ec3ce478509b0d7846fddffb7ff2874f92ab22c3baee7963577",
+      "size": 121456,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0073.edges": {
+      "sha": "5990f5b94bb19ef90b8b0becdcbfa58a5526888705e28dcfd7aadfedb0037042",
+      "size": 118896,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0074.edges": {
+      "sha": "6d61b555178b7485c4fa0e0831dd816abf00bef3bc3923b0a3026bd8cc283cb8",
+      "size": 117936,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0075.edges": {
+      "sha": "02a3c49ebe62c5e63cf7042809a7570d722843d3bdac7de27547e75c10b4e3b2",
+      "size": 115104,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0076.edges": {
+      "sha": "0b73abe2658b794ba510c788fe2633a97f7175436da23b08cc2e236d1bb7466e",
+      "size": 112608,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0077.edges": {
+      "sha": "d24db253d1c8bac9a06076824dc59bc38e6c38adb2f1ffcb8508d137052901a0",
+      "size": 109632,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0078.edges": {
+      "sha": "635005a30d7d0fb49acdc210c74e8d57a0ab2ea9aac1389b4ae99e0ed0db1ad9",
+      "size": 108176,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0079.edges": {
+      "sha": "dc2148a52fb54d8159d6aef8a77164ae4c8dc521a88c52df7a34f3036560a3ca",
+      "size": 106624,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0080.edges": {
+      "sha": "a4eb0050df480e081bd950c1487a239e32ebc6302a1f4c4499a9e03c4c5dafb9",
+      "size": 105440,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0081.edges": {
+      "sha": "600a5059e932b7f516a43a4ab240d4c5f891810010874e3f2f68a68723af3bd1",
+      "size": 104528,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0082.edges": {
+      "sha": "bca3f0aa8dda15f9472c2d0086337fe2b7abb9f4395b9b27947e0d1e59503a35",
+      "size": 103936,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0083.edges": {
+      "sha": "e92c4b06e98dd0415b626cd7787fbb962165fea21139e2a9112204380b6cae97",
+      "size": 102144,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0084.edges": {
+      "sha": "b5563cde045f489e95745b1f0f127c461917bf6c05285ff264ec82a91ae2b8b6",
+      "size": 99344,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0085.edges": {
+      "sha": "7f5840dae9854dbe49ce81b7031adb73eb1f2e9fcae5e0d5a9156047f2c7cddd",
+      "size": 97760,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0086.edges": {
+      "sha": "94cabc0558ad80a6e876e0ee84fd4fc86a605c53496e77029ad41d40f3592bad",
+      "size": 97168,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0087.edges": {
+      "sha": "d6d8025fe1b251bc0914b4cbff6bdb7a22972e7a95b275f7e6c22428afdee658",
+      "size": 96176,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0088.edges": {
+      "sha": "a45227429aea60c035ae7df6dcb4d4c3f766ec77b305a2bbfdedf5b0bf93acb3",
+      "size": 95216,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0089.edges": {
+      "sha": "07e4251c17198b3e1ff4d612765138ab1c267b8c3a11d9ca49841fd985846ac6",
+      "size": 93024,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0090.edges": {
+      "sha": "c5682d0f9110fc6ecd399c8f848592acbb80759ebaf1db0fab4f0fcd684f7e34",
+      "size": 92224,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0091.edges": {
+      "sha": "40b18f85ae756f67dec81bc35829b8d439e63ca26af2ec1e63f98729ccc8b461",
+      "size": 93216,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0092.edges": {
+      "sha": "95b08d53c7d7104fa806a2857a78d751e3793f8688b1f28b01c47d95fcabe7fd",
+      "size": 92064,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0093.edges": {
+      "sha": "73b57f8483ef35f99a3b8ff821ba33c14f5bb66042a1fe0e858930fbc93b2090",
+      "size": 92480,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0094.edges": {
+      "sha": "c94d439cf3ca46c221c2e760501062e6e0d96acd42880cb3300ce876893d1bf5",
+      "size": 91568,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0095.edges": {
+      "sha": "b080aa921b373625913cb4cc24f79df71575346220f06677fa23d6ecd4707f54",
+      "size": 91264,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0096.edges": {
+      "sha": "cb427eaa14c30ad76dc5790e434d9e83118bd72f20063895d54279f20613d912",
+      "size": 90032,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0097.edges": {
+      "sha": "cf0c003be5c2c48b134b2c4775ed2f379deb37e7aedd563827bc5f4b01e6dcac",
+      "size": 89696,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0098.edges": {
+      "sha": "7526843836775fd2912b3d2157c2a64c75de9f31205af584f7f9902f195cca56",
+      "size": 89408,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0099.edges": {
+      "sha": "c4acbd3233704b6e6ef0f7419b12dc23ce4f7fab57c5a126de3fa24339c0a43b",
+      "size": 89136,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0100.edges": {
+      "sha": "d44f9b23e042a61f37c739e39dc17fd9676d80e5389630031348dfcac9fdfd28",
+      "size": 88976,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0101.edges": {
+      "sha": "79b68e51d6ace736dd62792b66d322196638fc82f9561e67c10780b9f53640a7",
+      "size": 88976,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0102.edges": {
+      "sha": "93b6b3d98323086d842fc8ad48148360510c761ff4a969a762f0f1ec236cf6d6",
+      "size": 89904,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0103.edges": {
+      "sha": "37be3d2a980f96e5f62c8609ac00a3303a0f925f794c9168e033109247cc5496",
+      "size": 90144,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0104.edges": {
+      "sha": "4d856a1494093bc7fc7c977c94836d478976c5e4ff9933c55e77663b2f5ded82",
+      "size": 89712,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0105.edges": {
+      "sha": "d261d5e7ec70335f3c2a5806a5418bc2fb215b8180ff1daca11158b611ba29b7",
+      "size": 91280,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0106.edges": {
+      "sha": "9e20d874c3d0c783594b9e7150d904dc5b29dae6a005d8d15c36e656508f4bcc",
+      "size": 90800,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0107.edges": {
+      "sha": "63f49af2042cfd57c9e45610aa5e5fe8f76a075464a1d64792fcb8d3fabf9f43",
+      "size": 92272,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0108.edges": {
+      "sha": "9189f251eba02db30eea8e0a0bb3440f0e176be2ed8fe8a7e1d796cca1bcbee6",
+      "size": 91760,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0109.edges": {
+      "sha": "97ce3cd0fa2154589c9ac2571dd7c5a656a80869203933858aa667ee3bc5eed2",
+      "size": 93152,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0110.edges": {
+      "sha": "091b27d34b615177a23f36b9a5c2228929816678f04a6275f2cfd48123e772d9",
+      "size": 93824,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0111.edges": {
+      "sha": "d3c0f34090dea965be22f4dcb223ee5ebb4ad7dc8de34f11992c8c921bfd3eaa",
+      "size": 94512,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0112.edges": {
+      "sha": "579e122665d29c4e987392400354b590b078a7421dcbd77103f39a6c50f36d8a",
+      "size": 94800,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0113.edges": {
+      "sha": "1fb3d46f6ca95b118be52159a4904337c2c8b60a81faf2ea6c02d8a026bb5cea",
+      "size": 93824,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0114.edges": {
+      "sha": "3283cba4be52c019dec7311397f7990d1df2a9499a7a9725ba629345ed2a6329",
+      "size": 95008,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0115.edges": {
+      "sha": "bc84cf914cd998073794aa133719b8899b911891f9576d87d55302c2def99b40",
+      "size": 93536,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0116.edges": {
+      "sha": "5aa1d72089e1a92ecf1db22f81348d88bcd555b7783e5bdf20e577f3f2f49de0",
+      "size": 92624,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0117.edges": {
+      "sha": "25d26cf3cbc3e7312e1246e6c4eb17643f80310af516c143a6ad629b3057e1bf",
+      "size": 91808,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0118.edges": {
+      "sha": "5023c280ac3c961a238aefbb6082fa79afc18e65f26d6426c8d59c2a84d7b81f",
+      "size": 92160,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Contours/Window_0119.edges": {
+      "sha": "f8c747c37e0e34fe471e2a9b0c75f2a3e613d1765d4731e4ee521117a2430e0e",
+      "size": 91488,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/groups.json": {
+      "sha": "bebce7d7ee1310727b027f0cf4a187c2a9e0c391e17d966dea0c775a82103ac6",
+      "size": 106340,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/P15_Atelier.cube": {
+      "sha": "e68eceb944adc205fbdbb414ffc6bbd501abf7bbfc7079ec5c5e2dd6ef9e1e83",
+      "size": 1929835,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/P15_Cut.cube": {
+      "sha": "2d9881b583f1af9f335753c24c1d572691e16a191ba62288c668476747284b1f",
+      "size": 1929831,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/P15_Macro.cube": {
+      "sha": "1a9d9c45dcc135f73bd8138ced5dd75b1a4ca4b478c0e985e23b5863984f55b5",
+      "size": 1929833,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/P15_Track.cube": {
+      "sha": "11634763d58d90e80c7092e6a357ef03c4be095a88d27eaeec40d6e10ffd450f",
+      "size": 1929833,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/Data/Parts.csv": {
+      "sha": "0cbf1f63f9115ba1b816b4aa427e57323da8c1c92b8ada928d04cb951ee9c520",
+      "size": 1165083,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/edges.cjs": {
+      "sha": "82ba97ba4d1a502d9ffc7cef6b850f183ea43c4eece9d4c9f50cb824f0c5eb65",
+      "size": 1227,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/edit.py": {
+      "sha": "a19f24c4985f9d3ee24b52add1b3cde4949cef475c8c6a836343dadb9a1db029",
+      "size": 9049,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/edit_match.py": {
+      "sha": "3082b678d6aa14690d68e7bbe7d932ea10817e99899d71eb996a4b7e8fafdf20",
+      "size": 4144,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/encode.py": {
+      "sha": "cda6a472b169aa28af59d4d22c1e757cfa2a0768e9d0702f9a1741803ebe0ee5",
+      "size": 14899,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/frames.py": {
+      "sha": "e3b7850baa44886c4937ce91285d9307f417806122a2df467927c2f4c2ae19f9",
+      "size": 4686,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/grade.py": {
+      "sha": "a051cf2b82e28a56e050aef52a4d8c9faa1bd468ad8c401258cb491808c9e293",
+      "size": 1837,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/graphics.cjs": {
+      "sha": "2c60ab670993b60b885d0d31397334f56295cd1614440e3b9b275c44e7fdb8f2",
+      "size": 16552,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/guide.html": {
+      "sha": "33fa6ea48c54f4ca36a7e084203588d21ec17d7a4bf8cb835cd2f9734c362a4f",
+      "size": 13037,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/guide.py": {
+      "sha": "c9432491367fe2a62a41e28416039ce67893b709fe0595537a363e81d35202c7",
+      "size": 7145,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/inspect_scene.py": {
+      "sha": "c88d2810b6b760961f19c7838e4bca7da1003bf4b11e14545448842705c05f41",
+      "size": 3103,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/joins.py": {
+      "sha": "0d4de54bdf4d9f235b8df0bba90c14ed6620073986026dceaf786cdc23cb2f74",
+      "size": 3667,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/keyframes.py": {
+      "sha": "78435dbddc27541fad2a6686cc03b180d130b34a30fc5d3a402cb3c9b5ef38d3",
+      "size": 3567,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/mix.py": {
+      "sha": "240e4b53a45c6aaad1c2a0fa0932365f679c13e3d0e43363b5a96c79ef309a63",
+      "size": 10030,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/motor.py": {
+      "sha": "ab17992f64c11b8873860aee60672f16e071bdcf1f42b074ead3776741615882",
+      "size": 1332,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/package.json": {
+      "sha": "4a5944e60cb50be2d717fc68c3bb65330e47a9bdef1c5b0f81066bc86fcc76d2",
+      "size": 187,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/picturecheck.py": {
+      "sha": "38f08c85498eec885febc2d9d74c2bd7f7300bb8a53d827367400d3feef88184",
+      "size": 7593,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/power_fit.py": {
+      "sha": "b58e7c444688d5ec5b337f8458608f4b68ce7ae66dc2fdb09eba34315536286f",
+      "size": 4229,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/production.py": {
+      "sha": "5c6d510877b7e10d2c75f1719a8da16235795f54e3e5953b75357b63c06d8d57",
+      "size": 3789,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/quality.py": {
+      "sha": "e03b02f58a2e5061009d5afb707eb41f47f80d1be89bd6fc8589da5694018e29",
+      "size": 11644,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/recipe.json": {
+      "sha": "25d76760a820d348bdbcf0c7f3d6dc508d6f09b549def903b2a442cc85353c16",
+      "size": 2296,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/requirements.txt": {
+      "sha": "7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7",
+      "size": 13,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/section.py": {
+      "sha": "5bad44e22caf4c374a1255ca5c284666391f9b960ed1660914fd14de156834a0",
+      "size": 8328,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/soundcheck.py": {
+      "sha": "a0aff5b09ec63bfee09022782bf7c94f765d70088a9124607e7dc4367f7282f4",
+      "size": 5088,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/stills.json": {
+      "sha": "022d75eb8954295f5f3a3bed9d69ca8b6e217dec1fc016aa7707883ddd713d4c",
+      "size": 772,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/subtitles.py": {
+      "sha": "8c53107d1a87386af81cfcda1d83bf587e66c3c81e2ba56de93da36baa029c5a",
+      "size": 1333,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/takes.py": {
+      "sha": "eed71d5f4dc0a42f8ec71ce7659d025dacd11db5daa5d5fcb22175d039515a77",
+      "size": 5972,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/timeline.json": {
+      "sha": "dc5b7f310b43e1a8f0aa92af99fe4fcdc9ae67ff58097bd4168261cea4f14b1f",
+      "size": 2897,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Source/verify_files.py": {
+      "sha": "9feb24aab6a7a5592c32c5be5a3bd57d571a3bad2978d6646628b1d883ebf641",
+      "size": 2617,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Subtitles/Senna.zh-CN.srt": {
+      "sha": "bf4736c4852cf5627834d81ade7c3ceeb701bce65c18b97ee91dfef5ace8e44a",
+      "size": 2638,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Subtitles/Senna.zh-CN.vtt": {
+      "sha": "8924ad87625df0e3218047dbc6715cabda44f090208749e13128fcb08d46eb22",
+      "size": 2646,
+      "asset": "Senna-Film-Source.zip"
+    },
+    "Senna_Film/Project/Graphics/Airbrake.mov": {
+      "sha": "8e0e8278858dd3e0a091d3e1560d8da2d1cafaaba168f6d7c818abe1a2893290",
+      "size": 9688989,
+      "asset": "Senna-Graphics.zip"
+    },
+    "Senna_Film/Project/Graphics/Approach.mov": {
+      "sha": "8fc650ccae363a11651f4f64d705d6a654c819b1a92492843ceed8326bf5f113",
+      "size": 11747534,
+      "asset": "Senna-Graphics.zip"
+    },
+    "Senna_Film/Project/Graphics/Dihedral.mov": {
+      "sha": "641a29caf5884edda2c36b6db1dd767dbd01fcbab4c894dbd53ca62043b7009f",
+      "size": 14875559,
+      "asset": "Senna-Graphics.zip"
+    },
+    "Senna_Film/Project/Graphics/Disc.mov": {
+      "sha": "5c0b57c44d36d90c4d3b81fc9a1e5d5febb729aae70e40ff9bf5b41b0fd2fe8c",
+      "size": 8337959,
+      "asset": "Senna-Graphics.zip"
+    },
+    "Senna_Film/Project/Graphics/Display.mov": {
+      "sha": "84ef6664c07817198c3305a4fd6115822ca8a0d7e40bcfc2a204279f51c95b7f",
+      "size": 9672763,
+      "asset": "Senna-Graphics.zip"
+    },
+    "Senna_Film/Project/Graphics/Hero.mov": {
+      "sha": "bd04681fa11fc11a4d5024dd37e3a3a52dc6fb425a1ba1a6eac5468d10a3f722",
+      "size": 9239827,
+      "asset": "Senna-Graphics.zip"
+    },
+    "Senna_Film/Project/Graphics/index.json": {
+      "sha": "4795575c0439d16aa6a1914c45f198e3f685e336be85773722869fcae658abb8",
+      "size": 217,
+      "asset": "Senna-Graphics.zip"
+    },
+    "Senna_Film/Project/Graphics/Orbit.mov": {
+      "sha": "603e31666971cd3c2650bfcf49e60a93138978632afce8a352f7859adb80f0d6",
+      "size": 17149078,
+      "asset": "Senna-Graphics.zip"
+    },
+    "Senna_Film/Project/Graphics/Profile.mov": {
+      "sha": "87ca27c08e0139da7c8529609724dd3c5629b5b1576ab8d8114b54353d3938ff",
+      "size": 10832313,
+      "asset": "Senna-Graphics.zip"
+    },
+    "Senna_Film/Project/Graphics/Return.mov": {
+      "sha": "8f1b1a8a9489b1b5865f2f0153ad6494f8555f1aaab077d3df6c0260ebdd7f57",
+      "size": 20759798,
+      "asset": "Senna-Graphics.zip"
+    },
+    "Senna_Film/Project/Graphics/Rim.mov": {
+      "sha": "9da56add52059cde7f6b3c0a4fd57c4d6193fcf2a0aee25ac341939bbc1e9d89",
+      "size": 30443885,
+      "asset": "Senna-Graphics.zip"
+    },
+    "Senna_Film/Project/Graphics/Seal.mov": {
+      "sha": "1311c174ed0a3caa2c1b9d7f846e340d9ec5ad3d4a494e691a272caeced3e3f6",
+      "size": 12420282,
+      "asset": "Senna-Graphics.zip"
+    },
+    "Senna_Film/Project/Graphics/Section.mov": {
+      "sha": "0c338e870047d081452fdd09b2e2094075735a8836b21463197cde0eb9bedc62",
+      "size": 206006635,
+      "asset": "Senna-Graphics.zip"
+    },
+    "Senna_Film/Project/Graphics/Spread.mov": {
+      "sha": "9841de653a64b1c73ceef57bc8175bea7a4a90be2cc7450378b4b985e9fcf929",
+      "size": 24381116,
+      "asset": "Senna-Graphics.zip"
+    },
+    "Senna_Film/Project/Graphics/Suspension.mov": {
+      "sha": "3e39c59dca5e5e845364d5c471ce859b25297ed095a44c6ea2bebc0212524ce3",
+      "size": 9881358,
+      "asset": "Senna-Graphics.zip"
+    },
+    "Senna_Film/Project/Graphics/TwinTurbo.mov": {
+      "sha": "8a5a26cb25c4ce5a36e6fcdecf40ea30eebff827d12b392ef30f3545365d4e46",
+      "size": 10336023,
+      "asset": "Senna-Graphics.zip"
+    },
+    "Senna_Film/Project/Graphics/ValveTrain.mov": {
+      "sha": "18bf4ea9c98c46f86ad0d59d7abdd8388db5a49054427c16b2d6f9f51f665fd5",
+      "size": 17442883,
+      "asset": "Senna-Graphics.zip"
+    },
+    "Senna_Film/Project/Graphics/Window.mov": {
+      "sha": "f7eb54da9fb3eb93a0ab2cb48d0975a4f7dcf235c45e80447561a030671e7cce",
+      "size": 307544802,
+      "asset": "Senna-Graphics.zip"
+    },
+    "Senna_Film/Project/Media/Approach.mp4": {
+      "sha": "0595ecff4559a28ab7ddaea71d0c336a6af4c59899f1b0fa871f5f62bf57e498",
+      "size": 59514805,
+      "asset": "Senna-Media-01.zip"
+    },
+    "Senna_Film/Project/Media/Foil.mp4": {
+      "sha": "bcdd36db3445b78b41f2dc462badc8a501239b8093c61d9fa8149af74465e52a",
+      "size": 65463760,
+      "asset": "Senna-Media-01.zip"
+    },
+    "Senna_Film/Project/Media/Link.mp4": {
+      "sha": "b9a45e75e47db6f8c779fb2910fa1a036bd56539ea5c24e8ae5a8a3acc9e0d61",
+      "size": 60209003,
+      "asset": "Senna-Media-01.zip"
+    },
+    "Senna_Film/Project/Media/Optic.mp4": {
+      "sha": "4a30cfb07a5b35bd8ed2bfffa601f5620c3d90380ed888aac32b1429b04af328",
+      "size": 59947445,
+      "asset": "Senna-Media-01.zip"
+    },
+    "Senna_Film/Project/Media/Orbit.mp4": {
+      "sha": "e3e4d53ec9a066e51f77f8841c6efd9a6b1583d824f70240e6cc2beda19c19a0",
+      "size": 193525476,
+      "asset": "Senna-Media-01.zip"
+    },
+    "Senna_Film/Project/Media/Profile.mp4": {
+      "sha": "7f0e9aa203aba5ddbaff356133592ac5b36b67291cc54438cfb0da1e6dda0ad5",
+      "size": 96639100,
+      "asset": "Senna-Media-01.zip"
+    },
+    "Senna_Film/Project/Media/Dihedral.mp4": {
+      "sha": "55046cfefaa03bd3017dcdfbf15dcf03d4fe9bead60bade57ad00c6c059aa0f6",
+      "size": 62510279,
+      "asset": "Senna-Media-02.zip"
+    },
+    "Senna_Film/Project/Media/Display.mp4": {
+      "sha": "243e558b6cfddac1703d02c431b5fdcdbd432adea63d2f18af026c54e4c09bbb",
+      "size": 40637973,
+      "asset": "Senna-Media-02.zip"
+    },
+    "Senna_Film/Project/Media/Pilot.mp4": {
+      "sha": "621a6c3b36b068a7c8fc119a99de3948aa8f1d62957b959c03c43a13caa6a69e",
+      "size": 54728945,
+      "asset": "Senna-Media-02.zip"
+    },
+    "Senna_Film/Project/Media/Rim.mp4": {
+      "sha": "77c313e30b85d2f543ea43f4688c3379401a43565dcdf75b06e84a8da3037523",
+      "size": 109298291,
+      "asset": "Senna-Media-02.zip"
+    },
+    "Senna_Film/Project/Media/Seal.mp4": {
+      "sha": "d691776a85eff58dfc6480d525eff61a233825e57726c03e4ad179c6cde517bc",
+      "size": 61752130,
+      "asset": "Senna-Media-02.zip"
+    },
+    "Senna_Film/Project/Media/Wheel.mp4": {
+      "sha": "750c0e624c609531de5182086ad4f5bb5f97a08c4f23c4010320da0d66fabc2f",
+      "size": 45553144,
+      "asset": "Senna-Media-02.zip"
+    },
+    "Senna_Film/Project/Media/Bores.mp4": {
+      "sha": "0d0d0406473a557677eccbbb8efd7403c6bed20046d33160d5836ce41cb2ee56",
+      "size": 45877233,
+      "asset": "Senna-Media-03.zip"
+    },
+    "Senna_Film/Project/Media/Disc.mp4": {
+      "sha": "7fdc171640b921e5f32a0b1a885c67b508487e8ed5539c66e07c1a47fb6a8359",
+      "size": 43877386,
+      "asset": "Senna-Media-03.zip"
+    },
+    "Senna_Film/Project/Media/Section.mp4": {
+      "sha": "7d894df7504bab27a78ddf9a810497a46c9d29c91adba263ba7e272b25cc9893",
+      "size": 87344973,
+      "asset": "Senna-Media-03.zip"
+    },
+    "Senna_Film/Project/Media/Suspension.mp4": {
+      "sha": "07b2663b5cf70f597cc1f77f8a2b75f7a1e1f139c50ecbc8bc0be8d241ed16bf",
+      "size": 36152421,
+      "asset": "Senna-Media-03.zip"
+    },
+    "Senna_Film/Project/Media/TwinTurbo.mp4": {
+      "sha": "10886bcd14413f0c52841fec70dd72a8795c670aceed7c6ca593bdf8b8f53ab5",
+      "size": 49876758,
+      "asset": "Senna-Media-03.zip"
+    },
+    "Senna_Film/Project/Media/ValveTrain.mp4": {
+      "sha": "c9eb1bf8413cd94a824a06c1ce2fa51c4143ce41fe544ee18c515687e86ea099",
+      "size": 73467394,
+      "asset": "Senna-Media-03.zip"
+    },
+    "Senna_Film/Project/Media/Assembly.mp4": {
+      "sha": "95163b9f2abbf5d4b898f2d43a9dfa2c3ae3904540483928246cec8cba9a36e7",
+      "size": 49661247,
+      "asset": "Senna-Media-04.zip"
+    },
+    "Senna_Film/Project/Media/CylinderHead.mp4": {
+      "sha": "9546769f05e80a6788477ff5dd06f4a19dc2af6aca968018571435ac883363df",
+      "size": 36488501,
+      "asset": "Senna-Media-04.zip"
+    },
+    "Senna_Film/Project/Media/Disassembly.mp4": {
+      "sha": "aefe2504ff2393c7852e312307dffe83e9a2e02785cc4deebaab219026ee74cd",
+      "size": 52731055,
+      "asset": "Senna-Media-04.zip"
+    },
+    "Senna_Film/Project/Media/Return.mp4": {
+      "sha": "66c2af1602387fc7a386c1478bd8b94feee4cee4e16589602ceef3e7dabf2694",
+      "size": 111740493,
+      "asset": "Senna-Media-04.zip"
+    },
+    "Senna_Film/Project/Media/Spread.mp4": {
+      "sha": "caec10c61913c5802bae5cb75c79c7ce60d73fca02368c811cd570c33759b00d",
+      "size": 99194826,
+      "asset": "Senna-Media-04.zip"
+    },
+    "Senna_Film/Project/Media/Window.mp4": {
+      "sha": "7632c1415db82d1b862a63533ff53626c0908f6f248c9328bec3011ffcfd3935",
+      "size": 70381707,
+      "asset": "Senna-Media-04.zip"
+    },
+    "Senna_Film/Project/Media/Airbrake.mp4": {
+      "sha": "c420f7a416db42b476c101ecf4aae33ec5e3381b3ce7237a148cbcf0f53a2396",
+      "size": 43953664,
+      "asset": "Senna-Media-05.zip"
+    },
+    "Senna_Film/Project/Media/Chase.mp4": {
+      "sha": "0f11de2e2a2e6313339a9a9985db927cf08b4f4e9688612d7d7c85d1ee123bc9",
+      "size": 94564511,
+      "asset": "Senna-Media-05.zip"
+    },
+    "Senna_Film/Project/Media/Grid.mp4": {
+      "sha": "aef5d46245a31862be8d444046cc7f9a236982453731e07929730f85bf418819",
+      "size": 76826979,
+      "asset": "Senna-Media-05.zip"
+    },
+    "Senna_Film/Project/Media/Hero.mp4": {
+      "sha": "96c37e37a77560ecad2bee42215c57f40be00c669bc929d1ebdb974f88905f45",
+      "size": 85820527,
+      "asset": "Senna-Media-05.zip"
+    },
+    "Senna_Film/Project/Media/Pass.mp4": {
+      "sha": "8417d478df6c4340153bcbce75b77516be8b7de922bb63cd92d7ab13206d62c3",
+      "size": 87071604,
+      "asset": "Senna-Media-05.zip"
+    },
+    "Senna_Film/Preview/Senna_Orbit_4K.mp4": {
+      "sha": "19be447ddab8967ec38222b0d26a45820b745fe9ca39053a4226a3fa287cabc1",
+      "size": 355404295,
+      "asset": "Senna-Previews.zip"
+    },
+    "Senna_Film/Preview/Senna_Prelude_4K.mp4": {
+      "sha": "68017b8cd7d4198cf60e9ce56f3df3b21cc6a9a076ce515fb7d3296c25758403",
+      "size": 274946142,
+      "asset": "Senna-Previews.zip"
+    },
+    "Senna_Film/Project/Models/McLaren_Senna.blend": {
+      "sha": "443ae5da10b2dc4c14371387c5e5dc1a8e8d79c7c4ce94ea50ff0a9eb4d6a793",
+      "size": 30689581,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Models/Senna_V8.blend": {
+      "sha": "dc1f8ba38c38916f9c31a5c05e7c5d240571a5903fbff2ca0ccd3ec00b2792fa",
+      "size": 6727119,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Approach.blend": {
+      "sha": "86bc22339924689ed9c5e2ebe7afb19622eb8a1886ca85b87f5deb1c7675cfa9",
+      "size": 30673192,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Approach.json": {
+      "sha": "58f90f0e0dbed637d814f005c442d99c3b6a7cb4a53aeafc2fab117aa741d4b6",
+      "size": 21446,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Dihedral.blend": {
+      "sha": "d5c7d7eab6eefb8d3c74e9c10e75d632986629d1c07a45aad13711b4c75d8d0e",
+      "size": 30646030,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Dihedral.json": {
+      "sha": "8557b11fe465705444b2bad1327d6f6b2b233939e8ec1c246ad493df9720f192",
+      "size": 28722,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Disc.blend": {
+      "sha": "7d65faac44cd4844afdcae3092c9c837813fb292fd4947a2f7c37006dd9d3608",
+      "size": 30669104,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Disc.json": {
+      "sha": "dacb1dd7c595a581915de68920f5ca05175f50d667532f2e4edfb5d930876407",
+      "size": 14038,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Display.blend": {
+      "sha": "95cbe025af0de18d6edbe13978fb60c739a06b5fdee9bdb64b4a0567356ca9b3",
+      "size": 30684178,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Display.json": {
+      "sha": "0d67e2e6ff794fd22d2aebc97a00bb3d09eb63fd74260ffbe49d7649313c324e",
+      "size": 14340,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Foil.blend": {
+      "sha": "3bf4a8bfeeb7021335520db5b93fcab21d104c24a9f6de8eaec810d36e107558",
+      "size": 30706663,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Foil.json": {
+      "sha": "743d3c4be9bfd5ff4ba5c694cf995f77b244eac7a3a06b0fa1f8fb6c5913773c",
+      "size": 22363,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Link.blend": {
+      "sha": "99fc71b1ec94b9e04480f1cb73828ff8afc67fc665de8ec64cae9f52ecfc4574",
+      "size": 30715990,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Link.json": {
+      "sha": "7ba7592f168e75045366937448c2269a03b12b8f3a5bad1b311f86f4586cc173",
+      "size": 26759,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Optic.blend": {
+      "sha": "4180cc78e9c2ccbcb4001390e0498b34ae7ec5bfae4ae74d98ed06cfed14e6da",
+      "size": 30696645,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Optic.json": {
+      "sha": "7bf36f7a94fd7cd021a7c73d1aa7fcf3a30c52e51e291ee07bfcb659a06bd36c",
+      "size": 25011,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Orbit.blend": {
+      "sha": "8eb528c9bf2689837817d0ba727ddbe5a9d0ae25b8d8673dfe0b661e02d7f3f2",
+      "size": 30702987,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Orbit.json": {
+      "sha": "d8249c8fd5b8243382b21178908ee9e5783ed7cfe6cd9b5f782ace923212c427",
+      "size": 111185,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Pilot.blend": {
+      "sha": "cf67c616666683175b7e9cf1476de4f26868804a0a7383bd27005e18f4ff593f",
+      "size": 30689471,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Pilot.json": {
+      "sha": "d274648125b7a33c3b9bcfee3816998770c8e0b79346f4e3a5ad272d5ad5ff13",
+      "size": 19070,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Profile.blend": {
+      "sha": "b8ea71521fb5377a358c680197fecec5a25d4c8d82cb5a0f766ad75b9fecb152",
+      "size": 30681784,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Profile.json": {
+      "sha": "a687d7d14af966c3512bcf66c01067890220062c3f447504453dc4248b999912",
+      "size": 31449,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Rim.blend": {
+      "sha": "86da70c46aa3b54a6276488d36f7ab7a3320056b231beba469ad783ecb9d8c6a",
+      "size": 30707144,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Rim.json": {
+      "sha": "4510bc4ec35431bf76a60451a154688bad152e9e8d0c5e1ffae310564cd7382d",
+      "size": 67727,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Seal.blend": {
+      "sha": "42a0fb960329de819147dc6769d8a633084751c77813148eaffe89de36f9841c",
+      "size": 30705667,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Seal.json": {
+      "sha": "fda436a414b392bf5116f431e5643307794162c096bf15cca995bddaa82da98f",
+      "size": 25102,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Suspension.blend": {
+      "sha": "7b84b92028d87baaa95712f91a89ffb7b09b3ee9339fb4d72d9fd4607c728e53",
+      "size": 30672205,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Suspension.json": {
+      "sha": "077702f4f202130ddbcfe094bcd681bc79440e50716f1bd5c72dc9be7a4eee59",
+      "size": 15708,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Wheel.blend": {
+      "sha": "b4d873e901a8c017f59db1d4997d6b4f4e723e0e55cd7380dd41b8f7389ea8fa",
+      "size": 30666734,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Wheel.json": {
+      "sha": "ccd6c4e024353717a79ea5d1c9e06215fa6da1f8555de5318c0603ac935e5428",
+      "size": 14267,
+      "asset": "Senna-Scenes-01.zip"
+    },
+    "Senna_Film/Project/Scenes/Airbrake.blend": {
+      "sha": "3cdb0103a53d88548f97c23ac6a388421da84c9ea8895bf71e2b54e6ea39a735",
+      "size": 30667605,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/Airbrake.json": {
+      "sha": "208f62afc077ae28aa41dadbcb6d7c12bc896f3b87c89026b84a093cb1a5b6e4",
+      "size": 17969,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/Assembly.blend": {
+      "sha": "ac2149c6af3e0ecc22bb968942b2d2581926621b05e3efad84fb871148f9424c",
+      "size": 30671981,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/Assembly.json": {
+      "sha": "b4dbe851bc255a35e7f547f4584c6a8bf02ceefb394964ddbca07bb3edae2ca7",
+      "size": 17152,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/Bores.blend": {
+      "sha": "4b1f42a68852b291140ee330739ebfa98da22a75b169fd537af8564e2c2c1608",
+      "size": 30682485,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/Bores.json": {
+      "sha": "425b6e11c4fbf2dfa0e14ae02ad953dda8d27be895cda6351a7439db5230b3aa",
+      "size": 18973,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/Chase.blend": {
+      "sha": "0966792938359a3b3ef5b0c128a180c14a2b9118c58d25fb5551aa4a2b61386f",
+      "size": 38318271,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/Chase.json": {
+      "sha": "56deb1c4e5a76f5aa8b543bb6d222c69fec8522c1d49633d5148c82ce6872194",
+      "size": 54958,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/CylinderHead.blend": {
+      "sha": "9352d50859b2c8843938d678a7910fb44391c193452b729df75fbe4fbfb17dc0",
+      "size": 30675555,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/CylinderHead.json": {
+      "sha": "5c35c11ffd9d6cd298b4d4956de0a6128d15e39beccf3dd2ca8a5c9513a7136e",
+      "size": 15675,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/Disassembly.blend": {
+      "sha": "9417183dd1d068631f0691cccec59d8eb6b3be567eba5294ea75006f497445f9",
+      "size": 30671706,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/Disassembly.json": {
+      "sha": "5fb5df8938465e222db24c4271601a9199a2071c22d4e450a872696a7cd57f88",
+      "size": 18654,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/Grid.blend": {
+      "sha": "1a8a3ed0dc79136f2d828e89feef2f67ead20bd88b557201c0ec6a00e9db93ed",
+      "size": 37209777,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/Grid.json": {
+      "sha": "5d334621eb809cabcff9a69d51aea980a09471d4d6d910a7fe45b0ae72c2802a",
+      "size": 41674,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/Hero.blend": {
+      "sha": "16f0e96d769e0fca75c7de94f3be23c608c0e6f96a62f4befd098eaf355abaef",
+      "size": 30801871,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/Hero.json": {
+      "sha": "8748bf3a91cea3f57573899fe73f368873be3f03aee42a03dc66c605899a0780",
+      "size": 46893,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/Pass.blend": {
+      "sha": "a00197b059abeffd0be848bb9f5d8d23c34b67b2e6492005a487d132165602cb",
+      "size": 38311367,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/Pass.json": {
+      "sha": "d33ad9f3b7ad11fd609b51c4fad3dc83ba0c97617a8d3951edf8ce1d14064e42",
+      "size": 42383,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/Return.blend": {
+      "sha": "7becd8358b741200425643c24b45316439dbd4ac5ea5703fd9cf9151239e78ce",
+      "size": 6776134,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/Return.json": {
+      "sha": "99dbb8df2ac68e3e89ef2f6330e7e5397e08f4779a2830dd314511077f21051b",
+      "size": 167416,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/Section.blend": {
+      "sha": "66f7f29e84e6e4b01d611ce31e630fc82cf4f555ca7c8e7ea9c7a89779232b77",
+      "size": 30720481,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/Section.json": {
+      "sha": "ca13374e60bf2547a8f163a04664ac4fa9b273993ef1e9806ee55808caf2a9d2",
+      "size": 56972,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/Spread.blend": {
+      "sha": "9034c960469d3cdac28d6f04602a2ed62d02c18e89cb17583114dde6dbc5dcfe",
+      "size": 6772086,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/Spread.json": {
+      "sha": "819f4134b42fa3157fac714da26b807215bdd142e33fc0c6d7367a51ec781ce4",
+      "size": 152833,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/TwinTurbo.blend": {
+      "sha": "327acfed7cee0f9d6b9620016a321fe0326771804c24a97ec84da65249fb18ee",
+      "size": 30680163,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/TwinTurbo.json": {
+      "sha": "86c75efd1e9734497a393437abbdc0d10c6bef301bf35c6d06b08cc66eded894",
+      "size": 18831,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/ValveTrain.blend": {
+      "sha": "f6b72e7f0fa12e84404d4706fe51f16caa9c1145a7b9621db8ab8cd33825448b",
+      "size": 30690522,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/ValveTrain.json": {
+      "sha": "8fd4f23a573851abc323c46c5ff58f1eb39586279ce882a143c785807a5fa321",
+      "size": 26953,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/Window.blend": {
+      "sha": "bee3941957dd93e9c8b426314711165c54df39e89c53030291c92108a2e25b8e",
+      "size": 30722389,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Project/Scenes/Window.json": {
+      "sha": "18d4dbfc8b067c3f8dcc9b0c1dbd823d36950a23dc7ace3af4b33eff6770a2b8",
+      "size": 47885,
+      "asset": "Senna-Scenes-02.zip"
+    },
+    "Senna_Film/Senna_Poster_4K.png": {
+      "sha": "a6eb40bfd636d08668b0d5a08e1a9855e7b0344f34679609ccef9b4f125a25cf",
+      "size": 10980725,
+      "asset": "Senna-Stills.zip"
+    },
+    "Senna_Film/Stills/Senna_Chain_4K.png": {
+      "sha": "61ea257483370e11b808527b85e98d3a9416d310e99a948972ea319f991484b5",
+      "size": 13869178,
+      "asset": "Senna-Stills.zip"
+    },
+    "Senna_Film/Stills/Senna_Cylinder_4K.png": {
+      "sha": "4db095e41b9f19ff155bbcde15611b24d350069cc0bfa5dc77674b7d71f576cb",
+      "size": 13596135,
+      "asset": "Senna-Stills.zip"
+    },
+    "Senna_Film/Stills/Senna_Lights_4K.png": {
+      "sha": "4106eef53f22ccdad9fe9b59bfcc18bcbbd503062028fb063d7e26574d3609a6",
+      "size": 13282778,
+      "asset": "Senna-Stills.zip"
+    },
+    "Senna_Film/Stills/Senna_Section_4K.png": {
+      "sha": "fbdc1a726d864257bce18c8c36749ac382d2218ef2c9fbd760a46c282e6cb498",
+      "size": 11162921,
+      "asset": "Senna-Stills.zip"
+    },
+    "Senna_Film/Stills/Senna_Track_4K.png": {
+      "sha": "9bcdb0bfe1e84c5b336d6c6767d37ae474a0dde170fc4f8b9a03c8d3b9cd40be",
+      "size": 10345025,
+      "asset": "Senna-Stills.zip"
+    },
+    "Senna_Film/Stills/Senna_V8_4K.png": {
+      "sha": "9d3d211ffc5e652c7d848a5685bd19144c244282ee7ba1ede293d3ab2474898c",
+      "size": 8117187,
+      "asset": "Senna-Stills.zip"
+    },
+    "Senna_Film/Stills/Senna_Wheel_4K.png": {
+      "sha": "42ecc55961c38822f3a0cb764c7cca433c749c3469431a6a99dceeff2a66b704",
+      "size": 9777757,
+      "asset": "Senna-Stills.zip"
+    },
+    "Senna_Film/Stills/Senna_Wing_4K.png": {
+      "sha": "345263c7960dbd1d340759403f9b8319a062e1e0dfd932403509db04206ae67e",
+      "size": 10906787,
+      "asset": "Senna-Stills.zip"
+    },
+    "Web/README.md": {
+      "sha": "577ae64f29f3e47d0a0183a88255b2f9c6c92111c40365fa4983d4f1b92a88b4",
+      "size": 865,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/serve.py": {
+      "sha": "eaabc1dcb287d8ff9a306ffba4334960eceb0e6823ccfff6a59a4b0a8a684dd1",
+      "size": 3360,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/catalogue.ca55214891ae79b3.js": {
+      "sha": "ca55214891ae79b30c51301f1a089093fbfd2f42a136b6a05354c8065d8ea086",
+      "size": 31429,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/chap00-w960.c04d3e9156b09d2b.webp": {
+      "sha": "c04d3e9156b09d2b1b7b7cb21df100527f1f35d71f669425849fa5d985a66b68",
+      "size": 51140,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/chap01-w960.5b55375881f7caea.webp": {
+      "sha": "5b55375881f7caeafbfa037430e89fed365927816e6a5421346cc1dd6c4cf0ed",
+      "size": 49316,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/chap02-w960.6ea2ef83c32d4d15.webp": {
+      "sha": "6ea2ef83c32d4d1519aaf3cb4bf169f497034515fa2d632d43f9f8d57dc62ce8",
+      "size": 53780,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/chap03-w960.3b9a2aaa7c86d763.webp": {
+      "sha": "3b9a2aaa7c86d7635f46c508456a6cf7a05db51b6330b01180dbaa64e1d6a3ac",
+      "size": 24980,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/chap04-w960.bd8f408975f80881.webp": {
+      "sha": "bd8f408975f8088141b8215581bb25b42f27193329348a5ae0f398b176d0ce1f",
+      "size": 79938,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/chap05-w960.756c03ec798e2828.webp": {
+      "sha": "756c03ec798e28286476ef007c8aab2e0745f99983abcafdc9c9c4f885accb4a",
+      "size": 97112,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/chap06-w960.c67d50a80b34a533.webp": {
+      "sha": "c67d50a80b34a53345530444d88dc860e84b85c8f23136b2069822153a255142",
+      "size": 36012,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/chap07-w960.a47453b5d878470d.webp": {
+      "sha": "a47453b5d878470d85fe685b3eb4f5e6d8b6c605b79e97b0acc7a3aa02ef98e0",
+      "size": 42186,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/chap08-w960.9668600d0d1c1d7b.webp": {
+      "sha": "9668600d0d1c1d7b7a46db6ab701b763110b9e11c249adf46540d5e570874b57",
+      "size": 46248,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/chap09-w960.175e4b5c833714b2.webp": {
+      "sha": "175e4b5c833714b29058a9663959ffcc14bd113e1ea0c8323cdf25b33e6f21de",
+      "size": 48820,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/exhibition.8e4b711f49959087.css": {
+      "sha": "8e4b711f499590872337edf9894261e9d4466387dff7f37c7a2dacdf1957c454",
+      "size": 28825,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/hero-w1440.b7b97046a57f03a2.webp": {
+      "sha": "b7b97046a57f03a20830dd6564728b1b10b181869195e7ac2d85987f093ef766",
+      "size": 94890,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/hero-w1920.1227fdfb7b7c2706.webp": {
+      "sha": "1227fdfb7b7c27064fa75149bd856fad6df990bd1cf6266b5059b0472565485c",
+      "size": 174962,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/hero-w2560.fce887ae47465f82.webp": {
+      "sha": "fce887ae47465f822a153044d3c4afb9a809dfcb35d3ad9608871b247f8ebaa3",
+      "size": 267706,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/hero-w3840.fab22938f5f660b5.webp": {
+      "sha": "fab22938f5f660b592428089cf58af20360f67bfc9f5f3ce8816030852c5de7a",
+      "size": 480408,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/hero-w960.6e07b6ade2301c54.webp": {
+      "sha": "6e07b6ade2301c5423ae62531bbbe7759e0518dfcd521d2de4c98ca78aa4d669",
+      "size": 51428,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/motion-assembly.0d4ff6aaf4351663.mp4": {
+      "sha": "0d4ff6aaf43516636ffe954b89da7e7747126e5cac45a57d3a03b5c227d067df",
+      "size": 6039974,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/motion-cylinder.7295ef06e922701a.mp4": {
+      "sha": "7295ef06e922701a2fe408d48eaecb300c969b80c38eaedc7b5103bdbb47071f",
+      "size": 11709331,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/motion-door.a281d332235fd33d.mp4": {
+      "sha": "a281d332235fd33d79f7ebbb9ddb9b64dd00d3e43fd4610b22a7f68fc810f583",
+      "size": 7027126,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/motion-engine.711a3759fa35f6c5.mp4": {
+      "sha": "711a3759fa35f6c57bc4a05742b9c4a5447fc72cd6801ab98a17e5f5abcc0597",
+      "size": 12584021,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/motion-orbit.2f8f0af632af8613.mp4": {
+      "sha": "2f8f0af632af8613bb0cbf54f131ed310bfee1f23243b3194c03b8469f7106d2",
+      "size": 37199776,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/motion-section.f76e44b85b8e6f18.mp4": {
+      "sha": "f76e44b85b8e6f181e057f185a6d255419d43fbabf23985323fcce6a028627bc",
+      "size": 13521331,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/motion-wheel.cd5f332da1246398.mp4": {
+      "sha": "cd5f332da12463980e6d5694062c2e13b67dc7d8b734f2e278729df49508735a",
+      "size": 6227577,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/screen.df633b1a82047904.js": {
+      "sha": "df633b1a82047904d6a3726515931de64c811173ba2e99cf7096efd0df31d819",
+      "size": 39815,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/scrub.a8753c0a9341d05e.webp": {
+      "sha": "a8753c0a9341d05efc8b8ba58abfa877420a8c05f083e32df255450dc2de0faf",
+      "size": 330280,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/senna-1080p.e2b133b80b89ee6f.mp4": {
+      "sha": "e2b133b80b89ee6fa370f8fe3904a43d01121c3fb2af749d8aac09e8f5ee193f",
+      "size": 104541062,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/senna-2160p.b5d11236f8e71afe.mp4": {
+      "sha": "b5d11236f8e71afe4c36c86e79b552bf9a914e9686a39c3e55e9885c0f7a093e",
+      "size": 404589896,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/senna-540p.3437c24e06aa5d1f.mp4": {
+      "sha": "3437c24e06aa5d1f8268d60ccc0cc7318f70a3e259da71fa6de892a07a080c51",
+      "size": 29068438,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/senna-720p.a548c39b2e109715.mp4": {
+      "sha": "a548c39b2e1097150b5d2dbf639862d38730cc37e1e916f7fddd2b38500384f4",
+      "size": 48306640,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/senna-cover.c8bbbe78cc6125ab.jpg": {
+      "sha": "c8bbbe78cc6125ab9cc7e80598abd8de27ef6d866df4afdf453324dedcadada1",
+      "size": 173662,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/senna-mesh.92d936ea7c5bd028.bin": {
+      "sha": "92d936ea7c5bd0284d9dcb6a1118b2f1e2a2cfc828647aa3a23d3f4ef1b20c8e",
+      "size": 47911458,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/senna.7aece319339c0be8.svg": {
+      "sha": "7aece319339c0be862d166d5097844f5e4cd17a23a39ad7ebbe860534f6c224d",
+      "size": 359,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/stream-assembly.0e84e9525366e05c.mp4": {
+      "sha": "0e84e9525366e05ca0afb8343317602d1a994d9aa6c25028cf78d315b1f51b2a",
+      "size": 1743630,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/stream-cylinder.020cecf266080e35.mp4": {
+      "sha": "020cecf266080e358699168009057d7b89fbe1ec836e751d4c6aaaf9769c5d86",
+      "size": 2460777,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/stream-door.1d55ec91231d1486.mp4": {
+      "sha": "1d55ec91231d14864dc39b51c6ac6af4fbcec249bb5fda97bc37a3343f284b65",
+      "size": 1979116,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/stream-engine.10fdcfb45796729d.mp4": {
+      "sha": "10fdcfb45796729d410dc0b8e62fa8b4fb11d5acea7b5a0e2dc0579f5676f6a5",
+      "size": 3403796,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/stream-feature-540.459b394806e67b49.mp4": {
+      "sha": "459b394806e67b495df0a454dda7edbe21c9c9fe86d4a345713f8798ff5e7899",
+      "size": 19424294,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/stream-feature-720.7d6e997340544d52.mp4": {
+      "sha": "7d6e997340544d52be0ecb28f399aa5ea16b52be6052711ae2e846908044384d",
+      "size": 33040055,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/stream-feature.5de4483ed8480a7f.mp4": {
+      "sha": "5de4483ed8480a7f25060571cfef3421161603fa2ab488841406be6221795c8e",
+      "size": 60807562,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/stream-orbit.34f35a72eb148f4b.mp4": {
+      "sha": "34f35a72eb148f4b5d75729bf7f542f09de0fd48c367b2eb0ca17f9ab181c04a",
+      "size": 10556379,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/stream-section.1f3650dfa66600c0.mp4": {
+      "sha": "1f3650dfa66600c0bd129b3cb900712da5e70bb4c11841a31f7c51c363bd5e4b",
+      "size": 2982362,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/stream-wheel.da4a22393325e309.mp4": {
+      "sha": "da4a22393325e309a9ff55249c890c73b487613a5bafe625bc4cc1300e19aecb",
+      "size": 2286942,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/studio-w1600.85a97e8f68fc16a9.webp": {
+      "sha": "85a97e8f68fc16a9a7bc4c0433a4944f0366050684f944490b20bf9e7a1c3819",
+      "size": 136222,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/studio-w2560.891345142fbb921b.webp": {
+      "sha": "891345142fbb921b4d510c795f64d6b9b80675e1d11ceeaa1fe3bbe780d9eeb5",
+      "size": 367026,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/studio-w960.6236ed3dcf6631aa.webp": {
+      "sha": "6236ed3dcf6631aaaa9459069a7738c6c1d1d26d583e3cbbc159199a8569abe9",
+      "size": 66024,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/studio.0325bc623587470d.js": {
+      "sha": "0325bc623587470d96cc0cdc26632a2b3d83833d54ebf025785c0de6ee38bdaa",
+      "size": 753869,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/studio.30a7d191a6ed067a.css": {
+      "sha": "30a7d191a6ed067ac1bfb5e280a53525832b6f9fe60e5552a36506b140f24e53",
+      "size": 19684,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/study-assembly-w1440.6dcadcaed20afda7.webp": {
+      "sha": "6dcadcaed20afda734fc287e48fa32447a6ed0ced2a80aa8d2d5051e40e17382",
+      "size": 99120,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/study-cylinder-w1440.58347d7a92bb027b.webp": {
+      "sha": "58347d7a92bb027b7d974a9e5d5cfe6264c70ee546bc4682b3c355473a0a2bbe",
+      "size": 83660,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/study-door-w1440.a953ea2187ea9a1b.webp": {
+      "sha": "a953ea2187ea9a1b14cd93c360c41c44706562bc49a5c706541107d7bb365b22",
+      "size": 73670,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/study-engine-w1440.352a3faf0490023c.webp": {
+      "sha": "352a3faf0490023cab8be79f0fe52c61952f23c7dbbb638aec8b5ad9a5c5fa88",
+      "size": 85022,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/study-orbit-w1440.aba8f144cbc01c1f.webp": {
+      "sha": "aba8f144cbc01c1f6424a1de6df1a9968ed64cbf411eb1d9bd973b22124c711a",
+      "size": 100502,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/study-section-w1440.99a32fb285fb031b.webp": {
+      "sha": "99a32fb285fb031b1926a291987e443181c1a8ecebfb9a8067dc2cc90917f374",
+      "size": 73148,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/study-wheel-w1440.d846692bd80af883.webp": {
+      "sha": "d846692bd80af88399aba6d5d2ec7026ad80ef5d5b8425f76f6c5c17b92ae747",
+      "size": 76356,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/files/zh-hans.8924ad87625df0e3.vtt": {
+      "sha": "8924ad87625df0e3218047dbc6715cabda44f090208749e13128fcb08d46eb22",
+      "size": 2646,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/index.html": {
+      "sha": "99f6de01afdb87e67e7c7da7b95ac78f5e8485725715f3eec8c18f7c00ed81c8",
+      "size": 18202,
+      "asset": "Senna-Web.zip"
+    },
+    "Web/site/studio/index.html": {
+      "sha": "e7cefb354e8822e155358eb5a68c098136883290716d51af5f91b763a8148a1c",
+      "size": 10658,
+      "asset": "Senna-Web.zip"
+    },
+    "Screening/Senna_Showcase_4K.mp4": {
+      "sha": "00b20ceec7fb457aff06955810babda2764a2d391588a412751ac909297f839a",
+      "size": 404592973,
+      "asset": "Senna_Showcase_4K.mp4"
+    },
+    "Exchange/Senna_Web_HD.glb": {
+      "sha": "38520d5ab37586c33ea4b2669b5a6bdac3c3a7ecd8b5b245f94d7ce56565234f",
+      "size": 192949232,
+      "asset": "Senna_Web_HD.glb"
+    },
+    "Exchange/Senna_Web_Portable.glb": {
+      "sha": "8a50ec5145eb2b3208bb5fb115a4a93aec640edbea35f6d5d22b6c62b64940b7",
+      "size": 95857412,
+      "asset": "Senna_Web_Portable.glb"
+    },
+    "Senna_Film/Senna_4K.mp4": {
+      "sha": "d6aa8590639159acd155c1f6ec4ff526ec69f5f83e2c2dc41cdf79804b0ef45d",
+      "size": 2323659915,
+      "asset": "Senna_4K.mp4.001+Senna_4K.mp4.002+Senna_4K.mp4.003+Senna_4K.mp4.004+Senna_4K.mp4.005+Senna_4K.mp4.006"
+    }
+  },
+  "total": 9796135722
+}

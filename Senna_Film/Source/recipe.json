@@ -1,0 +1,147 @@
+{
+ "Link": {
+  "spp": 40,
+  "threshold": 0.024,
+  "model": "McLaren_Senna"
+ },
+ "Foil": {
+  "spp": 36,
+  "threshold": 0.026,
+  "model": "McLaren_Senna"
+ },
+ "Optic": {
+  "spp": 40,
+  "threshold": 0.022,
+  "model": "McLaren_Senna"
+ },
+ "Approach": {
+  "spp": 48,
+  "threshold": 0.026,
+  "model": "McLaren_Senna"
+ },
+ "Orbit": {
+  "spp": 48,
+  "threshold": 0.026,
+  "model": "McLaren_Senna"
+ },
+ "Profile": {
+  "spp": 48,
+  "threshold": 0.026,
+  "model": "McLaren_Senna"
+ },
+ "Dihedral": {
+  "spp": 48,
+  "threshold": 0.026,
+  "model": "McLaren_Senna"
+ },
+ "Pilot": {
+  "spp": 48,
+  "threshold": 0.026,
+  "model": "McLaren_Senna"
+ },
+ "Display": {
+  "spp": 48,
+  "threshold": 0.026,
+  "model": "McLaren_Senna"
+ },
+ "Seal": {
+  "spp": 40,
+  "threshold": 0.022,
+  "model": "McLaren_Senna"
+ },
+ "Wheel": {
+  "spp": 48,
+  "threshold": 0.026,
+  "model": "McLaren_Senna"
+ },
+ "Rim": {
+  "spp": 42,
+  "threshold": 0.023,
+  "model": "McLaren_Senna"
+ },
+ "Disc": {
+  "spp": 48,
+  "threshold": 0.026,
+  "model": "McLaren_Senna"
+ },
+ "Suspension": {
+  "spp": 48,
+  "threshold": 0.026,
+  "model": "McLaren_Senna"
+ },
+ "Section": {
+  "spp": 40,
+  "threshold": 0.021,
+  "model": "McLaren_Senna"
+ },
+ "TwinTurbo": {
+  "spp": 48,
+  "threshold": 0.026,
+  "model": "McLaren_Senna"
+ },
+ "ValveTrain": {
+  "spp": 48,
+  "threshold": 0.026,
+  "model": "McLaren_Senna"
+ },
+ "Bores": {
+  "spp": 48,
+  "threshold": 0.026,
+  "model": "McLaren_Senna"
+ },
+ "CylinderHead": {
+  "spp": 48,
+  "threshold": 0.026,
+  "model": "McLaren_Senna"
+ },
+ "Window": {
+  "spp": 44,
+  "threshold": 0.019,
+  "model": "McLaren_Senna"
+ },
+ "Spread": {
+  "spp": 52,
+  "threshold": 0.019,
+  "model": "Senna_V8"
+ },
+ "Return": {
+  "spp": 52,
+  "threshold": 0.019,
+  "model": "Senna_V8"
+ },
+ "Disassembly": {
+  "spp": 48,
+  "threshold": 0.026,
+  "model": "McLaren_Senna"
+ },
+ "Assembly": {
+  "spp": 48,
+  "threshold": 0.026,
+  "model": "McLaren_Senna"
+ },
+ "Airbrake": {
+  "spp": 48,
+  "threshold": 0.026,
+  "model": "McLaren_Senna"
+ },
+ "Grid": {
+  "spp": 96,
+  "threshold": 0.011,
+  "model": "McLaren_Senna"
+ },
+ "Chase": {
+  "spp": 96,
+  "threshold": 0.011,
+  "model": "McLaren_Senna"
+ },
+ "Pass": {
+  "spp": 96,
+  "threshold": 0.011,
+  "model": "McLaren_Senna"
+ },
+ "Hero": {
+  "spp": 128,
+  "threshold": 0.0095,
+  "model": "McLaren_Senna"
+ }
+}

@@ -1,5 +1,9 @@
 # McLaren Senna · P15
 
+> [在线展厅](https://helloz10001.github.io/McLaren-Senna/) · [分组下载与校验](../Download/README.md) · [全部发行附件](https://github.com/helloZ10001/McLaren-Senna/releases/tag/v1.0.0)
+>
+> 网页版的图片链接使用预览图。原图、视频与配套媒体按目录保存在发行附件中。以下本地路径适用于恢复后的工程。
+
 2018 年公路版，左舵。默认搭配为炽橙色珠光漆、外露斜纹碳纤维、深色锻造轮圈和蓝色制动卡钳。
 
 全尺寸工程包含 **7,957 个命名几何对象**、10 个共享场景和 967 个控制驱动。完整 GLB 有 **6,743,679 个三角面**、66 组车用材质与 8 段动画。尺寸按米制 1∶1 构建。整车长 4,743 mm，轴距 2,670 mm，含镜宽度 2,153 mm，车高 1,228 mm。双门打开后最宽 2,893 mm，最高 1,817 mm。
@@ -8,12 +12,12 @@
 
 | 你想做什么 | 文件 |
 | --- | --- |
-| 转动整车、开门、看剖面或找零件 | [McLaren_Senna.html](McLaren_Senna.html) · 完整几何版，直接在浏览器里打开 |
-| 在配置较低的电脑上浏览 | [Portable/McLaren_Senna.html](Portable/McLaren_Senna.html) · 较少的细分和小零件 |
+| 转动整车、开门、看剖面或找零件 | [McLaren_Senna.html](https://github.com/helloZ10001/McLaren-Senna/releases/download/v1.0.0/McLaren_Senna.html) · 完整几何版，直接在浏览器里打开 |
+| 在配置较低的电脑上浏览 | [Portable/McLaren_Senna.html](https://github.com/helloZ10001/McLaren-Senna/releases/download/v1.0.0/Senna_Portable.html) · 较少的细分和小零件 |
 | 拆改零件、自己做动画或渲染 | [McLaren_Senna.blend](McLaren_Senna.blend) · Blender 5.2.1 LTS 工程 |
-| 导入其他三维软件 | [McLaren_Senna.glb](McLaren_Senna.glb) · 二进制 glTF 2.0 |
-| 观察 V8 的分解与联动 | [独立 Blender 工程](Powertrain/Senna_V8.blend) · [24 秒动画 GLB](Powertrain/Senna_V8.glb) · [五张 A1 分组图纸](Powertrain/Senna_V8.pdf) |
-| 查看动态演示 | [McLaren_Senna.mp4](McLaren_Senna.mp4) · 3840 × 2160，24 帧/秒，48.5 秒，无声 |
+| 导入其他三维软件 | [McLaren_Senna.glb](https://github.com/helloZ10001/McLaren-Senna/releases/download/v1.0.0/McLaren_Senna.glb) · 二进制 glTF 2.0 |
+| 观察 V8 的分解与联动 | [独立 Blender 工程](Powertrain/Senna_V8.blend) · [24 秒动画 GLB](https://github.com/helloZ10001/McLaren-Senna/releases/download/v1.0.0/McLaren_Senna.zip) · [五张 A1 分组图纸](Powertrain/Senna_V8.pdf) |
+| 查看动态演示 | [McLaren_Senna.mp4](https://github.com/helloZ10001/McLaren-Senna/releases/download/v1.0.0/McLaren_Senna.mp4) · 3840 × 2160，24 帧/秒，48.5 秒，无声 |
 | 翻阅精选图片与尺寸说明 | [McLaren_Senna.pdf](McLaren_Senna.pdf) |
 | 放大正投影、纵剖或轮组线稿 | [六张 A1 矢量图纸](Drawings/Senna_P15.pdf) 或 [21 份独立 SVG](Drawings/) |
 | 按名称查找某个分件 | [Parts.csv](Parts.csv) · UTF-8 清单 |
@@ -93,7 +97,7 @@
 - 打开 **V8 分组查看**，直接选 **13 曲轴连杆与活塞** 或 **22 左正时链条与链轮**。下方箭头可逐组浏览。点“总图”回到分解视图。单组状态下，控制面板底部的导出按钮只保存当前一组。
 - [五张 V8 矢量图纸](Powertrain/Senna_V8.pdf)与展厅、Blender 集合共用 01 至 53 的编号。第 1 页与第 5 页是分解图。点圆圈或右侧索引跳到对应组，点详图左上角的编号返回。第 2 页为中部总成与附件，第 3、4 页分别为左、右列。
 - [Senna_V8.blend](Powertrain/Senna_V8.blend) 是整车的独立副本，只保留动力总成。默认停在第 217 帧，已完全展开。可直接按空格播放，或回到第 1 帧观看完整的 24 秒循环。切换顶部的 00 和 01 场景可在全部总成和核心机构之间切换。选中 **V8**，在物体属性中关闭 `Demo`，再调节 `Spread` 和 `Crank`。每个编号集合都有自己的控制轴心。
-- [Senna_V8.glb](Powertrain/Senna_V8.glb) 含 2,186,797 个三角面、31 种材质和一段 24 秒动画。采用和独立工程相同的曲轴中心原点。传回主车的原始静止位置时，Blender 中的偏移为 X +869.5 mm、Y 0、Z +349 mm。
+- [Senna_V8.glb](https://github.com/helloZ10001/McLaren-Senna/releases/download/v1.0.0/McLaren_Senna.zip) 含 2,186,797 个三角面、31 种材质和一段 24 秒动画。采用和独立工程相同的曲轴中心原点。传回主车的原始静止位置时，Blender 中的偏移为 X +869.5 mm、Y 0、Z +349 mm。
 - 在展厅导出 V8 后，可用 `Source/apply_pose.py` 把展开量和曲轴角写入独立 V8 工程的副本。传入整车工程时，只恢复整车能控制的属性。独立 V8 工程的更改不会自动传回整车。
 
 ## GLB、清单和图片
@@ -104,10 +108,10 @@ GLB 使用米制，Y 向上。模型带分件层级、PBR 材质、碳纤维纹�
 
 `Parts.csv` 以主工程静止姿态为准。坐标从车鼻开始向后为 X，右侧为 Y 正向，Z 从地面算起。包围盒中心和三向尺寸的单位为毫米。三角面数取自通用 GLB。一个对象可能包含一组紧固件、刻字或多块共同运动的网格，计数表示数字模型中的分件。
 
-- [Views](Views/) 收录整车主视角、双门开启、低车身姿态和总成分解。
-- [Orthographic](Orthographic/) 收录六向正投影以及降低车高后的侧视图。
-- [Detail](Detail/) 收录车身、检修口、座舱、底盘和发动机近景。
-- [Colours](Colours/) 收录五种备选配色，主色见 Views。
+- [Views](../Gallery/README.md) 收录整车主视角、双门开启、低车身姿态和总成分解。
+- [Orthographic](../Download/README.md) 收录六向正投影以及降低车高后的侧视图。
+- [Detail](../Download/README.md) 收录车身、检修口、座舱、底盘和发动机近景。
+- [Colours](../Download/README.md) 收录五种备选配色，主色见 Views。
 
 ## 图纸与线稿
 

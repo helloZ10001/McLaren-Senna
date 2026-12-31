@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Chase",
+    "frame": 93,
+    "dest": "Senna_Track_4K",
+    "alpha": false
+  },
+  {
+    "name": "Link",
+    "frame": 55,
+    "dest": "Senna_Chain_4K",
+    "alpha": false
+  },
+  {
+    "name": "Foil",
+    "frame": 67,
+    "dest": "Senna_Wing_4K",
+    "alpha": false
+  },
+  {
+    "name": "Optic",
+    "frame": 55,
+    "dest": "Senna_Lights_4K",
+    "alpha": false
+  },
+  {
+    "name": "Rim",
+    "frame": 103,
+    "dest": "Senna_Wheel_4K",
+    "alpha": true
+  },
+  {
+    "name": "Section",
+    "frame": 106,
+    "dest": "Senna_Section_4K",
+    "alpha": true
+  },
+  {
+    "name": "Window",
+    "frame": 60,
+    "dest": "Senna_Cylinder_4K",
+    "alpha": true
+  },
+  {
+    "name": "Spread",
+    "frame": 145,
+    "dest": "Senna_V8_4K",
+    "alpha": true
+  }
+]

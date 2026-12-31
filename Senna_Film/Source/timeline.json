@@ -1,0 +1,191 @@
+[
+  {
+    "id": "Link",
+    "n": 102,
+    "title": "正时链的节距",
+    "start": 0
+  },
+  {
+    "id": "Foil",
+    "n": 90,
+    "title": "尾翼端板",
+    "start": 102
+  },
+  {
+    "id": "Optic",
+    "n": 96,
+    "title": "日间行车灯",
+    "start": 192
+  },
+  {
+    "id": "Approach",
+    "n": 96,
+    "title": "迈凯伦塞纳",
+    "from": 0,
+    "start": 288
+  },
+  {
+    "id": "Orbit",
+    "n": 294,
+    "title": "完整环视",
+    "start": 384
+  },
+  {
+    "id": "Profile",
+    "n": 150,
+    "title": "左侧轮廓",
+    "from": 1014,
+    "start": 678
+  },
+  {
+    "id": "Dihedral",
+    "n": 96,
+    "title": "双面角车门",
+    "from": 96,
+    "start": 828
+  },
+  {
+    "id": "Pilot",
+    "n": 72,
+    "title": "驾驶舱",
+    "from": 192,
+    "start": 924
+  },
+  {
+    "id": "Display",
+    "n": 54,
+    "title": "翻转仪表",
+    "from": 264,
+    "start": 996
+  },
+  {
+    "id": "Seal",
+    "n": 96,
+    "title": "中央锁止",
+    "start": 1050
+  },
+  {
+    "id": "Wheel",
+    "n": 54,
+    "title": "前轮转向",
+    "from": 318,
+    "start": 1146
+  },
+  {
+    "id": "Rim",
+    "n": 180,
+    "title": "轮组分层",
+    "start": 1200
+  },
+  {
+    "id": "Disc",
+    "n": 48,
+    "title": "碳陶制动盘",
+    "from": 372,
+    "start": 1380
+  },
+  {
+    "id": "Suspension",
+    "n": 60,
+    "title": "双叉臂悬架",
+    "from": 420,
+    "start": 1428
+  },
+  {
+    "id": "Section",
+    "n": 150,
+    "title": "纵剖车体",
+    "start": 1488
+  },
+  {
+    "id": "TwinTurbo",
+    "n": 72,
+    "title": "双涡轮动力总成",
+    "from": 480,
+    "start": 1638
+  },
+  {
+    "id": "ValveTrain",
+    "n": 108,
+    "title": "曲柄连杆与配气",
+    "from": 552,
+    "start": 1710
+  },
+  {
+    "id": "Bores",
+    "n": 72,
+    "title": "缸体与活塞",
+    "from": 660,
+    "start": 1818
+  },
+  {
+    "id": "CylinderHead",
+    "n": 60,
+    "title": "左列缸盖",
+    "from": 732,
+    "start": 1890
+  },
+  {
+    "id": "Window",
+    "n": 120,
+    "title": "气缸剖面",
+    "start": 1950
+  },
+  {
+    "id": "Spread",
+    "n": 172,
+    "title": "动力总成分解",
+    "start": 2070
+  },
+  {
+    "id": "Return",
+    "n": 188,
+    "title": "动力总成装配",
+    "start": 2242
+  },
+  {
+    "id": "Disassembly",
+    "n": 84,
+    "title": "整车分解",
+    "from": 792,
+    "start": 2430
+  },
+  {
+    "id": "Assembly",
+    "n": 78,
+    "title": "总成合拢",
+    "from": 876,
+    "start": 2514
+  },
+  {
+    "id": "Airbrake",
+    "n": 60,
+    "title": "空气制动",
+    "from": 954,
+    "start": 2592
+  },
+  {
+    "id": "Grid",
+    "n": 122,
+    "title": "驶出维修区",
+    "start": 2652
+  },
+  {
+    "id": "Chase",
+    "n": 162,
+    "title": "赛道追拍",
+    "start": 2774
+  },
+  {
+    "id": "Pass",
+    "n": 124,
+    "title": "直道掠影",
+    "start": 2936
+  },
+  {
+    "id": "Hero",
+    "n": 180,
+    "title": "尾声",
+    "start": 3060
+  }
+]

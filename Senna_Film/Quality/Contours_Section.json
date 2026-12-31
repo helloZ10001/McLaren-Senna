@@ -1,0 +1,25 @@
+{
+  "width": 3840,
+  "height": 2160,
+  "shot": "Section",
+  "frames": 150,
+  "alpha_threshold": 64,
+  "minimum_length_px": 1,
+  "segments": 2212563,
+  "checked_midpoints": 1174337,
+  "covered_midpoints": 1174337,
+  "empty_intersections": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "min_fraction": 1.0,
+  "overlay_sha256": "0c338e870047d081452fdd09b2e2094075735a8836b21463197cde0eb9bedc62",
+  "segment_hashes_sha256": "657ed110fd79662f5ca6e16b0c223a5b92cae3b400febf142fa5391e6c529591",
+  "frames_with_samples": 142
+}

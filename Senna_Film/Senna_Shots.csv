@@ -1,0 +1,30 @@
+﻿序号,镜头代号,章节,镜头,入点 30fps,出点 不含,时长 帧,剪辑起始帧,剪辑结束帧 含,选图帧,工程,画面,图层,图像来源,说明
+01,Link,从链轮到灯光,正时链的节距,00:00:00:00,00:00:03:12,102,1,102,56,Project/Scenes/Link.blend,Project/Media/Link.mp4,,新渲染,从正时链的链板和销轴切入。暖色侧光掠过链轮。
+02,Foil,从链轮到灯光,尾翼端板,00:00:03:12,00:00:06:12,90,103,192,162,Project/Scenes/Foil.blend,Project/Media/Foil.mp4,,新渲染,从侧面靠近尾翼端板，沿漆面追踪高光和标记。
+03,Optic,从链轮到灯光,日间行车灯,00:00:06:12,00:00:09:18,96,193,288,268,Project/Scenes/Optic.blend,Project/Media/Optic.mp4,,新渲染,点亮日间行车灯，拉开视角看前翼片动作。
+04,Approach,环绕整车,迈凯伦塞纳,00:00:09:18,00:00:12:24,96,289,384,357,Project/Scenes/Approach.blend,Project/Media/Approach.mp4,Project/Graphics/Approach.mov,原工程 4K 序列,相机离开灯组，第一次看清车身与前分流器。
+05,Orbit,环绕整车,完整环视,00:00:12:24,00:00:22:18,294,385,678,528,Project/Scenes/Orbit.blend,Project/Media/Orbit.mp4,Project/Graphics/Orbit.mov,新渲染,延续前一个镜头，绕过车头和尾翼。环视首尾各接一个同轨迹镜头。
+06,Profile,环绕整车,左侧轮廓,00:00:22:18,00:00:27:18,150,679,828,776,Project/Scenes/Profile.blend,Project/Media/Profile.mp4,Project/Graphics/Profile.mov,原工程 4K 序列,收住整圈运镜，沿左侧轮廓观察车门下窗和进气通道。
+07,Dihedral,进入座舱,双面角车门,00:00:27:18,00:00:30:24,96,829,924,909,Project/Scenes/Dihedral.blend,Project/Media/Dihedral.mp4,Project/Graphics/Dihedral.mov,原工程 4K 序列,前铰点引导车门升起，两侧开启错开节拍。
+08,Pilot,进入座舱,驾驶舱,00:00:30:24,00:00:33:06,72,925,996,961,Project/Scenes/Pilot.blend,Project/Media/Pilot.mp4,,原工程 4K 序列,从门口移入左舵座舱，观察方向盘和座椅之间的位置关系。
+09,Display,进入座舱,翻转仪表,00:00:33:06,00:00:35:00,54,997,1050,1037,Project/Scenes/Display.blend,Project/Media/Display.mp4,Project/Graphics/Display.mov,原工程 4K 序列,仪表绕自身转轴翻转，窄屏进入视野。
+10,Seal,轮组与悬架,中央锁止,00:00:35:00,00:00:38:06,96,1051,1146,1115,Project/Scenes/Seal.blend,Project/Media/Seal.mp4,Project/Graphics/Seal.mov,新渲染,高光扫过中央锁止结构的棱边和轮辐根部。
+11,Wheel,轮组与悬架,前轮转向,00:00:38:06,00:00:40:00,54,1147,1200,1185,Project/Scenes/Wheel.blend,Project/Media/Wheel.mp4,,原工程 4K 序列,跟随前轮转向，观察轮胎与翼子板之间的空隙。
+12,Rim,轮组与悬架,轮组分层,00:00:40:00,00:00:46:00,180,1201,1380,1302,Project/Scenes/Rim.blend,Project/Media/Rim.mp4,Project/Graphics/Rim.mov,新渲染,沿轮轴分开轮组，卡钳单独让位。四组零件停留后复位。
+13,Disc,轮组与悬架,碳陶制动盘,00:00:46:00,00:00:47:18,48,1381,1428,1410,Project/Scenes/Disc.blend,Project/Media/Disc.mp4,Project/Graphics/Disc.mov,原工程 4K 序列,制动盘转动，利用不动的卡钳观察盘面运动。
+14,Suspension,轮组与悬架,双叉臂悬架,00:00:47:18,00:00:49:18,60,1429,1488,1462,Project/Scenes/Suspension.blend,Project/Media/Suspension.mp4,Project/Graphics/Suspension.mov,原工程 4K 序列,透过外侧车身观察双叉臂和减振器的相对位移。
+15,Section,车身纵剖,纵剖车体,00:00:49:18,00:00:54:18,150,1489,1638,1596,Project/Scenes/Section.blend,Project/Media/Section.mp4,Project/Graphics/Section.mov,新渲染,纵向切面由左侧推向车身中线，交线来自模型几何。
+16,TwinTurbo,V8 内部,双涡轮动力总成,00:00:54:18,00:00:57:00,72,1639,1710,1682,Project/Scenes/TwinTurbo.blend,Project/Media/TwinTurbo.mp4,Project/Graphics/TwinTurbo.mov,原工程 4K 序列,从尾部显露的动力总成进入双涡轮和进排气区域。
+17,ValveTrain,V8 内部,曲柄连杆与配气,00:00:57:00,00:01:00:18,108,1711,1818,1784,Project/Scenes/ValveTrain.blend,Project/Media/ValveTrain.mp4,Project/Graphics/ValveTrain.mov,原工程 4K 序列,曲轴转两周，凸轮轴转一周，画面标注跟随机构。
+18,Bores,V8 内部,缸体与活塞,00:01:00:18,00:01:03:00,72,1819,1890,1850,Project/Scenes/Bores.blend,Project/Media/Bores.mp4,,原工程 4K 序列,单独观察两列气缸内的活塞和连杆。
+19,CylinderHead,V8 内部,左列缸盖,00:01:03:00,00:01:05:00,60,1891,1950,1925,Project/Scenes/CylinderHead.blend,Project/Media/CylinderHead.mp4,,原工程 4K 序列,贴近左列缸盖，跟随凸轮轴转动。
+20,Window,V8 内部,气缸剖面,00:01:05:00,00:01:09:00,120,1951,2070,2029,Project/Scenes/Window.blend,Project/Media/Window.mp4,Project/Graphics/Window.mov,新渲染,固定切面穿过气缸，镜头收紧以观察往复运动。
+21,Spread,动力总成分解与复位,动力总成分解,00:01:09:00,00:01:14:22,172,2071,2242,2230,Project/Scenes/Spread.blend,Project/Media/Spread.mp4,Project/Graphics/Spread.mov,新渲染,53 组动力总成部件展开。相机按分解包围范围调节取景。
+22,Return,动力总成分解与复位,动力总成装配,00:01:14:22,00:01:21:00,188,2243,2430,2347,Project/Scenes/Return.blend,Project/Media/Return.mp4,Project/Graphics/Return.mov,新渲染,保留完整反向装配过程，跟随下部组件与两侧缸盖复位。
+23,Disassembly,整车装配,整车分解,00:01:21:00,00:01:23:24,84,2431,2514,2507,Project/Scenes/Disassembly.blend,Project/Media/Disassembly.mp4,,原工程 4K 序列,从动力总成回到整车，外覆盖件、轮组与座舱分开。
+24,Assembly,整车装配,总成合拢,00:01:23:24,00:01:26:12,78,2515,2592,2570,Project/Scenes/Assembly.blend,Project/Media/Assembly.mp4,,原工程 4K 序列,四组车轮和车身组件逐步回到装配位置。
+25,Airbrake,整车装配,空气制动,00:01:26:12,00:01:28:12,60,2593,2652,2632,Project/Scenes/Airbrake.blend,Project/Media/Airbrake.mp4,Project/Graphics/Airbrake.mov,原工程 4K 序列,展示后翼绕支点转动，再转入虚拟赛道。
+26,Grid,驶上赛道,驶出维修区,00:01:28:12,00:01:32:14,122,2653,2774,2726,Project/Scenes/Grid.blend,Project/Media/Grid.mp4,,新渲染,在虚拟维修区起步，利用一排车库和起跑线建立距离感。
+27,Chase,驶上赛道,赛道追拍,00:01:32:14,00:01:37:26,162,2775,2936,2864,Project/Scenes/Chase.blend,Project/Media/Chase.mp4,,新渲染,相机随车加速，背景和旋转轮辐由三维快门采样。
+28,Pass,驶上赛道,直道掠影,00:01:37:26,00:01:42:00,124,2937,3060,2999,Project/Scenes/Pass.blend,Project/Media/Pass.mp4,,新渲染,切换为路旁视角，让车身掠过镜头。
+29,Hero,尾声,尾声,00:01:42:00,00:01:48:00,180,3061,3240,3212,Project/Scenes/Hero.blend,Project/Media/Hero.mp4,Project/Graphics/Hero.mov,新渲染,回到深色摄影棚，用反射、轮廓灯和片名字标收尾。

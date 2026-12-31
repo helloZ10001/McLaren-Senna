@@ -1,0 +1,28 @@
+{
+  "stems": {
+    "sample_rate": 48000,
+    "stereo_samples_per_channel": 5184000,
+    "bit_depth": 24,
+    "samples_per_frame": 1600,
+    "peak_dbfs": {
+      "01_Score": -0.221,
+      "03_Mechanism": -3.115,
+      "04_Space": -5.918,
+      "05_Track": -0.939
+    },
+    "max_sum_error_lsb": 5,
+    "sum_error_rms_dbfs": -135.287
+  },
+  "film": {
+    "file": "Senna_4K.mp4",
+    "seconds": 108,
+    "analysed_seconds": 108,
+    "decoded_padding_samples": 0,
+    "offset_samples": [
+      0,
+      0
+    ],
+    "min_correlation": 0.9946246,
+    "difference_relative_to_signal_db": -38.324
+  }
+}

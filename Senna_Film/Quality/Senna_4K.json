@@ -1,0 +1,480 @@
+{
+  "name": "Senna_4K.mp4",
+  "bytes": 2323659915,
+  "frames": 3240,
+  "seconds": 108.0,
+  "width": 3840,
+  "height": 2160,
+  "codec": "h264",
+  "fps": "30/1",
+  "video_mbps": 171.792,
+  "pixel_format": "yuv420p",
+  "profile": "High",
+  "primaries": "bt709",
+  "timebase": "1/90000",
+  "step": 3000,
+  "subtitle_default": true,
+  "audio": {
+    "codec": "aac",
+    "hz": 48000,
+    "channels": 2,
+    "kbps": 322.03,
+    "seconds": 108.0,
+    "integrated_lufs": -15.7,
+    "range_lu": 6.5,
+    "true_peak_dbtp": -1.5
+  },
+  "optional_subtitle": "zho",
+  "chapters": [
+    {
+      "title": "从链轮到灯光",
+      "seconds": 0.0
+    },
+    {
+      "title": "环绕整车",
+      "seconds": 9.6
+    },
+    {
+      "title": "进入座舱",
+      "seconds": 27.6
+    },
+    {
+      "title": "轮组与悬架",
+      "seconds": 35.0
+    },
+    {
+      "title": "车身纵剖",
+      "seconds": 49.6
+    },
+    {
+      "title": "V8 内部",
+      "seconds": 54.6
+    },
+    {
+      "title": "动力总成分解与复位",
+      "seconds": 69.0
+    },
+    {
+      "title": "整车装配",
+      "seconds": 81.0
+    },
+    {
+      "title": "驶上赛道",
+      "seconds": 88.4
+    },
+    {
+      "title": "尾声",
+      "seconds": 102.0
+    }
+  ],
+  "subtitle_cues": 35,
+  "sha256": "d6aa8590639159acd155c1f6ec4ff526ec69f5f83e2c2dc41cdf79804b0ef45d",
+  "decode": [
+    {
+      "id": "Link",
+      "n": 102,
+      "start": 0,
+      "luma_mean_min_max": [
+        84.706,
+        114.984
+      ],
+      "frame_difference_median": 4.9177,
+      "frame_difference_max": 5.4644,
+      "incoming_difference": null,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Foil",
+      "n": 90,
+      "start": 102,
+      "luma_mean_min_max": [
+        94.311,
+        147.475
+      ],
+      "frame_difference_median": 3.1971,
+      "frame_difference_max": 4.7019,
+      "incoming_difference": 73.6004,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Optic",
+      "n": 96,
+      "start": 192,
+      "luma_mean_min_max": [
+        63.813,
+        68.015
+      ],
+      "frame_difference_median": 5.3504,
+      "frame_difference_max": 7.8347,
+      "incoming_difference": 60.8756,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Approach",
+      "n": 96,
+      "start": 288,
+      "luma_mean_min_max": [
+        54.878,
+        69.649
+      ],
+      "frame_difference_median": 3.0277,
+      "frame_difference_max": 4.2003,
+      "incoming_difference": 67.5596,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Orbit",
+      "n": 294,
+      "start": 384,
+      "luma_mean_min_max": [
+        52.359,
+        76.666
+      ],
+      "frame_difference_median": 3.44,
+      "frame_difference_max": 4.1168,
+      "incoming_difference": 0.8843,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Profile",
+      "n": 150,
+      "start": 678,
+      "luma_mean_min_max": [
+        52.367,
+        69.595
+      ],
+      "frame_difference_median": 2.7838,
+      "frame_difference_max": 3.9729,
+      "incoming_difference": 0.9545,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Dihedral",
+      "n": 96,
+      "start": 828,
+      "luma_mean_min_max": [
+        60.169,
+        65.633
+      ],
+      "frame_difference_median": 2.1166,
+      "frame_difference_max": 2.857,
+      "incoming_difference": 32.2034,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Pilot",
+      "n": 72,
+      "start": 924,
+      "luma_mean_min_max": [
+        50.944,
+        55.085
+      ],
+      "frame_difference_median": 6.2499,
+      "frame_difference_max": 7.4852,
+      "incoming_difference": 43.4401,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Display",
+      "n": 54,
+      "start": 996,
+      "luma_mean_min_max": [
+        65.775,
+        79.246
+      ],
+      "frame_difference_median": 5.4607,
+      "frame_difference_max": 9.4351,
+      "incoming_difference": 44.606,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Seal",
+      "n": 96,
+      "start": 1050,
+      "luma_mean_min_max": [
+        73.616,
+        99.476
+      ],
+      "frame_difference_median": 6.4451,
+      "frame_difference_max": 6.9661,
+      "incoming_difference": 59.1538,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Wheel",
+      "n": 54,
+      "start": 1146,
+      "luma_mean_min_max": [
+        63.864,
+        72.954
+      ],
+      "frame_difference_median": 2.1235,
+      "frame_difference_max": 2.9853,
+      "incoming_difference": 66.5902,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Rim",
+      "n": 180,
+      "start": 1200,
+      "luma_mean_min_max": [
+        49.461,
+        69.365
+      ],
+      "frame_difference_median": 2.2915,
+      "frame_difference_max": 5.9706,
+      "incoming_difference": 58.821,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Disc",
+      "n": 48,
+      "start": 1380,
+      "luma_mean_min_max": [
+        72.597,
+        90.709
+      ],
+      "frame_difference_median": 2.7562,
+      "frame_difference_max": 2.936,
+      "incoming_difference": 45.4358,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Suspension",
+      "n": 60,
+      "start": 1428,
+      "luma_mean_min_max": [
+        77.731,
+        91.762
+      ],
+      "frame_difference_median": 1.2621,
+      "frame_difference_max": 1.4819,
+      "incoming_difference": 26.486,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Section",
+      "n": 150,
+      "start": 1488,
+      "luma_mean_min_max": [
+        26.199,
+        48.391
+      ],
+      "frame_difference_median": 4.6811,
+      "frame_difference_max": 11.7785,
+      "incoming_difference": 71.0354,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "TwinTurbo",
+      "n": 72,
+      "start": 1638,
+      "luma_mean_min_max": [
+        84.587,
+        102.761
+      ],
+      "frame_difference_median": 2.7263,
+      "frame_difference_max": 3.0796,
+      "incoming_difference": 57.7953,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "ValveTrain",
+      "n": 108,
+      "start": 1710,
+      "luma_mean_min_max": [
+        93.285,
+        106.092
+      ],
+      "frame_difference_median": 3.6232,
+      "frame_difference_max": 4.0191,
+      "incoming_difference": 44.3065,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Bores",
+      "n": 72,
+      "start": 1818,
+      "luma_mean_min_max": [
+        119.239,
+        128.176
+      ],
+      "frame_difference_median": 5.6407,
+      "frame_difference_max": 7.0955,
+      "incoming_difference": 55.8287,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "CylinderHead",
+      "n": 60,
+      "start": 1890,
+      "luma_mean_min_max": [
+        125.638,
+        134.351
+      ],
+      "frame_difference_median": 4.2356,
+      "frame_difference_max": 5.3637,
+      "incoming_difference": 35.567,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Window",
+      "n": 120,
+      "start": 1950,
+      "luma_mean_min_max": [
+        32.823,
+        70.845
+      ],
+      "frame_difference_median": 7.0083,
+      "frame_difference_max": 12.4376,
+      "incoming_difference": 97.3277,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Spread",
+      "n": 172,
+      "start": 2070,
+      "luma_mean_min_max": [
+        20.507,
+        40.338
+      ],
+      "frame_difference_median": 2.8973,
+      "frame_difference_max": 5.0047,
+      "incoming_difference": 59.7588,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Return",
+      "n": 188,
+      "start": 2242,
+      "luma_mean_min_max": [
+        20.915,
+        37.608
+      ],
+      "frame_difference_median": 2.841,
+      "frame_difference_max": 4.4576,
+      "incoming_difference": 1.3415,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Disassembly",
+      "n": 84,
+      "start": 2430,
+      "luma_mean_min_max": [
+        59.469,
+        71.212
+      ],
+      "frame_difference_median": 2.0506,
+      "frame_difference_max": 2.8153,
+      "incoming_difference": 58.7292,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Assembly",
+      "n": 78,
+      "start": 2514,
+      "luma_mean_min_max": [
+        57.568,
+        63.035
+      ],
+      "frame_difference_median": 2.0853,
+      "frame_difference_max": 2.8639,
+      "incoming_difference": 17.1237,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Airbrake",
+      "n": 60,
+      "start": 2592,
+      "luma_mean_min_max": [
+        67.071,
+        69.19
+      ],
+      "frame_difference_median": 3.8637,
+      "frame_difference_max": 5.3505,
+      "incoming_difference": 33.1768,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Grid",
+      "n": 122,
+      "start": 2652,
+      "luma_mean_min_max": [
+        34.71,
+        46.575
+      ],
+      "frame_difference_median": 6.0401,
+      "frame_difference_max": 8.3918,
+      "incoming_difference": 53.4029,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Chase",
+      "n": 162,
+      "start": 2774,
+      "luma_mean_min_max": [
+        36.519,
+        54.511
+      ],
+      "frame_difference_median": 4.5659,
+      "frame_difference_max": 6.267,
+      "incoming_difference": 46.608,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Pass",
+      "n": 124,
+      "start": 2936,
+      "luma_mean_min_max": [
+        39.795,
+        85.458
+      ],
+      "frame_difference_median": 7.7776,
+      "frame_difference_max": 12.1091,
+      "incoming_difference": 50.0019,
+      "identical_small_previews": [],
+      "local_change_review": []
+    },
+    {
+      "id": "Hero",
+      "n": 180,
+      "start": 3060,
+      "luma_mean_min_max": [
+        33.969,
+        42.8
+      ],
+      "frame_difference_median": 1.0139,
+      "frame_difference_max": 2.1375,
+      "incoming_difference": 46.6407,
+      "identical_small_previews": [],
+      "local_change_review": []
+    }
+  ]
+}

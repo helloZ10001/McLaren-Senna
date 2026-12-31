@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>迈凯伦塞纳 · 影片镜头表</title>
+<link rel="icon" href="Site/senna.svg">
+<style>
+:root{color-scheme:dark;--amber:#ff8439;--muted:#a3acb3;--line:#33383d}
+*{box-sizing:border-box}
+body{background:#0d1013;color:#f3f5f7;font:16px/1.55 "Segoe UI","Microsoft YaHei UI",sans-serif;margin:0}
+main,header,footer{max-width:1780px;margin:auto;padding:0 clamp(16px,4.8vw,90px)}
+header{padding-top:clamp(36px,5.5vw,88px)}
+.strap,footer,.meta,.row,.row>div,.links{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
+.strap{border-bottom:1px solid var(--line);padding-bottom:15px;color:var(--amber);font-size:12px;font-weight:bold;letter-spacing:.14em}
+.strap span{color:var(--muted);letter-spacing:.08em;font-weight:500}
+.row{margin:36px 0 30px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(26px,3vw,54px);line-height:1.15;letter-spacing:-.03em;font-weight:600}
+h1 i{font-weight:800;font-family:"Bahnschrift","Segoe UI",sans-serif;letter-spacing:.14em}
+.row>div{gap:10px}
+.row a{padding:9px 17px;border-radius:50px;font-weight:600;border:1px solid var(--line);font-size:14px}
+.row a:first-child{background:#fafafa;color:#101316}
+.row a:hover{color:#101316;background:var(--amber)}
+p{color:#c9d0d6;font-size:14px;line-height:1.75}
+nav{display:flex;gap:6px 26px;flex-wrap:wrap;padding:24px 0;line-height:1.85;border-bottom:1px solid var(--line);margin-bottom:34px}
+a,button{color:inherit;text-decoration:none}
+a:hover,button:hover,.links a:hover{color:var(--amber)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--amber);outline-offset:4px}
+nav a{font-size:13px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,36px)}
+article{background:#161a1e;overflow:hidden;display:flex;flex-direction:column;scroll-margin-top:18px;border-radius:8px}
+article:target{box-shadow:0 0 0 1px var(--amber)}
+.frame{display:block;position:relative;text-align:center;background:#14181c}
+img{width:100%;height:auto;display:block;aspect-ratio:16/9}
+.frame span,.frame b{position:absolute;color:#fff;background:rgba(14,18,22,.78)}
+.frame span{top:0;left:0;font:500 13px/1.2 Consolas,monospace;padding:9px 13px}
+.frame b{bottom:14px;right:16px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;padding-left:2px;font-size:13px;transition:background-color .2s}
+.frame:hover b{background:var(--amber)}
+.body{display:flex;flex-direction:column;flex:1;padding:20px 22px 22px}
+h2{font-size:20px;font-weight:600}
+code,.meta,.marker{font:13px/1.6 Consolas,monospace;font-variant-numeric:tabular-nums}
+code{display:block;color:var(--amber);margin:4px 0 12px}
+em{font-style:normal;color:#79848b}
+.body p{min-height:3.6em;flex:1}
+.meta{font-size:12px;letter-spacing:.02em;padding:18px 0 12px;gap:5px;color:var(--muted)}
+.meta span:first-child{font-family:"Microsoft YaHei UI",sans-serif}
+.links{gap:10px 18px;justify-content:start;border-top:1px solid var(--line);padding-top:13px;font-size:13px}
+.links a{font-weight:500}
+.links a:first-child{color:#ffc196}
+footer{color:var(--muted);font-size:13px;padding-block:42px}
+dialog{width:min(94vw,1500px);border:1px solid var(--line);background:#101214;color:#fff;border-radius:10px;padding:14px}
+dialog::backdrop{background:rgba(4,6,9,.91)}
+dialog .bar{display:flex;align-items:center;justify-content:space-between;padding:0 2px 12px;gap:12px;flex-wrap:wrap}
+.marker{color:#ffb47b}
+dialog button{border:1px solid var(--line);background:none;padding:10px 15px;font:inherit;line-height:1;border-radius:23px;cursor:pointer}
+dialog button:disabled{opacity:.4}
+video{display:block;width:100%;max-height:74vh;aspect-ratio:16/9;background:#000}
+@media(max-width:1080px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.marker{display:none}.row{margin:20px 0}.strap{font-size:11px}.row a{font-size:13px;padding:8px 14px}nav{gap:4px 16px}.body p{min-height:0}dialog button{font-size:13px;padding:8px}.bar strong{font-size:14px}}
+
+body:has(dialog[open]){overflow:hidden}
+dialog{max-height:96dvh;max-width:96vw;overscroll-behavior:contain;padding:clamp(10px,1.1vw,16px)}
+dialog[open]{display:flex;flex-direction:column}
+#now{line-height:1.35}
+dialog video{max-height:min(74vh,calc(96dvh - 178px));width:auto;max-width:100%;margin:0 auto;flex:1 0 auto;min-width:0;background:#060709}
+.bar>div,.transport,.readings,.panel{display:flex;align-items:center}
+.bar>div,.transport{gap:6px}
+.readings,.panel{justify-content:space-between;gap:16px;flex-wrap:wrap}
+.readings{font:14px/1.3 Consolas,"Microsoft YaHei",monospace;font-variant-numeric:tabular-nums;gap:8px 22px;justify-content:start}
+.readings span{white-space:nowrap}
+.readings i{font-size:12px;font-style:normal;color:var(--muted);margin-right:.6em}
+#stamp{color:var(--amber);font-size:16px}
+.panel{margin-top:4px}
+#pos{padding:0;display:block;accent-color:var(--amber);margin:9px 0 6px;width:100%;min-height:22px;cursor:pointer}
+.transport button{line-height:1.2;font-size:13px;padding:9px 14px}
+.transport button[aria-pressed=true]{color:var(--amber);background:#ff843915;border-color:var(--amber)}
+.transport button:disabled{cursor:default}
+dialog :focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+dialog video:fullscreen{height:100%;max-height:100%;width:100%}
+@media(max-width:960px){
+ dialog{width:96vw}dialog video{max-height:calc(96dvh - 231px)}
+ .readings,.transport{width:100%;justify-content:space-between}
+ .readings{gap:6px 12px;font-size:13px}
+ .panel{gap:14px;padding-bottom:2px}
+ .transport button{padding:9px 12px}
+}
+@media(max-width:650px){
+ dialog .bar{gap:10px;padding-bottom:9px}
+ .bar>div{gap:4px}.bar button{padding:9px 10px}
+ .readings{gap:6px 12px;display:grid;grid-template-columns:auto auto;align-items:baseline}
+ .readings span:nth-child(even){text-align:right}
+ .readings i{font-size:12px}
+ #stamp{font-size:15px}
+ .transport{gap:5px}
+ .transport button{padding:10px 7px;flex:auto}
+}
+@media(max-height:540px) and (orientation:landscape){
+ dialog{max-height:99dvh;padding:6px 10px}
+ dialog video{max-height:max(112px,calc(98dvh - 104px))}
+ .readings,.transport{width:auto;display:flex;gap:9px}.readings{font-size:12px}
+ .panel{gap:7px;margin:0;justify-content:space-between}
+ .bar button,.transport button{font-size:12px;padding:7px 8px}
+ dialog .bar{padding-bottom:4px;font-size:14px}
+ #pos{margin:1px 0;min-height:18px}
+ .marker{display:none}#stamp{font-size:13px}
+}
+
+@media print{
+ @page{size:A4 landscape;margin:9mm}
+ :root{color-scheme:light;--line:#aaa}
+ body,article{background:white;color:black}article{border:1px solid #aaa;break-inside:avoid}
+ nav,header,footer,.links,.frame b,dialog{display:none!important}
+ main{padding:0}.grid{gap:5mm}
+ .frame img{height:48mm;object-fit:contain;background:#101316}.body{padding:3mm}
+ h2{font-size:10pt}.body p,code,.meta{color:#333;font-size:7pt;margin:0;padding:0}
+}
+</style>
+</head>
+<body>
+<header id="top">
+ <div class="strap">P15　 /　 McLAREN SENNA <span>3840 × 2160　 ·　30 fps　 ·　01′48″</span></div>
+ <div class="row"><h1><i>SENNA</i>　镜头表</h1>
+  <div><a href="@@MOVIE@@">播放全片</a><a href="Project/Senna_Edit.blend">剪辑工程</a><a href="Senna_Shots.csv">镜头清单</a></div>
+ </div>
+ <p>点击画面播放单镜，用左右方向键逐帧查看。「选图帧」会回到缩略图所用的画面。时间码以分、秒、帧表示，出点为下一镜的起点。剪辑帧和镜内帧均从 1 开始。</p>
+ <nav aria-label="章节"><!--TOC--></nav>
+</header>
+<main><section class="grid"><!--TAKES--></section></main>
+<footer><span>迈凯伦塞纳　 /　 29 个镜头　 ·　 3,240 帧</span><a href="#top">返回顶部 ↑</a></footer>
+<dialog aria-labelledby="now"><div class="bar"><strong id="now"></strong><span class="marker"></span><div>
+ <button id="prev" title="上一个镜头">上一镜</button> <button id="next" title="下一个镜头">下一镜</button> <button id="close" aria-label="关闭" autofocus>关闭</button>
+</div></div><video controls playsinline preload="none"></video>
+<input id="pos" type="range" min="0" max="599" value="0" step="1" aria-label="在本镜头内逐帧查看">
+<div class="panel">
+ <div class="readings">
+  <span><i>时间码</i><b id="stamp"></b></span>
+  <span><i>剪辑帧</i><b id="globalFrame"></b></span>
+  <span><i>镜内帧</i><b id="localFrame"></b></span>
+  <span><i>焦距</i><b id="focal"></b></span>
+ </div>
+ <div class="transport">
+  <button id="back" title="上一帧（左方向键）">上一帧</button>
+  <button id="advance" title="下一帧（右方向键）">下一帧</button>
+  <button id="pick" title="定位到缩略图所用的帧">选图帧</button>
+  <button id="again" title="循环播放当前镜头" aria-pressed="false">循环</button>
+ </div>
+</div></dialog>
+<script>
+const $=q=>document.querySelector(q),dlg=$('dialog'),v=$('video'),takes=[...document.querySelectorAll('article')],pos=$('#pos');
+const fps=30,pad=(n,w=2)=>String(n).padStart(w,'0');
+let i=0,first=0,last=599,pick=0,lens=[],loop=false,frame=-1,anim=0,starting=false,queued=-1;
+const limit=f=>Math.min(last,Math.max(first,f));
+const within=()=>limit(Math.floor(v.currentTime*fps+1e-5));
+function show(f){
+ const n=limit(f);if(n===frame)return;
+ frame=n;
+ const k=n-first;
+ pos.value=k;
+ const code=pad(Math.floor(n/(60*fps)))+':'+pad(Math.floor(n/fps)%60)+':'+pad(n%fps);
+ $('#stamp').textContent=code;
+ $('#globalFrame').textContent=pad(frame+1,4);
+ $('#localFrame').textContent=(k+1)+' / '+(last-first+1);
+ $('#focal').textContent=lens.length?(lens[k]/10).toFixed(1)+' mm':'—';
+ pos.setAttribute('aria-valuetext','第 '+(k+1)+' 帧，剪辑帧 '+(n+1));
+ $('#back').disabled=n<=first;$('#advance').disabled=n>=last;
+}
+function jump(f){
+ starting=false;v.pause();
+ const n=limit(f);show(n);
+ if(v.seeking){queued=n;return}
+ queued=-1;
+ // Seek inside the requested frame rather than to a rounded MP4 boundary.
+ v.currentTime=(n+.28)/fps;
+}
+function start(){
+ queued=-1;starting=true;
+ show(first);v.currentTime=first/fps;
+ v.play().catch(()=>{if(v.paused)starting=false});
+}
+function go(j){
+ if(j<0||j>=takes.length)return;
+ i=j;const a=takes[i];
+ first=+a.dataset.first;last=+a.dataset.end-1;pick=+a.dataset.pick;
+ lens=a.dataset.lens?a.dataset.lens.split(',').map(Number):[];
+ pos.max=last-first;frame=-1;
+ if(!v.hasAttribute('src'))v.src='@@MOVIE@@';
+ if(!dlg.open){dlg.showModal();anim=requestAnimationFrame(tick)}
+ $('#now').textContent=pad(j+1)+'　'+a.querySelector('h2').textContent;
+ $('.marker').textContent=a.querySelector('code').textContent;
+ $('#prev').disabled=j===0;$('#next').disabled=j===takes.length-1;
+ start();
+}
+function finishShot(){
+ if(loop)start();
+ else jump(last);
+}
+function tick(){
+ if(!dlg.open)return;
+ if(!starting&&!v.seeking&&!v.paused){
+   if(v.currentTime*fps>=last+.58)finishShot();
+   else show(within());
+ }
+ anim=requestAnimationFrame(tick);
+}
+v.addEventListener('seeked',()=>{
+ if(!dlg.open)return;
+ if(queued!==-1){const next=queued;queued=-1;jump(next);return}
+ const f=v.currentTime*fps;
+ if(f<first-.005||f>=last+1){
+   if(f>last&&loop&&!v.paused)start();
+   else jump(f<first?first:last);
+   return
+ }
+ starting=false;show(within());
+});
+v.addEventListener('playing',()=>{starting=false});
+v.addEventListener('pause',()=>{if(dlg.open&&!v.seeking&&queued<0)show(within())});
+v.addEventListener('play',()=>{
+ if(dlg.open&&!starting&&!v.seeking&&(within()===last||v.currentTime*fps<first-.005))start()
+});
+v.addEventListener('ended',()=>{if(dlg.open)finishShot()});
+if(dlg.showModal){
+ takes.forEach((t,k)=>t.querySelector('.frame').addEventListener('click',e=>{
+   if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+   e.preventDefault();go(k)
+ }));
+ $('#prev').onclick=()=>go(i-1);$('#next').onclick=()=>go(i+1);$('#close').onclick=()=>dlg.close();
+ pos.oninput=()=>jump(first+Number(pos.value));
+ $('#back').onclick=()=>jump(frame-1);$('#advance').onclick=()=>jump(frame+1);$('#pick').onclick=()=>jump(pick);
+ $('#again').onclick=()=>{
+   loop=!loop;$('#again').setAttribute('aria-pressed',String(loop));
+   if(loop&&v.paused&&frame===last)start();
+ };
+ dlg.addEventListener('keydown',e=>{
+   if(e.altKey||e.ctrlKey||e.metaKey||e.isComposing)return;
+   if(e.target===v&&document.fullscreenElement)return;
+   const actions={ArrowLeft:()=>jump(frame-1),ArrowRight:()=>jump(frame+1),Home:()=>jump(first),End:()=>jump(last)};
+   if(Object.hasOwn(actions,e.key)){e.preventDefault();actions[e.key]()}
+   else if(e.code==='Space'&&e.target.tagName!=='BUTTON'){e.preventDefault();v.paused?v.play().catch(()=>{}):v.pause()}
+ },true);
+ dlg.addEventListener('close',()=>{cancelAnimationFrame(anim);queued=-1;v.pause()});
+ dlg.addEventListener('click',e=>{
+   if(e.target!==dlg)return;
+   const r=dlg.getBoundingClientRect();
+   if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dlg.close();
+ });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#070a10">
+  <meta name="color-scheme" content="dark">
+  <title>迈凯伦塞纳 · McLaren Senna</title>
+  <meta name="description" content="一段 108 秒的三维短片，环绕炽橙色的迈凯伦塞纳。拖动镜头拆解前轮，穿过车身，查看双涡轮 V8 的内部结构。">
+  <meta property="og:title" content="迈凯伦塞纳 · SENNA">
+  <meta property="og:description" content="4K 短片与互动三维展厅">
+  <meta property="og:image" content="{{SOCIAL}}">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="{{ICON}}">
+  <link rel="stylesheet" href="{{CSS}}">
+  <script src="{{DATA}}" defer></script>
+  <script src="{{JS}}" defer></script>
+</head>
+<body>
+  <a class="skip" href="#chapters">跳到影片章节</a>
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.55a1.4 1.4 0 0 1 2.13-1.19l12.06 7.45a1.4 1.4 0 0 1 0 2.38L8.13 20.64A1.4 1.4 0 0 1 6 19.45Z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 4Q5 3 6 3H9Q10 3 10 4V20Q10 21 9 21H6Q5 21 5 20ZM14 4Q14 3 15 3H18Q19 3 19 4V20Q19 21 18 21H15Q14 21 14 20Z"/></symbol>
+    <symbol id="again" viewBox="0 0 24 24"><path d="M4 10a8.4 8.4 0 1 1 .5 6 M3 4v7h6"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="cube" viewBox="0 0 24 24"><g stroke-linejoin="round"><path d="M12 1.9 21 7v10l-9 5.1L3 17V7ZM3 7l9 5 9-5m-9 5v10"/></g></symbol>
+    <symbol id="round" viewBox="0 0 24 24"><path d="M9 17C4.9 16.4 2 14.6 2 12.1 2 9.4 6.5 7 12 7s10 2.4 10 5.1c0 2.3-3.3 4.4-8.7 4.9m3-3.5L13 17l3.3 3.3"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="chap" viewBox="0 0 24 24"><path d="m4 5 0 .1m0 6.9v.1M4 19v.1" stroke-width="3"/><path d="M9 5h12M9 12h12M9 19h12"/></symbol>
+    <symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8M19 4q7 8 0 16"/></symbol>
+    <symbol id="silent" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 9l6 6m-6 0 6-6"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5m13 5h5v-5"/></symbol>
+    <symbol id="reduce" viewBox="0 0 24 24"><path d="M3 8h5V3m13 5h-5V3M3 16h5v5m13-5h-5v5"/></symbol>
+    <symbol id="speed" viewBox="0 0 24 24"><path d="M3 17a10 10 0 0 1 18 0M12 16l5-7"/><circle cx="12" cy="16" r="1.25"/></symbol>
+    <symbol id="cc" viewBox="0 0 24 24"><rect x="1.5" y="4.5" width="21" height="15" rx="3"/><path d="M5.5 13h4m3.4 0h5.5M5.5 16h7m3.1 0h2.8"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></symbol>
+  </svg>
+  <header class="mast" id="mast">
+    <div class="gutter navwrap">
+      <a class="brand" href="#top" aria-label="迈凯伦塞纳，返回顶部">
+        <img src="{{ICON}}" width="34" height="34" alt="">
+        <span>迈凯伦塞纳</span>
+      </a>
+      <nav id="mainNav" aria-label="展厅导航">
+        <a href="#film" data-film="0">观看短片</a>
+        <a href="#chapters">影片章节</a>
+        <a href="#study">结构演示</a>
+        <a href="studio/">三维展厅<svg><use href="#external"/></svg></a>
+      </nav>
+      <a class="back" href="#film" data-film="0" aria-label="观看影片">
+        <svg><use href="#arrow"/></svg><span>观看影片</span>
+      </a>
+      <button class="menu toggle" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航"><svg><use href="#menu"/></svg></button>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero" aria-labelledby="title">
+      <div class="car-art">
+        <picture><img fetchpriority="high" id="car" decoding="async" src="{{HERO}}" srcset="{{HEROSET}}" sizes="(max-width:700px) 111vw, (min-aspect-ratio:2/1) 185vh, 100vw" width="2560" height="1440" alt="炽橙色迈凯伦塞纳，前唇、车门下窗和尾翼在深色摄影棚中映出轮廓"></picture>
+      </div>
+      <div class="hero-title">
+        <p lang="en" class="mark-sup">McLAREN</p>
+        <h1 id="title"><span class="sr">迈凯伦塞纳 McLaren Senna</span>
+          <svg class="mark" viewBox="-12 0 708 62" aria-hidden="true">
+            <g fill="currentColor" transform="skewX(-10.6)">
+              <path d="M110 0H21Q0 0 0 19Q0 37 21 37H87Q95 37 95 44Q95 51 87 51H0V62H87Q109 62 109 44Q109 26 87 26H21Q14 26 14 19Q14 11 21 11H104Z"/>
+              <path transform="translate(150)" d="M0 0H96L90 11H0ZM0 26H86L81 36H14V51H96L90 62H0Z"/>
+              <path transform="translate(286)" d="M0 62V0H15L93 47V0H106V62H91L13 15V62Z"/>
+              <path transform="translate(432)" d="M0 62V0H15L93 47V0H106V62H91L13 15V62Z"/>
+              <path transform="translate(575)" d="M-2 62L47 0H65L113 62H96L56 10L15 62ZM36 46H75L83 56H28Z"/>
+            </g>
+          </svg>
+        </h1>
+        <p class="variant"><span>P15</span><i></i>2018 年公路版</p>
+      </div>
+      <div class="hero-actions gutter">
+        <a class="playfilm" href="#film" data-film="0" aria-label="播放完整影片，时长 1 分 48 秒">
+          <span class="playcircle"><svg><use href="#play"/></svg></span>
+          <span class="filmname"><strong>播放影片</strong><small>01:48 <i></i> 4K UHD</small></span>
+        </a>
+        <a class="scrollcue" href="#chapters" aria-label="向下浏览影片章节"><svg><use href="#next"/></svg></a>
+        <a class="button glass go3d" href="studio/"><svg><use href="#cube"/></svg>进入三维展厅<svg class="go"><use href="#external"/></svg></a>
+      </div>
+    </section>
+    <section class="chapters frame" id="chapters" aria-labelledby="chaphead">
+      <div class="gutter sec-head">
+        <div>
+          <span class="eyebrow" lang="en">CHAPTERS</span>
+          <h2 id="chaphead">影片章节</h2>
+        </div>
+        <div class="railnav" aria-label="滚动章节">
+          <span class="railcount" aria-hidden="true"><b id="railNum">01</b> <i></i> 10</span>
+          <button class="round" id="railPrev" aria-label="上一页章节" disabled><svg class="prev"><use href="#arrow"/></svg></button>
+          <button class="round" id="railNext" aria-label="下一页章节"><svg><use href="#arrow"/></svg></button>
+        </div>
+      </div>
+      <div id="rail" class="rail">{{CHAPTERS}}</div>
+      <div class="gutter film-files">
+        <a class="download" href="{{MASTER}}" download="Senna_4K.mp4"><svg aria-hidden="true"><use href="#save"/></svg>下载 4K 原片 <small>{{GB}} GB</small></a>
+        <a href="{{SUB}}" download="Senna.zh-CN.vtt">中文字幕 <small>VTT</small></a>
+      </div>
+    </section>
+    <section class="study frame" id="study" aria-labelledby="studyhead">
+      <div class="gutter study-grid">
+        <div class="study-info">
+          <span class="eyebrow" lang="en">IN MOTION</span>
+          <h2 id="studyhead">结构演示</h2>
+          <div id="modes" class="modes" role="group" aria-label="选择演示">{{MODES}}</div>
+          <p id="motionText" aria-live="polite"></p>
+          <dl id="metrics"></dl>
+        </div>
+        <div class="lab" id="lab">
+          <div id="screen" class="screen">
+            <video id="inspect" muted playsinline preload="none" disablepictureinpicture aria-label="可逐帧拖动的结构演示"></video>
+            <img src="{{STUDY}}" width="1280" height="720" alt="" loading="lazy" id="cover">
+            <div class="indicator" aria-hidden="true"><i></i></div>
+            <div class="scrubHint"><svg><use href="#round"/></svg>左右拖动</div>
+            <div class="stage-error"><button class="button glass" id="studyRetry">重新加载演示</button></div>
+          </div>
+          <div class="lab-tools">
+            <button id="startDemo" aria-label="播放演示" class="toggle"><svg><use href="#play"/></svg></button>
+            <input id="labRange" aria-label="拖动查看结构变化" type="range" min="0" value="0" max="539" step="1">
+            <output id="labReadout" for="labRange">0°</output>
+            <button id="resetDemo" class="toggle" aria-label="复位演示" title="复位"><svg><use href="#again"/></svg></button>
+            <button id="labFull" aria-label="全屏演示" class="toggle"><svg><use href="#expand"/></svg></button>
+          </div>
+        </div>
+        <a class="txtlink" id="more3d" href="studio/">在三维展厅自由查看 <svg><use href="#external"/></svg></a>
+      </div>
+    </section>
+    <section class="studio frame" id="studio" aria-labelledby="studiohead">
+      <div class="studio-art">
+        <img src="{{STUDIO}}" srcset="{{STUDIOSET}}" sizes="(max-width:720px) 110vw,65vw" width="1920" height="1080" loading="lazy" alt="驾驶舱中的方向盘与仪表">
+      </div>
+      <div class="gutter studio-intro">
+        <span class="eyebrow" lang="en">3D STUDIO</span>
+        <h2 id="studiohead">三维展厅</h2>
+        <p>打开车门，坐进驾驶舱。也可以选中一个零件，观察它在整车中的位置。</p>
+        <a class="button accent" href="studio/">进入展厅<svg><use href="#external"/></svg></a>
+        <small>首次进入需加载约 {{MBS}} MB 模型</small>
+      </div>
+    </section>
+  </main>
+  <footer class="footer gutter">
+    <div><strong lang="en">McLaren Senna</strong><span> · P15</span><p>个人三维重建作品。隐藏结构和机械运动用于演示，未经原厂图纸校核。</p></div>
+    <div class="foot-links"><a href="studio/">三维展厅</a><a href="#top">回到顶部<svg><use href="#arrow"/></svg></a></div>
+  </footer>
+  <dialog id="player" aria-label="迈凯伦塞纳放映室">
+    <div id="theater">
+      <video id="film" playsinline preload="none" tabindex="-1" aria-label="迈凯伦塞纳 4K 展示影片">
+        <track kind="subtitles" src="{{SUB}}" srclang="zh" label="简体中文">
+      </video>
+      <div class="caption" id="caption" aria-hidden="true" hidden></div>
+      <div id="buffer" class="indicator" hidden><i></i></div>
+      <div id="msg" role="status" hidden></div>
+      <div class="film-top chrome">
+        <button id="leave" class="round" aria-label="退出影片" autofocus><svg><use href="#close"/></svg></button>
+        <strong>迈凯伦塞纳</strong>
+        <span class="film-where" id="where"></span>
+        <button class="chapter-menu" id="chapBtn" aria-label="影片章节" aria-controls="chapterList" aria-expanded="false"><svg><use href="#chap"/></svg><span>章节</span></button>
+      </div>
+      <button class="round central" id="bigPlay" aria-label="播放影片"><svg><use href="#play"/></svg></button>
+      <div class="film-bottom chrome">
+        <div id="filmTrack">
+          <div class="timeline"><div class="buffered"></div><div class="played"></div><div id="ticks"></div></div>
+          <input type="range" min="0" step=".01" max="108" value="0" id="seek" aria-label="影片进度">
+          <div id="tip" hidden><div class="thumb"></div><span></span></div>
+        </div>
+        <div class="row">
+          <button class="toggle" id="roll" aria-label="播放"><svg><use href="#play"/></svg></button>
+          <button class="toggle" id="soundBtn" aria-label="静音" aria-pressed="false"><svg><use href="#sound"/></svg></button>
+          <input type="range" id="volume" min="0" max="1" step=".01" value="1" aria-label="音量">
+          <span class="clock"><b id="elapsed">00:00</b> <i>/</i> 01:48</span>
+          <span class="stretch"></span>
+          <button class="toggle" id="ccBtn" aria-label="简体中文字幕" aria-pressed="false" title="中文字幕 (C)"><svg><use href="#cc"/></svg></button>
+          <label class="choice rate"><span id="speedLabel">1×</span>
+            <select id="speedSel" aria-label="播放速度">
+              <option value=".5">0.5×</option><option value=".75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option>
+            </select>
+          </label>
+          <label class="choice quality"><span id="qualityLabel">自动</span><select id="qualitySel" aria-label="清晰度"></select></label>
+          <button class="toggle" id="full" aria-label="全屏观看" title="全屏 (F)"><svg><use href="#expand"/></svg></button>
+        </div>
+      </div>
+      <nav id="chapterList" aria-label="跳转章节" hidden>
+        <div><strong>影片章节</strong><button class="toggle" id="hideCh" aria-label="收起章节"><svg><use href="#close"/></svg></button></div>
+        <ol></ol>
+      </nav>
+    </div>
+  </dialog>
+  <noscript><p>启用 JavaScript 即可播放、拖动和切换章节。也可以<a href="{{FALLBACK}}">直接观看影片</a>。</p></noscript>
+</body>
+</html>
